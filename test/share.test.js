@@ -92,7 +92,7 @@ test("a screen that names its display wins, and one screen needs no name", () =>
   assert.equal(primarySource(only, 42, unused), only[0]);
 });
 
-test("Opensky shares nothing when it can't tell which screen is the main one", () => {
+test("SkyVoice shares nothing when it can't tell which screen is the main one", () => {
   const screens = [source("screen:0:0"), source("screen:1:0")];
   assert.equal(
     primarySource(screens, 42, () => null),
@@ -387,7 +387,7 @@ test("X11 tells two screens apart when a rounded ID fits both", () => {
         }
     }
 
-  // Both ways of pairing these work, so Opensky can't know which is which.
+  // Both ways of pairing these work, so SkyVoice can't know which is which.
   const twins = [main, { id: main.id + 2 ** 40 }];
   const unclear = new WorkScreen(
     { getPrimaryDisplay: () => twins[0], getAllDisplays: () => twins },

@@ -49,7 +49,7 @@ test("browser commands keep the older app launcher and unrelated requests intact
     "close browser, please!",
     "close browser。",
     "close browser .",
-    "Hey Opensky. Please close browser.",
+    "Hey SkyVoice. Please close browser.",
   ])
     assert.deepEqual(browserCommand(phrase), { action: "close" }, phrase);
 });
@@ -103,7 +103,7 @@ test("a scope is explicit and never changes the meaning of an old label or typed
     action: "click",
     name: "Sign in now",
   });
-  assert.deepEqual(browserCommand("Opensky, browser in May > click Edit"), {
+  assert.deepEqual(browserCommand("SkyVoice, browser in May > click Edit"), {
     action: "click",
     name: "Edit",
     scope: "May",

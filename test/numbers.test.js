@@ -58,8 +58,8 @@ function setup(t, controls = [other, save], reviewMode) {
 }
 
 test("numbers accept exact commands, digits and spoken numbers, never model steps", () => {
-  assert.equal(numberCommand("Hey Opensky, please show numbers."), "show");
-  assert.equal(numberCommand("Hey Opensky. Show numbers."), "show");
+  assert.equal(numberCommand("Hey SkyVoice, please show numbers."), "show");
+  assert.equal(numberCommand("Hey SkyVoice. Show numbers."), "show");
   assert.equal(numberCommand("Hide the numbers!"), "hide");
   assert.equal(numberCommand("Click 7."), 7);
   assert.equal(numberCommand("Click number twenty-one, please."), 21);

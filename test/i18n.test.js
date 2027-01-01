@@ -184,7 +184,7 @@ test("static localization updates text and ARIA, but not option values or script
 });
 
 // Words that stay the same in every language.
-const names = /^(?:Opensky|Dock|ChatGPT|[^\p{L}]*)$/u;
+const names = /^(?:SkyVoice|Dock|ChatGPT|[^\p{L}]*)$/u;
 test("everything the app says is translated, and nothing else is kept", () => {
   const { translated, written } = require("./fixtures/ui-strings");
   const { tables } = require("../app/i18n");
@@ -220,8 +220,8 @@ test("an error somebody can read as written is translated", () => {
     "Incomplete AX search",
     "Invalid pointer coordinates.",
     "Missing AX result",
-    "Opensky is closing.",
-    "Opensky only opens secure web addresses.",
+    "SkyVoice is closing.",
+    "SkyVoice only opens secure web addresses.",
     "Pointer outside the shared display.",
     "Recording failed",
     "The X server can't tell.",

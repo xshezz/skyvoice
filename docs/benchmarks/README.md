@@ -1,4 +1,4 @@
-# Opensky test data
+# SkyVoice test data
 
 [Methods and limits](../latency.md) · [Scoring code](../../scripts/results.js) · [Original screenshots](screenshots/) · [Local setup](../local.md)
 

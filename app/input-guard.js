@@ -88,7 +88,7 @@ function windowsKeyboard(read) {
     for (const key of windowsKeys(held)) before.add(key);
   };
   // Is another key still down from before the request? Then nobody pressed it
-  // to take over. It would still change what Opensky types, so the pause stays.
+  // to take over. It would still change what SkyVoice types, so the pause stays.
   held.stuck = () => [...windowsKeys(held)].some((key) => before.has(key));
   return held;
 }
@@ -155,7 +155,7 @@ function countPresses(read, now = () => performance.now()) {
     buttons.forEach(held);
     return count;
   };
-  // Opensky just sent a double click with this button. Windows gets to the
+  // SkyVoice just sent a double click with this button. Windows gets to the
   // second half a moment after the first, so a look could come in between and
   // take it for a click of the person. Wait here until Windows is done, and
   // count both as one press. Whatever comes after that is the person's.
@@ -173,7 +173,7 @@ function countPresses(read, now = () => performance.now()) {
 }
 
 // Counts how often a key went down. Shift, Ctrl, Alt and the Windows key do
-// nothing by themselves. Opensky's own keys are up again before anyone looks.
+// nothing by themselves. SkyVoice's own keys are up again before anyone looks.
 const modifiers = new Set([
   16, 17, 18, 91, 92, 0xa0, 0xa1, 0xa2, 0xa3, 0xa4, 0xa5,
 ]);

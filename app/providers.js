@@ -14,7 +14,7 @@ const askLess = (config) =>
   config.reviewMode === "all" && config.asksLess === undefined
     ? { ...config, reviewMode: "matters", asksLess: false }
     : config;
-// Speech came to the Linux download later. For people who set up Opensky before
+// Speech came to the Linux download later. For people who set up SkyVoice before
 // that, the microphone turns on when they press it, and their own speech server
 // goes on.
 const setUpBefore = (config, platform = process.platform) =>

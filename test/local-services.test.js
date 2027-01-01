@@ -126,7 +126,7 @@ test("any speech problem is about speech, also with the private AI", async () =>
   assert.match(rejected, /^Local speech recognition failed/);
   for (const message of [
     rejected,
-    "Voice couldn’t start. Try again, or reopen Opensky. You can still type.",
+    "Voice couldn’t start. Try again, or reopen SkyVoice. You can still type.",
     "Voice stopped unexpectedly. Try again.",
   ])
     for (const connection of ["here", "ollama", "custom", "openai"])

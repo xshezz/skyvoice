@@ -66,7 +66,7 @@ function fixture(options = {}) {
   return { server, launched };
 }
 
-test("the packaged server is private to Opensky and starts once", async () => {
+test("the packaged server is private to SkyVoice and starts once", async () => {
   const { server, launched } = fixture();
   const [a, b] = await Promise.all([server.start(), server.start()]);
   assert.equal(a, b);
@@ -324,7 +324,7 @@ test("a person’s own speech server goes on after Linux got one, while it runs"
     if (options.body) assert.equal(options.body.get("no_speech_thold"), null);
     return healthy(url);
   };
-  // Somebody who set up Opensky with speech in it never meets another server.
+  // Somebody who set up SkyVoice with speech in it never meets another server.
   await transcribe(wav, request, signal, "en");
   assert.deepEqual(asked, []);
   assert.equal(launched.length, 1);
@@ -419,7 +419,7 @@ test("a damaged installation says so and asks no other speech server", async () 
   try {
     await assert.rejects(
       ready("whisper", async () => assert.fail("Contacted another server")),
-      /Install Opensky again/,
+      /Install SkyVoice again/,
     );
     assert.equal(launched.length, 0);
   } finally {
@@ -453,7 +453,7 @@ test("a stalled server is stopped instead of hanging voice", async () => {
   );
 });
 
-test("closing Opensky stops the server, even while it starts", async () => {
+test("closing SkyVoice stops the server, even while it starts", async () => {
   const running = fixture();
   await running.server.start();
   running.server.close();
@@ -523,7 +523,7 @@ test("an incomplete installation falls back to a separate server", () => {
 test("voice problems never ask people to start a server", () => {
   const { translate } = require("../app/i18n");
   for (const text of [
-    "Voice couldn’t start. Try again, or reopen Opensky. You can still type.",
+    "Voice couldn’t start. Try again, or reopen SkyVoice. You can still type.",
     "Voice couldn’t start. You can skip this and type, then try again later.",
     "Voice stopped unexpectedly. Try again.",
   ]) {
@@ -1452,7 +1452,7 @@ test("doubtful words split across segments cannot become a different instruction
   assert.deepEqual(events, ["interrupt"]);
 });
 
-test("Small reads a short request again with full padding, unless Opensky acts on it itself", async (t) => {
+test("Small reads a short request again with full padding, unless SkyVoice acts on it itself", async (t) => {
   const { wave } = require("../app/speech");
   const { server } = fixture({ platform: "darwin", arch: "arm64" });
   t.after(() => {
@@ -1539,7 +1539,7 @@ test("Small reads a short request again with full padding, unless Opensky acts o
     text: "Open Chrome",
     sizes: twice,
   });
-  // What Opensky does itself is done as it was first heard, and at once.
+  // What SkyVoice does itself is done as it was first heard, and at once.
   for (const quick of [
     "Stop.",
     "Scroll down.",
@@ -1680,7 +1680,7 @@ test("words that Small only hears after its plain list are not a request", async
       // The list read back is no speech either.
       [
         "button",
-        "Chrome, Gmail, Google Docs, Excel, Slack, GitHub, Figma, Notion, YouTube, Spotify, Opensky, browser, tab, window, folder, desktop, spreadsheet, document, calendar, settings, button, workflow, Command, Shift, Option, Control, keyboard shortcuts, selected text, address bar, clipboard.",
+        "Chrome, Gmail, Google Docs, Excel, Slack, GitHub, Figma, Notion, YouTube, Spotify, SkyVoice, browser, tab, window, folder, desktop, spreadsheet, document, calendar, settings, button, workflow, Command, Shift, Option, Control, keyboard shortcuts, selected text, address bar, clipboard.",
       ],
     ])
       assert.deepEqual(await hear(plain, 0.3, sound, { language }), {

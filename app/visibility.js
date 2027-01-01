@@ -226,7 +226,7 @@ function coverage(window, { bounds }) {
 }
 
 // On every desktop and over full-screen apps. By default this also turns a Mac
-// app into one without a Dock icon, each time. Opensky's windows are panels,
+// app into one without a Dock icon, each time. SkyVoice's windows are panels,
 // which macOS shows over full-screen apps either way.
 function everywhere(win) {
   win.setVisibleOnAllWorkspaces(true, {
@@ -236,7 +236,7 @@ function everywhere(win) {
 }
 
 // Above other windows. Windows puts the usual level right behind the taskbar,
-// which a full-screen window pushes down, and Opensky would go down with it.
+// which a full-screen window pushes down, and SkyVoice would go down with it.
 function onTop(win, platform = process.platform) {
   win.setAlwaysOnTop(true, platform === "win32" ? "pop-up-menu" : "floating");
 }
@@ -255,7 +255,7 @@ function watchActiveWindow(win, onActive, intervalMs = 200) {
 
 // Give the keyboard back to the window people came from. On Windows, only the
 // app in front may do that, and blur() puts whatever is next in front, even the
-// taskbar. Windows can leave the bar focused after both steps, and Opensky would
+// taskbar. Windows can leave the bar focused after both steps, and SkyVoice would
 // take that for a takeover.
 function letGo(win, target, focus, platform = process.platform) {
   if (!target || !focus?.(target)) {

@@ -167,7 +167,7 @@ for (const Client of [LocalVision, Vercel, CustomGateway]) {
       input(12, true);
       await tick();
       assert.deepEqual(previews, ["open docs"]);
-      input(12);
+      input(9);
       await tick();
       assert.deepEqual(replies, []);
       input(1);
@@ -195,9 +195,9 @@ for (const Client of [LocalVision, Vercel, CustomGateway]) {
         Client,
         () => "Scroll down.",
       );
-      input(5);
+      input(4);
       assert.equal(signals.length, 0);
-      input(7);
+      input(5);
       await tick();
       assert.equal(signals.length, 1);
       assert.deepEqual(actions, []);
@@ -293,7 +293,7 @@ for (const Client of [LocalVision, Vercel, CustomGateway]) {
       assert.deepEqual(heard, []);
       input(20, true);
       assert(signals[0].aborted);
-      input(59);
+      input(39);
       await tick();
       assert.deepEqual(log, []);
       input(1);
@@ -311,7 +311,7 @@ for (const Client of [LocalVision, Vercel, CustomGateway]) {
       Client,
       () => "Open the sample",
     );
-    input(40);
+    input(39);
     await tick();
     client.close();
     input(40);
@@ -371,7 +371,7 @@ test("a short voice onset at the end of a pause can continue after a quiet block
     );
     const heard = [];
     client.workflow = async (text) => void heard.push(text);
-    input(60 - onset);
+    input(40 - onset);
     await tick();
     input(onset, true);
     input(1);
@@ -392,10 +392,10 @@ test("a short noise in the middle of a pause neither ends nor prolongs it", asyn
   );
   const heard = [];
   client.workflow = async (text) => void heard.push(text);
-  input(30);
+  input(16);
   await tick();
   input(2, true);
-  input(27);
+  input(21);
   await tick();
   assert.deepEqual(heard, []);
   input(1);
@@ -521,7 +521,7 @@ test("a failed early request retries only the completed clip", async () => {
     if (n === 1) throw Error("transient");
     return "Scroll down.";
   });
-  input(12);
+  input(9);
   await tick();
   assert.equal(signals.length, 1);
   input(1);
@@ -735,7 +735,7 @@ test("words interrupt the work under way as soon as they’re recognized", async
 test("a stop too short for a preview still interrupts before the pause ends", async () => {
   const { events, input } = busySpeech(async () => "Stop.");
   await input(9, 20);
-  await input(5);
+  await input(4);
   assert.deepEqual(events, []);
   await input(1);
   assert.deepEqual(events, ["start"]);
@@ -807,7 +807,7 @@ test("a noise that goes on doesn’t hold up the work forever", async () => {
   for (let hit = 0; hit < 55; hit++) {
     await input(15, 20);
     held += speech.unclear;
-    await input(12);
+    await input(8);
   }
   assert.ok(held <= 3, String(held));
   assert.deepEqual(events, []);
@@ -819,7 +819,7 @@ test("a sound that Whisper couldn’t check stops the work and says so", async (
   });
   await input(20, 20);
   // An answer that never came doesn’t say that there were no words.
-  await input(10);
+  await input(8);
   assert.equal(speech.unclear, true);
   await input(60);
   assert.deepEqual(events, [

@@ -209,7 +209,7 @@ def invoke(owner, path, interface, method, signature, args, timeout):
             return ref({'/text':'/button', '/link':'/panel', '/overlay':'/panel', '/panel':'/win'}[path])
         assert args[1] == 'Name'
         if path.startswith('/cell'): return 'Save' if path in ('/cell0', '/cell64') else 'Other'
-        return {'/app':'Opensky' if scene == 'self' else 'Demo', '/link':'Help',
+        return {'/app':'SkyVoice' if scene == 'self' else 'Demo', '/link':'Help',
                 '/sensitive':'sk-private', '/button':'Send' if scene == 'renamed' else 'Save'}[path]
     if method == 'GetAccessibleAtPoint' and scene.startswith('gtk4'):
         # It answers with what's innermost, such as the text on a button.

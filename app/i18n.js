@@ -1,14 +1,14 @@
 const korean = {
   "Paused · Open the app in Wayland mode to type.":
     "일시 정지 · 입력하려면 앱을 Wayland 모드로 여세요.",
-  "Opensky checks one picture of your screen on this computer, then discards it.":
-    "Opensky가 이 컴퓨터에서 화면을 한 번 캡처해 확인한 뒤 삭제합니다.",
+  "SkyVoice checks one picture of your screen on this computer, then discards it.":
+    "SkyVoice가 이 컴퓨터에서 화면을 한 번 캡처해 확인한 뒤 삭제합니다.",
   "Check screen": "화면 확인",
   "Replace text in “{name}”?": "“{name}”의 텍스트를 바꿀까요?",
   "Choose an option for “{name}”?": "“{name}”의 항목을 선택할까요?",
   "Inside “{scope}”.": "“{scope}” 안에 있습니다.",
-  "Opensky couldn’t confirm the change. Check the page before continuing.":
-    "Opensky에서 변경 사항을 확인할 수 없습니다. 계속하기 전에 페이지를 확인하세요.",
+  "SkyVoice couldn’t confirm the change. Check the page before continuing.":
+    "SkyVoice에서 변경 사항을 확인할 수 없습니다. 계속하기 전에 페이지를 확인하세요.",
   "Open a site first. Type “open browser” followed by its https:// address.":
     "먼저 사이트를 여세요. “open browser” 뒤에 https:// 주소를 입력하세요.",
   "Keep one matching control in view and check its name.":
@@ -29,8 +29,8 @@ const korean = {
   "Workflow draft discarded.": "워크플로 초안을 삭제했습니다.",
   "That name is taken. Change it or press Escape to discard the draft.":
     "이미 사용 중인 이름입니다. 이름을 바꾸거나 Esc 키를 눌러 초안을 삭제하세요.",
-  "Couldn’t save the workflow. Check that Opensky can write to its data folder.":
-    "워크플로를 저장할 수 없습니다. Opensky에 데이터 폴더 쓰기 권한이 있는지 확인하세요.",
+  "Couldn’t save the workflow. Check that SkyVoice can write to its data folder.":
+    "워크플로를 저장할 수 없습니다. SkyVoice에 데이터 폴더 쓰기 권한이 있는지 확인하세요.",
   "Check the name and steps. Use {{text}} for typing. Escape discards the draft.":
     "이름과 단계를 확인하세요. 입력할 내용에는 {{text}}를 사용하세요. Esc 키를 누르면 초안이 삭제됩니다.",
   "Type commands, then “review workflow”. Text and clicks become placeholders. Escape discards the draft.":
@@ -50,8 +50,8 @@ const korean = {
   Cancelled: "취소했습니다",
   "Paused · Waiting for a new screen.":
     "일시 정지 · 새 화면을 기다리고 있습니다.",
-  "Opensky did the first part, but can’t tell if it’s finished. Check the screen, then ask for the next step.":
-    "Opensky가 첫 부분을 했지만 끝났는지 알 수 없습니다. 화면을 확인한 뒤 다음 단계를 요청하세요.",
+  "SkyVoice did the first part, but can’t tell if it’s finished. Check the screen, then ask for the next step.":
+    "SkyVoice가 첫 부분을 했지만 끝났는지 알 수 없습니다. 화면을 확인한 뒤 다음 단계를 요청하세요.",
   "Your voice and the screen with the active window go to {service} until you stop.":
     "중지할 때까지 음성과 활성 창이 있는 화면이 {service}에 전송됩니다.",
   "Your voice and the screen with the active window go to {service} until you stop. This can cost money.":
@@ -61,19 +61,19 @@ const korean = {
   "Encrypted on {computer}. Only ever sent to Google. On its free plan, Google may use what you send to improve its products.":
     "{computer}에 암호화되어 저장됩니다. Google로만 전송됩니다. 무료 요금제에서는 Google이 전송된 내용을 제품 개선에 사용할 수 있습니다.",
   "Checking for updates…": "업데이트 확인 중…",
-  "Opensky is up to date": "Opensky가 최신 버전입니다",
+  "SkyVoice is up to date": "SkyVoice가 최신 버전입니다",
   "You’re running {version}. No newer compatible download is available.":
     "현재 버전은 {version}입니다. 호환되는 새 버전이 없습니다.",
-  "Opensky {version} is available":
-    "Opensky {version}을(를) 사용할 수 있습니다",
+  "SkyVoice {version} is available":
+    "SkyVoice {version}을(를) 사용할 수 있습니다",
   "Current version {version}. Download the update now? You’ll choose when to restart.":
     "현재 버전은 {version}입니다. 지금 업데이트를 다운로드할까요? 다시 시작할 시점은 직접 정할 수 있습니다.",
   "Current version {version}. Open the release page to update this installation manually.":
     "현재 버전은 {version}입니다. 릴리스 페이지를 열어 직접 업데이트하세요.",
   "Update downloaded": "업데이트 다운로드 완료",
-  "Stop what Opensky is doing, then check for updates again to restart.":
-    "Opensky의 작업을 중지한 뒤 업데이트를 다시 확인하여 재시작하세요.",
-  "Opensky {version} is ready": "Opensky {version}이(가) 준비되었습니다",
+  "Stop what SkyVoice is doing, then check for updates again to restart.":
+    "SkyVoice의 작업을 중지한 뒤 업데이트를 다시 확인하여 재시작하세요.",
+  "SkyVoice {version} is ready": "SkyVoice {version}이(가) 준비되었습니다",
   "A session is active": "작업이 진행 중입니다",
   "Stop the session before restarting.":
     "다시 시작하기 전에 작업을 중지하세요.",
@@ -95,15 +95,16 @@ const korean = {
   "Needs to see the screen and answer quickly":
     "화면을 보고 빠르게 답할 수 있어야 합니다",
   "Connecting ChatGPT": "ChatGPT 연결 중",
-  "Opensky handles each of these for you.": "Opensky가 모두 알아서 처리합니다.",
+  "SkyVoice handles each of these for you.":
+    "SkyVoice가 모두 알아서 처리합니다.",
   "{done} of {total} MB": "{done} / {total}MB",
   "{done} of {total} GB": "{done} / {total}GB",
   Added: "추가됨",
   "ChatGPT is ready": "ChatGPT가 준비되었습니다",
-  "Opensky keeps {model}. You can change it in Settings.":
-    "Opensky가 {model}을(를) 계속 사용합니다. 설정에서 바꿀 수 있습니다.",
-  "Opensky picked {model}. You can change it in Settings.":
-    "Opensky가 {model}을(를) 선택했습니다. 설정에서 바꿀 수 있습니다.",
+  "SkyVoice keeps {model}. You can change it in Settings.":
+    "SkyVoice가 {model}을(를) 계속 사용합니다. 설정에서 바꿀 수 있습니다.",
+  "SkyVoice picked {model}. You can change it in Settings.":
+    "SkyVoice가 {model}을(를) 선택했습니다. 설정에서 바꿀 수 있습니다.",
   "Enough memory": "메모리 충분",
   "Enough storage": "저장 공간 충분",
   "Good at questions and simple steps. ChatGPT does better at longer tasks.":
@@ -120,30 +121,30 @@ const korean = {
   Checking: "확인 중",
   "The download stopped. What’s here is kept. Check your internet connection, then carry on.":
     "다운로드가 중단되었습니다. 받은 내용은 보관됩니다. 인터넷 연결을 확인한 뒤 계속하세요.",
-  "Opensky couldn’t verify the server’s certificate. Check this computer’s clock, or ask whoever runs your network.":
+  "SkyVoice couldn’t verify the server’s certificate. Check this computer’s clock, or ask whoever runs your network.":
     "다운로드 서버의 인증서를 확인할 수 없습니다. 이 컴퓨터의 날짜와 시간을 확인하거나 네트워크 관리자에게 문의하세요.",
   "Check again": "다시 확인",
   Resume: "이어받기",
-  "This needs the Opensky app for macOS or Windows. Connect Ollama or another server instead.":
-    "macOS 또는 Windows용 Opensky 앱이 필요합니다. 대신 Ollama나 다른 서버를 연결하세요.",
+  "This needs the SkyVoice app for macOS or Windows. Connect Ollama or another server instead.":
+    "macOS 또는 Windows용 SkyVoice 앱이 필요합니다. 대신 Ollama나 다른 서버를 연결하세요.",
   "This model needs more memory than {computer} has. ChatGPT or an API key works well here.":
     "이 모델에는 {computer}보다 많은 메모리가 필요합니다. ChatGPT나 API 키를 사용하면 잘 작동합니다.",
   "Paste a key": "키 붙여넣기",
   "Checking…": "확인 중…",
   "Not accepted": "승인되지 않음",
-  "Encrypted on {computer}. Only ever sent to {service}, never to Opensky.":
-    "{computer}에 암호화되어 저장됩니다. {service}(으)로만 전송되며 Opensky로는 전송되지 않습니다.",
+  "Encrypted on {computer}. Only ever sent to {service}, never to SkyVoice.":
+    "{computer}에 암호화되어 저장됩니다. {service}(으)로만 전송되며 SkyVoice로는 전송되지 않습니다.",
   "Encrypted on {computer}. Only ever sent to the service it belongs to.":
     "{computer}에 암호화되어 저장됩니다. 키를 발급한 서비스로만 전송됩니다.",
   "A few services use keys like this. Which one is yours from?":
     "이런 형식의 키를 쓰는 서비스가 여러 곳 있습니다. 어디에서 발급받으셨나요?",
-  "Opensky doesn’t recognize this key. It works with keys from":
-    "Opensky에서 인식할 수 없는 키입니다. 다음 서비스의 키를 지원합니다",
+  "SkyVoice doesn’t recognize this key. It works with keys from":
+    "SkyVoice에서 인식할 수 없는 키입니다. 다음 서비스의 키를 지원합니다",
   "Works with keys from these. Choose one to get a key.":
     "다음 서비스의 키를 지원합니다. 선택하면 키를 발급받을 수 있습니다.",
   "Paste your API key": "API 키를 붙여넣으세요",
-  "Opensky works out who it’s from and suggests a model. You’ll find more in Settings.":
-    "Opensky가 발급처를 확인하고 모델을 추천합니다. 설정에서 더 많은 모델을 볼 수 있습니다.",
+  "SkyVoice works out who it’s from and suggests a model. You’ll find more in Settings.":
+    "SkyVoice가 발급처를 확인하고 모델을 추천합니다. 설정에서 더 많은 모델을 볼 수 있습니다.",
   "Server address": "서버 주소",
   "Enter a base URL like https://gateway.example.com/v1 without credentials, a query or a fragment.":
     "https://gateway.example.com/v1 같은 기본 주소를 입력하세요. 로그인 정보와 ? 또는 #으로 시작하는 부분은 제외하세요.",
@@ -172,10 +173,10 @@ const korean = {
     "응답이 없습니다. 서버가 켜져 있고 다른 컴퓨터의 연결을 허용하며 같은 네트워크에 있는지 확인하세요.",
   "Anything that speaks the OpenAI API works, like Ollama, LM Studio or vLLM.":
     "Ollama, LM Studio, vLLM처럼 OpenAI API를 지원하는 서버라면 모두 사용할 수 있습니다.",
-  "Off. Opensky can explain and point, but can’t click.":
-    "꺼짐. Opensky가 설명하고 가리킬 수는 있지만 클릭할 수는 없습니다.",
-  "Off. Opensky can’t find things on your screen.":
-    "꺼짐. Opensky가 화면에서 항목을 찾을 수 없습니다.",
+  "Off. SkyVoice can explain and point, but can’t click.":
+    "꺼짐. SkyVoice가 설명하고 가리킬 수는 있지만 클릭할 수는 없습니다.",
+  "Off. SkyVoice can’t find things on your screen.":
+    "꺼짐. SkyVoice가 화면에서 항목을 찾을 수 없습니다.",
   "Continue for now": "일단 계속",
   "Open System Settings": "시스템 설정 열기",
   "Choose a screen": "화면 선택",
@@ -208,7 +209,7 @@ const korean = {
   "No AI yet.": "아직 AI가 없습니다.",
   "Screen access": "화면 접근",
   "Screen access is off.": "화면 접근이 꺼져 있습니다.",
-  "Opensky is ready": "Opensky가 준비되었습니다",
+  "SkyVoice is ready": "SkyVoice가 준비되었습니다",
   "Press {keys} whenever you need it. It’s also in your menu bar and Dock.":
     "필요할 때 {keys}를 누르세요. 메뉴 막대와 Dock에도 있습니다.",
   "Press {keys} whenever you need it. It’s also in your tray and taskbar.":
@@ -216,7 +217,7 @@ const korean = {
   "Open it from the tray whenever you need it.": "필요할 때 트레이에서 여세요.",
   "Open it from the menu bar whenever you need it.":
     "필요할 때 메뉴 막대에서 여세요.",
-  "Start using Opensky": "Opensky 시작하기",
+  "Start using SkyVoice": "SkyVoice 시작하기",
   "Voice couldn’t start. You can skip this and type, then try again later.":
     "음성을 시작할 수 없습니다. 건너뛰고 입력한 뒤 나중에 다시 시도할 수 있습니다.",
   "Heard {words}. Now try {phrase}.":
@@ -227,19 +228,19 @@ const korean = {
   "There it is": "바로 이것입니다",
   "Same keys to hide it. You can pick a different shortcut in Settings.":
     "같은 키를 누르면 숨겨집니다. 설정에서 다른 단축키를 선택할 수 있습니다.",
-  "No answer, so Opensky stopped": "응답이 없어 Opensky가 중지했습니다",
+  "No answer, so SkyVoice stopped": "응답이 없어 SkyVoice가 중지했습니다",
   Stopped: "중지됨",
-  "Opensky waits 24 seconds, then cancels to be safe.":
-    "Opensky는 24초 동안 기다린 뒤 안전을 위해 취소합니다.",
+  "SkyVoice waits 24 seconds, then cancels to be safe.":
+    "SkyVoice는 24초 동안 기다린 뒤 안전을 위해 취소합니다.",
   "Everything is still as it was, in case you cancelled by accident.":
     "모든 것이 그대로입니다. 실수로 취소했다면 다시 시도하세요.",
   Discard: "그만두기",
   "Ask me again": "다시 물어보기",
   "Did that work?": "제대로 되었나요?",
-  "Opensky couldn’t confirm the result. It stopped to avoid a second click.":
-    "Opensky가 결과를 확인하지 못했습니다. 두 번 클릭하지 않도록 멈췄습니다.",
+  "SkyVoice couldn’t confirm the result. It stopped to avoid a second click.":
+    "SkyVoice가 결과를 확인하지 못했습니다. 두 번 클릭하지 않도록 멈췄습니다.",
   "Look again": "다시 보기",
-  "Getting Opensky {version}": "Opensky {version} 받는 중",
+  "Getting SkyVoice {version}": "SkyVoice {version} 받는 중",
   "It restarts in a few seconds and keeps your settings.":
     "몇 초 안에 다시 시작되며 설정은 유지됩니다.",
   Restart: "다시 시작",
@@ -257,7 +258,7 @@ const korean = {
   "Connecting to ChatGPT": "ChatGPT에 연결 중",
   "There isn’t enough free space for the ChatGPT connector.":
     "ChatGPT 연결 프로그램을 설치할 공간이 부족합니다.",
-  "The ChatGPT connector didn’t arrive intact, so Opensky threw it away. Try again.":
+  "The ChatGPT connector didn’t arrive intact, so SkyVoice threw it away. Try again.":
     "ChatGPT 연결 프로그램이 온전하게 다운로드되지 않아 삭제했습니다. 다시 시도하세요.",
   "The ChatGPT connector couldn’t be downloaded. Check your internet connection.":
     "ChatGPT 연결 프로그램을 다운로드할 수 없습니다. 인터넷 연결을 확인하세요.",
@@ -268,10 +269,10 @@ const korean = {
   "Sign-in cancelled.": "로그인이 취소되었습니다.",
   "Turn on Voice first.": "먼저 음성을 켜세요.",
   "That setting couldn’t be changed.": "이 설정을 변경할 수 없습니다.",
-  "Opensky couldn’t see the screen.": "Opensky가 화면을 볼 수 없습니다.",
-  "Opensky couldn’t see the screen. Check screen capture in Windows Settings.":
-    "Opensky가 화면을 볼 수 없습니다. Windows 설정에서 화면 캡처를 확인하세요.",
-  "Opensky can’t turn this language into text on this computer yet. Type instead, or choose another language.":
+  "SkyVoice couldn’t see the screen.": "SkyVoice가 화면을 볼 수 없습니다.",
+  "SkyVoice couldn’t see the screen. Check screen capture in Windows Settings.":
+    "SkyVoice가 화면을 볼 수 없습니다. Windows 설정에서 화면 캡처를 확인하세요.",
+  "SkyVoice can’t turn this language into text on this computer yet. Type instead, or choose another language.":
     "아직 이 컴퓨터에서 이 언어를 텍스트로 변환할 수 없습니다. 대신 입력하거나 다른 언어를 선택하세요.",
   "Your plan has no model that can see the screen yet.":
     "현재 요금제에는 화면을 볼 수 있는 모델이 없습니다.",
@@ -326,22 +327,22 @@ const korean = {
   "Your server": "내 서버",
   "On-device AI": "기기 내 AI",
   "Use another AI": "다른 AI 사용",
-  "Opensky can’t hear you": "Opensky가 들을 수 없습니다",
-  "Check that the microphone is on and that Opensky may use it. You can still type.":
-    "마이크가 켜져 있고 Opensky가 사용할 수 있는지 확인하세요. 계속 입력할 수 있습니다.",
-  "Opensky isn’t allowed to click": "Opensky에 클릭 권한이 없습니다",
-  "Turn on “Click and type” and Opensky will finish this for you.":
-    "“클릭 및 입력”을 켜면 Opensky가 마무리합니다.",
+  "SkyVoice can’t hear you": "SkyVoice가 들을 수 없습니다",
+  "Check that the microphone is on and that SkyVoice may use it. You can still type.":
+    "마이크가 켜져 있고 SkyVoice가 사용할 수 있는지 확인하세요. 계속 입력할 수 있습니다.",
+  "SkyVoice isn’t allowed to click": "SkyVoice에 클릭 권한이 없습니다",
+  "Turn on “Click and type” and SkyVoice will finish this for you.":
+    "“클릭 및 입력”을 켜면 SkyVoice가 마무리합니다.",
   "Windows blocked this step": "Windows에서 이 단계를 차단했습니다",
   "An app running as administrator or a security program can cause this. Check the result and finish this step before you carry on.":
     "관리자 권한으로 실행 중인 앱이나 보안 프로그램 때문일 수 있습니다. 결과를 확인하고 이 단계를 직접 마친 뒤 계속하세요.",
   "ChatGPT needs a newer connector":
     "ChatGPT에 최신 연결 프로그램이 필요합니다",
-  "The one on {computer} is too old for this model. Opensky adds its own and leaves yours as it is.":
-    "{computer}에 있는 프로그램은 이 모델을 쓰기에 너무 오래되었습니다. Opensky가 자체 프로그램을 추가하며 기존 프로그램은 그대로 둡니다.",
+  "The one on {computer} is too old for this model. SkyVoice adds its own and leaves yours as it is.":
+    "{computer}에 있는 프로그램은 이 모델을 쓰기에 너무 오래되었습니다. SkyVoice가 자체 프로그램을 추가하며 기존 프로그램은 그대로 둡니다.",
   "Add it": "추가",
-  "This model needs a newer ChatGPT connector. Press Switch, then ChatGPT, and Opensky adds it.":
-    "이 모델에는 최신 ChatGPT 연결 프로그램이 필요합니다. ‘바꾸기’를 누르고 ChatGPT를 선택하면 Opensky가 추가합니다.",
+  "This model needs a newer ChatGPT connector. Press Switch, then ChatGPT, and SkyVoice adds it.":
+    "이 모델에는 최신 ChatGPT 연결 프로그램이 필요합니다. ‘바꾸기’를 누르고 ChatGPT를 선택하면 SkyVoice가 추가합니다.",
   "ChatGPT needs you to sign in": "ChatGPT에 로그인해야 합니다",
   "Sign in to carry on. Your settings are still here.":
     "계속하려면 로그인하세요. 설정은 그대로 있습니다.",
@@ -364,12 +365,12 @@ const korean = {
   "Can’t reach {service}": "{service}에 연결할 수 없습니다",
   "Check your internet connection. Quick commands like “Scroll down” still work.":
     "인터넷 연결을 확인하세요. “아래로 스크롤” 같은 빠른 명령은 계속 작동합니다.",
-  "The AI sent something Opensky can’t use. Try again, or use another AI.":
-    "AI가 보낸 내용을 Opensky가 사용할 수 없습니다. 다시 시도하거나 다른 AI를 사용하세요.",
-  "The AI used the same ID for two tool calls. Opensky stopped so nothing happens twice. Check your server, or use another AI.":
-    "AI가 도구 호출 두 번에 같은 ID를 사용했습니다. 같은 동작이 두 번 실행되지 않도록 Opensky가 멈췄습니다. 서버를 확인하거나 다른 AI를 사용하세요.",
-  "Opensky can’t do one of these steps. Say it another way, or use another AI.":
-    "Opensky가 이 단계 중 하나를 할 수 없습니다. 다르게 말하거나 다른 AI를 사용하세요.",
+  "The AI sent something SkyVoice can’t use. Try again, or use another AI.":
+    "AI가 보낸 내용을 SkyVoice가 사용할 수 없습니다. 다시 시도하거나 다른 AI를 사용하세요.",
+  "The AI used the same ID for two tool calls. SkyVoice stopped so nothing happens twice. Check your server, or use another AI.":
+    "AI가 도구 호출 두 번에 같은 ID를 사용했습니다. 같은 동작이 두 번 실행되지 않도록 SkyVoice가 멈췄습니다. 서버를 확인하거나 다른 AI를 사용하세요.",
+  "SkyVoice can’t do one of these steps. Say it another way, or use another AI.":
+    "SkyVoice가 이 단계 중 하나를 할 수 없습니다. 다르게 말하거나 다른 AI를 사용하세요.",
   "Your server isn’t answering": "서버가 응답하지 않습니다",
   "Check that {service} is open on {computer}.":
     "{computer}에서 {service}이(가) 열려 있는지 확인하세요.",
@@ -412,14 +413,14 @@ const korean = {
   "Tells you in plain words, and what to do next.":
     "쉬운 말로 설명하고 다음에 할 일을 알려 줍니다.",
   "You’re in control": "언제나 직접 제어합니다",
-  "Say or press Stop at any time to end what Opensky is doing.":
-    "언제든지 ‘중지’라고 말하거나 눌러 Opensky의 작업을 끝낼 수 있습니다.",
+  "Say or press Stop at any time to end what SkyVoice is doing.":
+    "언제든지 ‘중지’라고 말하거나 눌러 SkyVoice의 작업을 끝낼 수 있습니다.",
   "Some access is still off": "일부 권한이 아직 꺼져 있습니다",
   "You can turn it on now, or carry on and do it later.":
     "지금 켜거나 일단 계속하고 나중에 켤 수 있습니다.",
-  "Let Opensky help on screen": "Opensky가 화면에서 도울 수 있게 해 주세요",
-  "macOS asks you to allow two things. Drag Opensky into each list and you’re done.":
-    "macOS에서 두 가지를 허용해야 합니다. 각 목록에 Opensky를 끌어다 놓으면 끝입니다.",
+  "Let SkyVoice help on screen": "SkyVoice가 화면에서 도울 수 있게 해 주세요",
+  "macOS asks you to allow two things. Drag SkyVoice into each list and you’re done.":
+    "macOS에서 두 가지를 허용해야 합니다. 각 목록에 SkyVoice를 끌어다 놓으면 끝입니다.",
   "Your desktop asks once. Pick a screen, turn on remote interaction, then press Share.":
     "데스크톱에서 한 번 묻습니다. 화면을 선택하고 원격 상호작용을 켠 뒤 공유를 누르세요.",
   "This one happens on your real computer, and it’s easy to undo.":
@@ -429,13 +430,13 @@ const korean = {
   "How do I make text bigger?": "글자를 크게 하려면 어떻게 해?",
   "Ask how, and it shows you where to click.":
     "방법을 물으면 클릭할 곳을 보여 줍니다.",
-  "Click it yourself, or ask Opensky to do it.":
-    "직접 클릭하거나 Opensky에게 부탁하세요.",
+  "Click it yourself, or ask SkyVoice to do it.":
+    "직접 클릭하거나 SkyVoice에게 부탁하세요.",
   "Before it moves, sends or buys anything, it checks with you.":
     "무언가를 옮기거나 보내거나 구매하기 전에 먼저 확인합니다.",
   "That’s all it takes": "이게 전부입니다",
-  "Opensky always asks before a step like that.":
-    "Opensky는 이런 단계 전에 항상 확인합니다.",
+  "SkyVoice always asks before a step like that.":
+    "SkyVoice는 이런 단계 전에 항상 확인합니다.",
   "Menu bar": "메뉴 막대",
   Dock: "Dock",
   Tray: "트레이",
@@ -450,8 +451,8 @@ const korean = {
   "Say “Turn off” and the name.": "이름 뒤에 “꺼 줘”라고 말하세요.",
   "To the clipboard": "클립보드로",
   "Seconds of video": "초 길이의 영상",
-  "The local model isn’t part of this version of Opensky.":
-    "이 버전의 Opensky에는 로컬 모델이 포함되어 있지 않습니다.",
+  "The local model isn’t part of this version of SkyVoice.":
+    "이 버전의 SkyVoice에는 로컬 모델이 포함되어 있지 않습니다.",
   "I couldn’t locate that control.": "해당 항목을 찾을 수 없습니다.",
   "Ask a follow-up…": "이어서 질문하기…",
   Send: "보내기",
@@ -460,15 +461,15 @@ const korean = {
   "Recording, {now} of {total}": "녹화 중, {now} / {total}",
   Answer: "답변",
   Answering: "답변 중",
-  "Press + below the list, then choose Opensky. Finder shows where it is.":
-    "목록 아래의 +를 누르고 Opensky를 선택하세요. Finder에서 위치를 보여 줍니다.",
-  "Drag Opensky into the list": "Opensky를 목록으로 끌어다 놓으세요",
+  "Press + below the list, then choose SkyVoice. Finder shows where it is.":
+    "목록 아래의 +를 누르고 SkyVoice를 선택하세요. Finder에서 위치를 보여 줍니다.",
+  "Drag SkyVoice into the list": "SkyVoice를 목록으로 끌어다 놓으세요",
   "This turns on “Click and type”. Your Mac may ask for Touch ID.":
     "“클릭 및 입력”이 켜집니다. Mac에서 Touch ID를 요청할 수 있습니다.",
   "This turns on “See your screen”. If your Mac offers “Quit & Reopen”, choose it.":
     "“화면 보기”가 켜집니다. Mac에 “종료 후 다시 열기”가 나오면 선택하세요.",
   "Not now": "나중에",
-  "Add Opensky to the list": "Opensky를 목록에 추가",
+  "Add SkyVoice to the list": "SkyVoice를 목록에 추가",
   "A key is still held down. Press Ctrl, Shift and Alt once, then choose Carry on.":
     "키가 계속 눌려 있습니다. Ctrl, Shift, Alt를 한 번씩 누른 다음 계속하기를 선택하세요.",
   "Paused. You took over.": "일시 정지됨. 직접 조작하셨습니다.",
@@ -476,8 +477,8 @@ const korean = {
   "Carry on": "계속하기",
   Later: "나중에",
   "You can keep working.": "계속 작업하셔도 됩니다.",
-  "Opensky asks again": "Opensky가 다시 확인을 요청합니다",
-  "Opensky asks less now": "Opensky가 이제 덜 묻습니다",
+  "SkyVoice asks again": "SkyVoice가 다시 확인을 요청합니다",
+  "SkyVoice asks less now": "SkyVoice가 이제 덜 묻습니다",
   "It checks with you only when it matters, like before paying or deleting. You can go back to approving every step.":
     "결제나 삭제처럼 중요한 작업 전에만 확인합니다. 모든 단계를 승인하는 방식으로 되돌릴 수 있습니다.",
   "You switched AI, so it checks with you before anything that matters.":
@@ -502,7 +503,7 @@ const korean = {
   "Try again": "다시 시도",
   "Looking at your screen": "화면을 보는 중",
   "Couldn’t find that on your screen.": "화면에서 찾을 수 없습니다.",
-  "Ask Opensky": "Opensky에게 요청",
+  "Ask SkyVoice": "SkyVoice에게 요청",
   "Stop listening": "듣기 중지",
   "Settings…": "설정…",
   "Check for updates": "업데이트 확인",
@@ -538,7 +539,7 @@ const korean = {
   "Everything is on": "모두 켜져 있습니다",
   Shortcut: "단축키",
   "Not set": "설정되지 않음",
-  "Show Opensky in": "Opensky 표시 위치",
+  "Show SkyVoice in": "SkyVoice 표시 위치",
   Both: "둘 다",
   "Open at login": "로그인할 때 열기",
   More: "더 보기",
@@ -577,12 +578,12 @@ const korean = {
     "새 AI가 작동할 때까지 현재 AI가 유지됩니다.",
   "Say it instead of typing": "입력하는 대신 말하세요",
   "You can still type": "계속 입력할 수 있습니다",
-  "Start listening when Opensky opens": "Opensky를 열 때 듣기 시작",
-  "Start with “Hey Opensky”": "“Hey Opensky”로 시작",
+  "Start listening when SkyVoice opens": "SkyVoice를 열 때 듣기 시작",
+  "Start with “Hey SkyVoice”": "“Hey SkyVoice”로 시작",
   "Say it to begin without touching anything": "손을 대지 않고 말로 시작합니다",
   "The microphone stays on. Only {computer} listens for it.":
     "마이크가 계속 켜져 있습니다. {computer}에서만 이 말을 듣습니다.",
-  "Waiting for “Hey Opensky”": "“Hey Opensky”를 기다리는 중",
+  "Waiting for “Hey SkyVoice”": "“Hey SkyVoice”를 기다리는 중",
   "{service} hears you directly while you talk.":
     "말하는 동안 {service}에서 음성을 직접 듣습니다.",
   "Turn speech into text on {computer}": "{computer}에서 음성을 텍스트로 변환",
@@ -610,7 +611,8 @@ const korean = {
   "Slower. You approve each step.": "더 느립니다. 단계마다 승인합니다.",
   Never: "안 함",
   "Never asks": "확인하지 않음",
-  "Opensky acts without checking with you.": "Opensky가 확인 없이 작업합니다.",
+  "SkyVoice acts without checking with you.":
+    "SkyVoice가 확인 없이 작업합니다.",
   "A wrong click could send, buy or delete something. Stop still works at any time.":
     "잘못 클릭하면 전송, 구매 또는 삭제될 수 있습니다. 언제든지 중지할 수 있습니다.",
   "You can always say or press Stop.":
@@ -624,8 +626,8 @@ const korean = {
   "The test picture was discarded.": "테스트 화면을 삭제했습니다.",
   "One window only is on. Screen test skipped.":
     "창 하나만 사용 중이라 화면 테스트를 건너뛰었습니다.",
-  "Turn on screen access and reopen Opensky.":
-    "화면 접근을 허용하고 Opensky를 다시 여세요.",
+  "Turn on screen access and reopen SkyVoice.":
+    "화면 접근을 허용하고 SkyVoice를 다시 여세요.",
   Display: "디스플레이",
   "Check your display selection in More.":
     "더보기에서 선택한 디스플레이를 확인하세요.",
@@ -676,14 +678,14 @@ const korean = {
   "Look again only checks the result.": "다시 보기는 결과만 확인합니다.",
   "Scroll sent": "스크롤 명령 전송됨",
   "Testing…": "테스트 중…",
-  "Your desktop doesn’t let apps set this. Add a shortcut in its keyboard settings that opens Opensky.":
-    "이 데스크톱에서는 앱이 단축키를 설정할 수 없습니다. 키보드 설정에서 Opensky를 여는 단축키를 추가하세요.",
-  "Opens and hides Opensky from any app.":
-    "어떤 앱에서든 Opensky를 열고 숨깁니다.",
+  "Your desktop doesn’t let apps set this. Add a shortcut in its keyboard settings that opens SkyVoice.":
+    "이 데스크톱에서는 앱이 단축키를 설정할 수 없습니다. 키보드 설정에서 SkyVoice를 여는 단축키를 추가하세요.",
+  "Opens and hides SkyVoice from any app.":
+    "어떤 앱에서든 SkyVoice를 열고 숨깁니다.",
   "What you can say": "말할 수 있는 명령",
   "Quick commands that skip your AI": "AI를 거치지 않는 빠른 명령",
   Instructions: "지침",
-  "How Opensky should work with you": "Opensky가 작업하는 방식",
+  "How SkyVoice should work with you": "SkyVoice가 작업하는 방식",
   "Pause when I move the mouse": "마우스를 움직이면 일시 정지",
   Easily: "민감하게",
   Less: "둔감하게",
@@ -701,14 +703,15 @@ const korean = {
     "요청과 함께 {service}(으)로 전송됩니다. 비밀번호는 입력하지 마세요.",
   Save: "저장",
   "Check every day": "매일 확인",
-  "Opensky keeps itself up to date": "Opensky가 스스로 최신 상태를 유지합니다",
+  "SkyVoice keeps itself up to date":
+    "SkyVoice가 스스로 최신 상태를 유지합니다",
   "Once a day, it gets new versions from GitHub and installs them when you quit. GitHub sees your internet address, but nothing you say or do.":
     "하루에 한 번 GitHub에서 새 버전을 받아 종료할 때 설치합니다. GitHub에는 인터넷 주소만 보이고, 말하거나 하는 일은 전달되지 않습니다.",
   "This copy can’t update itself. Download the new one.":
     "이 앱은 스스로 업데이트할 수 없습니다. 새 버전을 다운로드하세요.",
   "Update automatically": "자동으로 업데이트",
   "Restart to update": "다시 시작하여 업데이트",
-  "Opensky checks for updates": "Opensky가 업데이트를 확인합니다",
+  "SkyVoice checks for updates": "SkyVoice가 업데이트를 확인합니다",
   "Once a day, it asks GitHub if there’s a new version. GitHub sees your internet address, but nothing you say or do.":
     "하루에 한 번 GitHub에 새 버전이 있는지 확인합니다. GitHub에는 인터넷 주소만 보이고, 말하거나 하는 일은 전달되지 않습니다.",
   "Keep on": "계속 켜 두기",
@@ -730,21 +733,21 @@ const korean = {
   Back: "뒤로",
   "Step {now} of {total}": "{total}단계 중 {now}단계",
   "Your computer, by voice": "목소리로 쓰는 컴퓨터",
-  "Say what you want, or type it. Opensky sees your screen and does the clicking.":
-    "원하는 것을 말하거나 입력하세요. Opensky가 화면을 보고 대신 클릭합니다.",
-  "Set up Opensky": "Opensky 설정하기",
+  "Say what you want, or type it. SkyVoice sees your screen and does the clicking.":
+    "원하는 것을 말하거나 입력하세요. SkyVoice가 화면을 보고 대신 클릭합니다.",
+  "Set up SkyVoice": "SkyVoice 설정하기",
   "Voice needs one more step": "음성을 쓰려면 한 단계가 더 필요합니다",
-  "This copy of Opensky came without speech. You can add it with a short guide, or type for now.":
-    "이 Opensky에는 음성 기능이 들어 있지 않습니다. 짧은 안내를 따라 추가하거나 지금은 입력하세요.",
+  "This copy of SkyVoice came without speech. You can add it with a short guide, or type for now.":
+    "이 SkyVoice에는 음성 기능이 들어 있지 않습니다. 짧은 안내를 따라 추가하거나 지금은 입력하세요.",
   "Open the guide": "안내 열기",
   "Type for now": "지금은 입력하기",
   "The microphone is off": "마이크가 꺼져 있습니다",
   "Microphone is off": "마이크 꺼짐",
-  "Wrong button? Easy to fix. macOS only asks once, so the switch is now in System Settings. Opensky takes you straight to it.":
-    "잘못 누르셨나요? 쉽게 고칠 수 있습니다. macOS는 한 번만 묻기 때문에 이제 시스템 설정에서 켜야 합니다. Opensky가 바로 열어 드립니다.",
-  "Windows keeps the switch in Settings. Opensky takes you straight to it.":
-    "Windows에서는 설정에서 켤 수 있습니다. Opensky가 바로 열어 드립니다.",
-  "Let Opensky hear you": "Opensky가 들을 수 있게 해 주세요",
+  "Wrong button? Easy to fix. macOS only asks once, so the switch is now in System Settings. SkyVoice takes you straight to it.":
+    "잘못 누르셨나요? 쉽게 고칠 수 있습니다. macOS는 한 번만 묻기 때문에 이제 시스템 설정에서 켜야 합니다. SkyVoice가 바로 열어 드립니다.",
+  "Windows keeps the switch in Settings. SkyVoice takes you straight to it.":
+    "Windows에서는 설정에서 켤 수 있습니다. SkyVoice가 바로 열어 드립니다.",
+  "Let SkyVoice hear you": "SkyVoice가 들을 수 있게 해 주세요",
   "Press the button, then choose Allow when your Mac asks. Your speech turns into text right on this Mac.":
     "버튼을 누르고 Mac에서 물으면 ‘허용’을 선택하세요. 음성은 이 Mac에서 바로 텍스트로 변환됩니다.",
   "Press the button and start talking. Your speech turns into text right on this computer.":
@@ -776,14 +779,14 @@ const korean = {
   "Click “{name}”?": "“{name}”을(를) 클릭할까요?",
   "Double-click “{name}”?": "“{name}”을(를) 두 번 클릭할까요?",
   "Right-click “{name}”?": "“{name}”을(를) 마우스 오른쪽 버튼으로 클릭할까요?",
-  "Opensky will press {keys} in {app}.":
-    "Opensky가 {app}에서 {keys} 키를 누릅니다.",
-  "Opensky will press {keys}.": "Opensky가 {keys} 키를 누릅니다.",
-  "Opensky will click “{name}” in {app}.":
-    "Opensky가 {app}에서 “{name}”을(를) 클릭합니다.",
-  "Opensky will click “{name}”.": "Opensky가 “{name}”을(를) 클릭합니다.",
-  "Opensky can’t read what this button does. Check the picture first.":
-    "Opensky가 이 버튼의 기능을 읽을 수 없습니다. 먼저 그림을 확인하세요.",
+  "SkyVoice will press {keys} in {app}.":
+    "SkyVoice가 {app}에서 {keys} 키를 누릅니다.",
+  "SkyVoice will press {keys}.": "SkyVoice가 {keys} 키를 누릅니다.",
+  "SkyVoice will click “{name}” in {app}.":
+    "SkyVoice가 {app}에서 “{name}”을(를) 클릭합니다.",
+  "SkyVoice will click “{name}”.": "SkyVoice가 “{name}”을(를) 클릭합니다.",
+  "SkyVoice can’t read what this button does. Check the picture first.":
+    "SkyVoice가 이 버튼의 기능을 읽을 수 없습니다. 먼저 그림을 확인하세요.",
   "Pay for this?": "결제할까요?",
   "Don’t pay": "결제 안 함",
   "Delete this?": "삭제할까요?",
@@ -819,10 +822,10 @@ const korean = {
     "먼저 끝까지 스크롤하거나 {keys}을(를) 누르세요",
   "Starting voice…": "음성 인식 시작 중…",
 
-  "Part of Opensky’s voice is missing. Install Opensky again to use it. You can still type.":
-    "Opensky의 음성 인식 구성 요소가 일부 없습니다. 사용하려면 Opensky를 다시 설치하세요. 텍스트 입력은 계속 사용할 수 있습니다.",
-  "Voice couldn’t start. Try again, or reopen Opensky. You can still type.":
-    "음성 인식을 시작하지 못했습니다. 다시 시도하거나 Opensky를 다시 여세요. 텍스트 입력은 계속 사용할 수 있습니다.",
+  "Part of SkyVoice’s voice is missing. Install SkyVoice again to use it. You can still type.":
+    "SkyVoice의 음성 인식 구성 요소가 일부 없습니다. 사용하려면 SkyVoice를 다시 설치하세요. 텍스트 입력은 계속 사용할 수 있습니다.",
+  "Voice couldn’t start. Try again, or reopen SkyVoice. You can still type.":
+    "음성 인식을 시작하지 못했습니다. 다시 시도하거나 SkyVoice를 다시 여세요. 텍스트 입력은 계속 사용할 수 있습니다.",
   "Voice stopped unexpectedly. Try again.":
     "음성 인식이 예기치 않게 중단되었습니다. 다시 시도하세요.",
   "Your computer’s memory is full. Close some apps or browser tabs, then try again.":
@@ -830,7 +833,7 @@ const korean = {
   "Unknown connection.": "알 수 없는 연결 방식입니다.",
   "Use a locally installed model.": "이 컴퓨터에 설치된 모델을 사용하세요.",
   "Select a supported Gemini Live model.":
-    "Opensky에서 지원하는 Gemini Live 모델을 선택하세요.",
+    "SkyVoice에서 지원하는 Gemini Live 모델을 선택하세요.",
   "Select an available ChatGPT vision model in Settings.":
     "설정에서 화면을 볼 수 있는 ChatGPT 모델을 선택하세요.",
   "Choose Vercel AI Gateway for this key.":
@@ -873,8 +876,8 @@ const korean = {
   "Paused · GNOME couldn’t confirm your keyboard layout.":
     "일시 중지 · GNOME에서 키보드 배열을 확인할 수 없습니다.",
 
-  "Focus a window before opening Opensky.":
-    "Opensky를 열기 전에 대상 창을 선택하세요.",
+  "Focus a window before opening SkyVoice.":
+    "SkyVoice를 열기 전에 대상 창을 선택하세요.",
 
   "Use one active display on niri or Sway.":
     "niri 또는 Sway에서는 디스플레이 하나만 활성화하세요.",
@@ -896,7 +899,7 @@ const korean = {
   "This desktop can’t show numbers yet. Say what to click instead.":
     "이 데스크톱에서는 아직 번호를 표시할 수 없습니다. 대신 클릭할 항목을 말하세요.",
   "Button names": "버튼 이름",
-  "Opensky can number buttons.": "버튼에 번호를 붙일 수 있습니다.",
+  "SkyVoice can number buttons.": "버튼에 번호를 붙일 수 있습니다.",
   "Install at-spi2-core, python3-dbus and python3-xlib.":
     "at-spi2-core, python3-dbus, python3-xlib를 설치하세요.",
   "Stop live sharing before showing numbers.":
@@ -915,8 +918,8 @@ const korean = {
     "일반 앱만 제어할 수 있습니다. 관리자 권한으로 실행되는 창은 Windows가 보호합니다.",
   "Microphone access is restricted by this Mac’s policy.":
     "이 Mac의 정책에 따라 마이크 접근이 제한됩니다.",
-  "Turn on Opensky in System Settings → Privacy & Security → Microphone. Then quit and reopen Opensky.":
-    "시스템 설정 → 개인정보 보호 및 보안 → 마이크에서 Opensky를 켠 후 Opensky를 종료하고 다시 여세요.",
+  "Turn on SkyVoice in System Settings → Privacy & Security → Microphone. Then quit and reopen SkyVoice.":
+    "시스템 설정 → 개인정보 보호 및 보안 → 마이크에서 SkyVoice를 켠 후 SkyVoice를 종료하고 다시 여세요.",
   "Install python3 and recheck.": "python3를 설치한 후 다시 확인하세요.",
   "Use GNOME, Hyprland or an X11 session.":
     "GNOME, Hyprland 또는 X11 세션을 사용하세요.",
@@ -929,8 +932,8 @@ const korean = {
   "X11 input via xdotool.": "xdotool을 통해 X11 입력을 제어합니다.",
   "Install grim to capture your display.":
     "화면을 캡처하려면 grim을 설치하세요.",
-  "Drag to move Opensky": "드래그하여 Opensky 이동",
-  "Ask Opensky…": "Opensky에 요청하세요…",
+  "Drag to move SkyVoice": "드래그하여 SkyVoice 이동",
+  "Ask SkyVoice…": "SkyVoice에 요청하세요…",
   Command: "명령",
   Settings: "설정",
   Close: "닫기",
@@ -959,10 +962,11 @@ const korean = {
   Listening: "듣는 중",
   Working: "작업 중",
 
-  "Quit Opensky": "Opensky 종료",
-  "Opensky · Sharing screen and microphone": "Opensky · 화면 및 마이크 공유 중",
-  "Opensky · Listening": "Opensky · 듣는 중",
-  "Opensky · Working": "Opensky · 작업 중",
+  "Quit SkyVoice": "SkyVoice 종료",
+  "SkyVoice · Sharing screen and microphone":
+    "SkyVoice · 화면 및 마이크 공유 중",
+  "SkyVoice · Listening": "SkyVoice · 듣는 중",
+  "SkyVoice · Working": "SkyVoice · 작업 중",
   "Listening…": "듣는 중…",
 
   "Whisper didn’t recognize a command. Try again or type it.":
@@ -1069,9 +1073,9 @@ const korean = {
     "클립보드 내용이 바뀌어 붙여넣지 않았습니다.",
   "Couldn’t put your clipboard back.":
     "이전 클립보드 내용을 복원하지 못했습니다.",
-  "Opensky could not enable start at login.":
+  "SkyVoice could not enable start at login.":
     "“로그인할 때 열기” 설정을 켜지 못했습니다.",
-  "Opensky could not disable start at login.":
+  "SkyVoice could not disable start at login.":
     "“로그인할 때 열기” 설정을 끄지 못했습니다.",
   "Can't verify the display selected in GNOME.":
     "GNOME에서 선택한 화면을 확인할 수 없습니다.",
@@ -1127,14 +1131,14 @@ const korean = {
 const simplifiedChinese = {
   "Paused · Open the app in Wayland mode to type.":
     "已暂停 · 请以 Wayland 模式打开应用以便输入。",
-  "Opensky checks one picture of your screen on this computer, then discards it.":
-    "Opensky 会在这台电脑上检查一张屏幕截图，然后将其删除。",
+  "SkyVoice checks one picture of your screen on this computer, then discards it.":
+    "SkyVoice 会在这台电脑上检查一张屏幕截图，然后将其删除。",
   "Check screen": "检查屏幕",
   "Replace text in “{name}”?": "替换“{name}”中的文字？",
   "Choose an option for “{name}”?": "为“{name}”选择选项？",
   "Inside “{scope}”.": "位于“{scope}”内。",
-  "Opensky couldn’t confirm the change. Check the page before continuing.":
-    "Opensky 无法确认更改。请先检查页面再继续。",
+  "SkyVoice couldn’t confirm the change. Check the page before continuing.":
+    "SkyVoice 无法确认更改。请先检查页面再继续。",
   "Open a site first. Type “open browser” followed by its https:// address.":
     "请先打开网站。在“open browser”后输入 https:// 地址。",
   "Keep one matching control in view and check its name.":
@@ -1155,8 +1159,8 @@ const simplifiedChinese = {
   "Workflow draft discarded.": "已丢弃工作流草稿。",
   "That name is taken. Change it or press Escape to discard the draft.":
     "名称已被使用。请更改名称，或按 Esc 丢弃草稿。",
-  "Couldn’t save the workflow. Check that Opensky can write to its data folder.":
-    "无法保存工作流。请确认 Opensky 可以写入其数据文件夹。",
+  "Couldn’t save the workflow. Check that SkyVoice can write to its data folder.":
+    "无法保存工作流。请确认 SkyVoice 可以写入其数据文件夹。",
   "Check the name and steps. Use {{text}} for typing. Escape discards the draft.":
     "请检查名称和步骤。用 {{text}} 表示要输入的文本。按 Esc 丢弃草稿。",
   "Type commands, then “review workflow”. Text and clicks become placeholders. Escape discards the draft.":
@@ -1173,8 +1177,8 @@ const simplifiedChinese = {
   "Type browser commands in the bar.": "请在输入栏中键入浏览器命令。",
   Cancelled: "已取消",
   "Paused · Waiting for a new screen.": "已暂停 · 正在等待新画面。",
-  "Opensky did the first part, but can’t tell if it’s finished. Check the screen, then ask for the next step.":
-    "Opensky 已完成第一部分，但无法确定是否已全部完成。请查看屏幕，然后提出下一步。",
+  "SkyVoice did the first part, but can’t tell if it’s finished. Check the screen, then ask for the next step.":
+    "SkyVoice 已完成第一部分，但无法确定是否已全部完成。请查看屏幕，然后提出下一步。",
   "Your voice and the screen with the active window go to {service} until you stop.":
     "在你停止前，语音和活动窗口所在的屏幕会发送给 {service}。",
   "Your voice and the screen with the active window go to {service} until you stop. This can cost money.":
@@ -1183,8 +1187,8 @@ const simplifiedChinese = {
     "在你停止之前，声音和屏幕会持续发送给 {service}。可能会产生费用。",
   "Encrypted on {computer}. Only ever sent to Google. On its free plan, Google may use what you send to improve its products.":
     "在{computer}上加密保存。只会发送给 Google。使用免费版时，Google 可能会用你发送的内容改进其产品。",
-  "Stop what Opensky is doing, then check for updates again to restart.":
-    "请先停止 Opensky 的操作，然后再次检查更新以重新启动。",
+  "Stop what SkyVoice is doing, then check for updates again to restart.":
+    "请先停止 SkyVoice 的操作，然后再次检查更新以重新启动。",
   "ChatGPT isn’t connected yet": "ChatGPT 尚未连接",
   "Nothing has changed. You can try again or choose another way.":
     "没有任何更改。你可以重试或选择其他方式。",
@@ -1196,15 +1200,15 @@ const simplifiedChinese = {
   "Pick the best model on your plan": "选择你套餐中最合适的模型",
   "Needs to see the screen and answer quickly": "需要能看屏幕并快速回答",
   "Connecting ChatGPT": "正在连接 ChatGPT",
-  "Opensky handles each of these for you.": "Opensky 会替你完成每一步。",
+  "SkyVoice handles each of these for you.": "SkyVoice 会替你完成每一步。",
   "{done} of {total} MB": "{done} / {total} MB",
   "{done} of {total} GB": "{done} / {total} GB",
   Added: "已添加",
   "ChatGPT is ready": "ChatGPT 已就绪",
-  "Opensky keeps {model}. You can change it in Settings.":
-    "Opensky 继续使用 {model}。你可以在设置中更改。",
-  "Opensky picked {model}. You can change it in Settings.":
-    "Opensky 选择了 {model}。你可以在设置中更改。",
+  "SkyVoice keeps {model}. You can change it in Settings.":
+    "SkyVoice 继续使用 {model}。你可以在设置中更改。",
+  "SkyVoice picked {model}. You can change it in Settings.":
+    "SkyVoice 选择了 {model}。你可以在设置中更改。",
   "Enough memory": "内存充足",
   "Enough storage": "存储空间充足",
   "Good at questions and simple steps. ChatGPT does better at longer tasks.":
@@ -1221,30 +1225,30 @@ const simplifiedChinese = {
   Checking: "正在检查",
   "The download stopped. What’s here is kept. Check your internet connection, then carry on.":
     "下载已停止。已下载的部分会保留。请检查网络连接，然后继续。",
-  "Opensky couldn’t verify the server’s certificate. Check this computer’s clock, or ask whoever runs your network.":
+  "SkyVoice couldn’t verify the server’s certificate. Check this computer’s clock, or ask whoever runs your network.":
     "无法验证下载服务器的证书。请检查这台电脑的日期和时间，或联系网络管理员。",
   "Check again": "重新检查",
   Resume: "继续下载",
-  "This needs the Opensky app for macOS or Windows. Connect Ollama or another server instead.":
-    "这需要 macOS 或 Windows 版 Opensky 应用。你可以改为连接 Ollama 或其他服务器。",
+  "This needs the SkyVoice app for macOS or Windows. Connect Ollama or another server instead.":
+    "这需要 macOS 或 Windows 版 SkyVoice 应用。你可以改为连接 Ollama 或其他服务器。",
   "This model needs more memory than {computer} has. ChatGPT or an API key works well here.":
     "这个模型需要的内存超过了{computer}。使用 ChatGPT 或 API 密钥效果会很好。",
   "Paste a key": "粘贴密钥",
   "Checking…": "正在检查…",
   "Not accepted": "未被接受",
-  "Encrypted on {computer}. Only ever sent to {service}, never to Opensky.":
-    "在{computer}上加密保存。只会发送给 {service}，绝不会发送给 Opensky。",
+  "Encrypted on {computer}. Only ever sent to {service}, never to SkyVoice.":
+    "在{computer}上加密保存。只会发送给 {service}，绝不会发送给 SkyVoice。",
   "Encrypted on {computer}. Only ever sent to the service it belongs to.":
     "在{computer}上加密保存。只会发送给它所属的服务。",
   "A few services use keys like this. Which one is yours from?":
     "有几个服务使用这种密钥。你的来自哪一个？",
-  "Opensky doesn’t recognize this key. It works with keys from":
-    "Opensky 无法识别这个密钥。它支持以下服务的密钥",
+  "SkyVoice doesn’t recognize this key. It works with keys from":
+    "SkyVoice 无法识别这个密钥。它支持以下服务的密钥",
   "Works with keys from these. Choose one to get a key.":
     "支持以下服务的密钥。选择一个即可获取密钥。",
   "Paste your API key": "粘贴你的 API 密钥",
-  "Opensky works out who it’s from and suggests a model. You’ll find more in Settings.":
-    "Opensky 会识别它的来源并推荐模型。设置中还有更多选择。",
+  "SkyVoice works out who it’s from and suggests a model. You’ll find more in Settings.":
+    "SkyVoice 会识别它的来源并推荐模型。设置中还有更多选择。",
   "Server address": "服务器地址",
   "Key, only if your server needs one": "密钥（仅当服务器需要时）",
   Connect: "连接",
@@ -1267,10 +1271,10 @@ const simplifiedChinese = {
     "那里没有响应。请检查服务器是否已开启、是否允许其他电脑连接，以及是否在同一网络中。",
   "Anything that speaks the OpenAI API works, like Ollama, LM Studio or vLLM.":
     "任何支持 OpenAI API 的服务器都可以，例如 Ollama、LM Studio 或 vLLM。",
-  "Off. Opensky can explain and point, but can’t click.":
-    "已关闭。Opensky 可以讲解和指示，但无法点按。",
-  "Off. Opensky can’t find things on your screen.":
-    "已关闭。Opensky 无法在屏幕上查找内容。",
+  "Off. SkyVoice can explain and point, but can’t click.":
+    "已关闭。SkyVoice 可以讲解和指示，但无法点按。",
+  "Off. SkyVoice can’t find things on your screen.":
+    "已关闭。SkyVoice 无法在屏幕上查找内容。",
   "Continue for now": "暂时继续",
   "Open System Settings": "打开系统设置",
   "Choose a screen": "选择屏幕",
@@ -1301,14 +1305,14 @@ const simplifiedChinese = {
   "No AI yet.": "尚未选择 AI。",
   "Screen access": "屏幕权限",
   "Screen access is off.": "屏幕权限已关闭。",
-  "Opensky is ready": "Opensky 已准备就绪",
+  "SkyVoice is ready": "SkyVoice 已准备就绪",
   "Press {keys} whenever you need it. It’s also in your menu bar and Dock.":
     "需要时按 {keys}。它也在菜单栏和程序坞中。",
   "Press {keys} whenever you need it. It’s also in your tray and taskbar.":
     "需要时按 {keys}。它也在托盘和任务栏中。",
   "Open it from the tray whenever you need it.": "需要时从托盘打开。",
   "Open it from the menu bar whenever you need it.": "需要时从菜单栏打开。",
-  "Start using Opensky": "开始使用 Opensky",
+  "Start using SkyVoice": "开始使用 SkyVoice",
   "Voice couldn’t start. You can skip this and type, then try again later.":
     "无法启动语音。你可以跳过并打字，稍后再试。",
   "Heard {words}. Now try {phrase}.": "听到了{words}。现在试试{phrase}。",
@@ -1318,19 +1322,19 @@ const simplifiedChinese = {
   "There it is": "就是它",
   "Same keys to hide it. You can pick a different shortcut in Settings.":
     "按相同的键即可隐藏。你可以在设置中更换快捷键。",
-  "No answer, so Opensky stopped": "没有回应，Opensky 已停止",
+  "No answer, so SkyVoice stopped": "没有回应，SkyVoice 已停止",
   Stopped: "已停止",
-  "Opensky waits 24 seconds, then cancels to be safe.":
-    "Opensky 会等待 24 秒，然后为安全起见取消。",
+  "SkyVoice waits 24 seconds, then cancels to be safe.":
+    "SkyVoice 会等待 24 秒，然后为安全起见取消。",
   "Everything is still as it was, in case you cancelled by accident.":
     "一切保持原样，如果你是误取消，可以重试。",
   Discard: "放弃",
   "Ask me again": "再问我一次",
   "Did that work?": "成功了吗？",
-  "Opensky couldn’t confirm the result. It stopped to avoid a second click.":
-    "Opensky 无法确认结果。为避免重复点按，它已停止。",
+  "SkyVoice couldn’t confirm the result. It stopped to avoid a second click.":
+    "SkyVoice 无法确认结果。为避免重复点按，它已停止。",
   "Look again": "再看一次",
-  "Getting Opensky {version}": "正在下载 Opensky {version}",
+  "Getting SkyVoice {version}": "正在下载 SkyVoice {version}",
   "It restarts in a few seconds and keeps your settings.":
     "几秒内会重新启动，并保留你的设置。",
   Restart: "重新启动",
@@ -1348,17 +1352,17 @@ const simplifiedChinese = {
   "Connecting to ChatGPT": "正在连接到 ChatGPT",
   "There isn’t enough free space for the ChatGPT connector.":
     "可用空间不足，无法安装 ChatGPT 连接器。",
-  "The ChatGPT connector didn’t arrive intact, so Opensky threw it away. Try again.":
-    "ChatGPT 连接器下载不完整，Opensky 已将其删除。请重试。",
+  "The ChatGPT connector didn’t arrive intact, so SkyVoice threw it away. Try again.":
+    "ChatGPT 连接器下载不完整，SkyVoice 已将其删除。请重试。",
   "The ChatGPT connector couldn’t be downloaded. Check your internet connection.":
     "无法下载 ChatGPT 连接器。请检查网络连接。",
   "Turn on Voice first.": "请先打开语音。",
   "That setting couldn’t be changed.": "无法更改此设置。",
-  "Opensky couldn’t see the screen.": "Opensky 无法看到屏幕。",
-  "Opensky couldn’t see the screen. Check screen capture in Windows Settings.":
-    "Opensky 无法看到屏幕。请在 Windows 设置中检查屏幕捕获设置。",
-  "Opensky can’t turn this language into text on this computer yet. Type instead, or choose another language.":
-    "Opensky 目前无法在这台电脑上将此语言转成文字。请改用打字，或选择其他语言。",
+  "SkyVoice couldn’t see the screen.": "SkyVoice 无法看到屏幕。",
+  "SkyVoice couldn’t see the screen. Check screen capture in Windows Settings.":
+    "SkyVoice 无法看到屏幕。请在 Windows 设置中检查屏幕捕获设置。",
+  "SkyVoice can’t turn this language into text on this computer yet. Type instead, or choose another language.":
+    "SkyVoice 目前无法在这台电脑上将此语言转成文字。请改用打字，或选择其他语言。",
   "Your plan has no model that can see the screen yet.":
     "你的套餐中还没有能查看屏幕的模型。",
   "None of its models can see pictures. Load one that can, or type its name.":
@@ -1409,21 +1413,21 @@ const simplifiedChinese = {
   "Your server": "你的服务器",
   "On-device AI": "本机 AI",
   "Use another AI": "使用其他 AI",
-  "Opensky can’t hear you": "Opensky 听不到你",
-  "Check that the microphone is on and that Opensky may use it. You can still type.":
-    "请检查麦克风是否已打开，以及 Opensky 是否可以使用它。你仍可以打字。",
-  "Opensky isn’t allowed to click": "Opensky 没有点按权限",
-  "Turn on “Click and type” and Opensky will finish this for you.":
-    "打开“点按和输入”，Opensky 就会替你完成。",
+  "SkyVoice can’t hear you": "SkyVoice 听不到你",
+  "Check that the microphone is on and that SkyVoice may use it. You can still type.":
+    "请检查麦克风是否已打开，以及 SkyVoice 是否可以使用它。你仍可以打字。",
+  "SkyVoice isn’t allowed to click": "SkyVoice 没有点按权限",
+  "Turn on “Click and type” and SkyVoice will finish this for you.":
+    "打开“点按和输入”，SkyVoice 就会替你完成。",
   "Windows blocked this step": "Windows 阻止了这一步操作",
   "An app running as administrator or a security program can cause this. Check the result and finish this step before you carry on.":
     "这可能是由以管理员身份运行的应用或安全软件造成的。请检查结果，手动完成这一步后再继续。",
   "ChatGPT needs a newer connector": "ChatGPT 需要更新的连接器",
-  "The one on {computer} is too old for this model. Opensky adds its own and leaves yours as it is.":
-    "{computer}上的连接器太旧，无法使用此模型。Opensky 会添加自己的连接器，你原有的保持不变。",
+  "The one on {computer} is too old for this model. SkyVoice adds its own and leaves yours as it is.":
+    "{computer}上的连接器太旧，无法使用此模型。SkyVoice 会添加自己的连接器，你原有的保持不变。",
   "Add it": "添加",
-  "This model needs a newer ChatGPT connector. Press Switch, then ChatGPT, and Opensky adds it.":
-    "此模型需要更新的 ChatGPT 连接器。点击“切换”，再选择 ChatGPT，Opensky 就会添加。",
+  "This model needs a newer ChatGPT connector. Press Switch, then ChatGPT, and SkyVoice adds it.":
+    "此模型需要更新的 ChatGPT 连接器。点击“切换”，再选择 ChatGPT，SkyVoice 就会添加。",
   "ChatGPT needs you to sign in": "ChatGPT 需要你登录",
   "Sign in to carry on. Your settings are still here.":
     "登录后即可继续。你的设置仍在。",
@@ -1446,12 +1450,12 @@ const simplifiedChinese = {
   "Can’t reach {service}": "无法连接 {service}",
   "Check your internet connection. Quick commands like “Scroll down” still work.":
     "请检查网络连接。“向下滚动”等快捷指令仍然可用。",
-  "The AI sent something Opensky can’t use. Try again, or use another AI.":
-    "Opensky 无法使用 AI 发来的内容。请重试，或使用其他 AI。",
-  "The AI used the same ID for two tool calls. Opensky stopped so nothing happens twice. Check your server, or use another AI.":
-    "AI 在两次工具调用中使用了相同的 ID。为避免重复操作，Opensky 已停止。请检查你的服务器，或使用其他 AI。",
-  "Opensky can’t do one of these steps. Say it another way, or use another AI.":
-    "Opensky 无法完成其中一个步骤。请换一种说法，或使用其他 AI。",
+  "The AI sent something SkyVoice can’t use. Try again, or use another AI.":
+    "SkyVoice 无法使用 AI 发来的内容。请重试，或使用其他 AI。",
+  "The AI used the same ID for two tool calls. SkyVoice stopped so nothing happens twice. Check your server, or use another AI.":
+    "AI 在两次工具调用中使用了相同的 ID。为避免重复操作，SkyVoice 已停止。请检查你的服务器，或使用其他 AI。",
+  "SkyVoice can’t do one of these steps. Say it another way, or use another AI.":
+    "SkyVoice 无法完成其中一个步骤。请换一种说法，或使用其他 AI。",
   "Your server isn’t answering": "你的服务器没有响应",
   "Check that {service} is open on {computer}.":
     "请检查 {service} 是否已在{computer}上打开。",
@@ -1493,14 +1497,14 @@ const simplifiedChinese = {
   "Tells you in plain words, and what to do next.":
     "用简单的话解释，并告诉你下一步。",
   "You’re in control": "一切由你掌控",
-  "Say or press Stop at any time to end what Opensky is doing.":
-    "随时说“停止”或按停止，即可结束 Opensky 的操作。",
+  "Say or press Stop at any time to end what SkyVoice is doing.":
+    "随时说“停止”或按停止，即可结束 SkyVoice 的操作。",
   "Some access is still off": "部分权限仍未打开",
   "You can turn it on now, or carry on and do it later.":
     "你可以现在打开，也可以继续，稍后再设置。",
-  "Let Opensky help on screen": "让 Opensky 在屏幕上协助你",
-  "macOS asks you to allow two things. Drag Opensky into each list and you’re done.":
-    "macOS 需要你允许两项权限。将 Opensky 拖入每个列表即可。",
+  "Let SkyVoice help on screen": "让 SkyVoice 在屏幕上协助你",
+  "macOS asks you to allow two things. Drag SkyVoice into each list and you’re done.":
+    "macOS 需要你允许两项权限。将 SkyVoice 拖入每个列表即可。",
   "Your desktop asks once. Pick a screen, turn on remote interaction, then press Share.":
     "桌面只会询问一次。选择屏幕，打开远程交互，然后按“共享”。",
   "This one happens on your real computer, and it’s easy to undo.":
@@ -1508,13 +1512,13 @@ const simplifiedChinese = {
   "Ask to switch it back whenever you like.": "随时可以让它切换回来。",
   "How do I make text bigger?": "怎么把文字放大？",
   "Ask how, and it shows you where to click.": "问它怎么做，它会告诉你点哪里。",
-  "Click it yourself, or ask Opensky to do it.":
-    "你可以自己点按，或让 Opensky 来做。",
+  "Click it yourself, or ask SkyVoice to do it.":
+    "你可以自己点按，或让 SkyVoice 来做。",
   "Before it moves, sends or buys anything, it checks with you.":
     "在移动、发送或购买任何内容之前，它会先询问你。",
   "That’s all it takes": "就这么简单",
-  "Opensky always asks before a step like that.":
-    "执行这类步骤前，Opensky 总会先询问。",
+  "SkyVoice always asks before a step like that.":
+    "执行这类步骤前，SkyVoice 总会先询问。",
   "Menu bar": "菜单栏",
   Dock: "程序坞",
   Tray: "托盘",
@@ -1529,8 +1533,8 @@ const simplifiedChinese = {
   "Say “Turn off” and the name.": "请说“关闭”，再说名称。",
   "To the clipboard": "复制到剪贴板",
   "Seconds of video": "秒视频",
-  "The local model isn’t part of this version of Opensky.":
-    "此版本的 Opensky 不包含本地模型。",
+  "The local model isn’t part of this version of SkyVoice.":
+    "此版本的 SkyVoice 不包含本地模型。",
   "I couldn’t locate that control.": "找不到该控件。",
   "Ask a follow-up…": "继续提问…",
   Send: "发送",
@@ -1538,23 +1542,23 @@ const simplifiedChinese = {
   "Recording, {now} of {total}": "正在录制，{now} / {total}",
   Answer: "回答",
   Answering: "正在回答",
-  "Press + below the list, then choose Opensky. Finder shows where it is.":
-    "点按列表下方的 +，然后选择 Opensky。访达会显示它的位置。",
-  "Drag Opensky into the list": "将 Opensky 拖到列表中",
+  "Press + below the list, then choose SkyVoice. Finder shows where it is.":
+    "点按列表下方的 +，然后选择 SkyVoice。访达会显示它的位置。",
+  "Drag SkyVoice into the list": "将 SkyVoice 拖到列表中",
   "This turns on “Click and type”. Your Mac may ask for Touch ID.":
     "这会打开“点按和输入”。Mac 可能会要求使用触控 ID。",
   "This turns on “See your screen”. If your Mac offers “Quit & Reopen”, choose it.":
     "这会打开“查看屏幕”。如果 Mac 显示“退出并重新打开”，请选择它。",
   "Not now": "暂时不要",
-  "Add Opensky to the list": "将 Opensky 添加到列表",
+  "Add SkyVoice to the list": "将 SkyVoice 添加到列表",
   "A key is still held down. Press Ctrl, Shift and Alt once, then choose Carry on.":
     "有按键仍处于按下状态。请依次按一下 Ctrl、Shift 和 Alt，然后选择“继续”。",
   "Paused. You took over.": "已暂停。你接管了操作。",
   Paused: "已暂停",
   "Carry on": "继续",
   "You can keep working.": "你可以继续工作。",
-  "Opensky asks again": "Opensky 会重新询问",
-  "Opensky asks less now": "Opensky 现在会少问一些",
+  "SkyVoice asks again": "SkyVoice 会重新询问",
+  "SkyVoice asks less now": "SkyVoice 现在会少问一些",
   "It checks with you only when it matters, like before paying or deleting. You can go back to approving every step.":
     "只在重要操作前询问你，例如付款或删除。你可以改回逐步批准。",
   "You switched AI, so it checks with you before anything that matters.":
@@ -1575,7 +1579,7 @@ const simplifiedChinese = {
   "Try again": "重试",
   "Looking at your screen": "正在查看你的屏幕",
   "Couldn’t find that on your screen.": "在屏幕上找不到它。",
-  "Ask Opensky": "询问 Opensky",
+  "Ask SkyVoice": "询问 SkyVoice",
   "Stop listening": "停止聆听",
   "Settings…": "设置…",
   "Check for updates": "检查更新",
@@ -1610,7 +1614,7 @@ const simplifiedChinese = {
   "Everything is on": "全部已打开",
   Shortcut: "快捷键",
   "Not set": "未设置",
-  "Show Opensky in": "Opensky 显示在",
+  "Show SkyVoice in": "SkyVoice 显示在",
   Both: "两者",
   "Open at login": "登录时打开",
   More: "更多",
@@ -1645,12 +1649,12 @@ const simplifiedChinese = {
     "新 AI 可用之前，当前的 AI 会保持连接。",
   "Say it instead of typing": "用说话代替打字",
   "You can still type": "你仍可以打字",
-  "Start listening when Opensky opens": "打开 Opensky 时开始聆听",
-  "Start with “Hey Opensky”": "说“Hey Opensky”开始",
+  "Start listening when SkyVoice opens": "打开 SkyVoice 时开始聆听",
+  "Start with “Hey SkyVoice”": "说“Hey SkyVoice”开始",
   "Say it to begin without touching anything": "不用动手，说出来就能开始",
   "The microphone stays on. Only {computer} listens for it.":
     "麦克风会一直开着。只有{computer}在听这句话。",
-  "Waiting for “Hey Opensky”": "正在等待“Hey Opensky”",
+  "Waiting for “Hey SkyVoice”": "正在等待“Hey SkyVoice”",
   "{service} hears you directly while you talk.":
     "说话时，{service} 会直接听到你的声音。",
   "Turn speech into text on {computer}": "在{computer}上把语音转成文字",
@@ -1677,7 +1681,7 @@ const simplifiedChinese = {
   "Slower. You approve each step.": "较慢。每一步都由你批准。",
   Never: "从不",
   "Never asks": "从不询问",
-  "Opensky acts without checking with you.": "Opensky 会直接操作，不再询问。",
+  "SkyVoice acts without checking with you.": "SkyVoice 会直接操作，不再询问。",
   "A wrong click could send, buy or delete something. Stop still works at any time.":
     "误点可能会发送、购买或删除内容。你仍可随时停止。",
   "You can always say or press Stop.": "你随时可以说“停止”或按停止。",
@@ -1690,8 +1694,8 @@ const simplifiedChinese = {
   "The test picture was discarded.": "测试图片已丢弃。",
   "One window only is on. Screen test skipped.":
     "已启用“仅限一个窗口”。已跳过屏幕测试。",
-  "Turn on screen access and reopen Opensky.":
-    "请允许访问屏幕并重新打开 Opensky。",
+  "Turn on screen access and reopen SkyVoice.":
+    "请允许访问屏幕并重新打开 SkyVoice。",
   Display: "显示器",
   "Check your display selection in More.": "请在“更多”中检查选择的显示器。",
   "This desktop can’t report keyboard focus.": "此桌面无法报告键盘焦点。",
@@ -1737,13 +1741,13 @@ const simplifiedChinese = {
   "Look again only checks the result.": "“再看一次”只会检查结果。",
   "Scroll sent": "已发送滚动命令",
   "Testing…": "正在测试…",
-  "Your desktop doesn’t let apps set this. Add a shortcut in its keyboard settings that opens Opensky.":
-    "你的桌面不允许应用设置快捷键。请在键盘设置中添加打开 Opensky 的快捷键。",
-  "Opens and hides Opensky from any app.": "在任何应用中打开或隐藏 Opensky。",
+  "Your desktop doesn’t let apps set this. Add a shortcut in its keyboard settings that opens SkyVoice.":
+    "你的桌面不允许应用设置快捷键。请在键盘设置中添加打开 SkyVoice 的快捷键。",
+  "Opens and hides SkyVoice from any app.": "在任何应用中打开或隐藏 SkyVoice。",
   "What you can say": "你可以说什么",
   "Quick commands that skip your AI": "无需 AI 的快捷指令",
   Instructions: "指令",
-  "How Opensky should work with you": "Opensky 应如何配合你",
+  "How SkyVoice should work with you": "SkyVoice 应如何配合你",
   "Pause when I move the mouse": "移动鼠标时暂停",
   Easily: "灵敏",
   Less: "迟缓",
@@ -1761,14 +1765,14 @@ const simplifiedChinese = {
     "会随你的请求发送给 {service}。请勿填写密码。",
   Save: "保存",
   "Check every day": "每天检查",
-  "Opensky keeps itself up to date": "Opensky 会自动保持最新",
+  "SkyVoice keeps itself up to date": "SkyVoice 会自动保持最新",
   "Once a day, it gets new versions from GitHub and installs them when you quit. GitHub sees your internet address, but nothing you say or do.":
     "每天从 GitHub 获取一次新版本，并在你退出时安装。GitHub 能看到你的网络地址，但看不到你说了什么或做了什么。",
   "This copy can’t update itself. Download the new one.":
     "这个副本无法自行更新。请下载新版本。",
   "Update automatically": "自动更新",
   "Restart to update": "重新启动以更新",
-  "Opensky checks for updates": "Opensky 会检查更新",
+  "SkyVoice checks for updates": "SkyVoice 会检查更新",
   "Once a day, it asks GitHub if there’s a new version. GitHub sees your internet address, but nothing you say or do.":
     "每天向 GitHub 询问一次是否有新版本。GitHub 能看到你的网络地址，但看不到你说了什么或做了什么。",
   "Keep on": "保持开启",
@@ -1789,21 +1793,21 @@ const simplifiedChinese = {
   Back: "返回",
   "Step {now} of {total}": "第 {now} 步，共 {total} 步",
   "Your computer, by voice": "用声音操作电脑",
-  "Say what you want, or type it. Opensky sees your screen and does the clicking.":
-    "说出或输入你的需求。Opensky 会查看屏幕并替你点按。",
-  "Set up Opensky": "设置 Opensky",
+  "Say what you want, or type it. SkyVoice sees your screen and does the clicking.":
+    "说出或输入你的需求。SkyVoice 会查看屏幕并替你点按。",
+  "Set up SkyVoice": "设置 SkyVoice",
   "Voice needs one more step": "语音还需要一步",
-  "This copy of Opensky came without speech. You can add it with a short guide, or type for now.":
-    "这份 Opensky 没有内置语音。你可以按简短指南添加，或者先用打字。",
+  "This copy of SkyVoice came without speech. You can add it with a short guide, or type for now.":
+    "这份 SkyVoice 没有内置语音。你可以按简短指南添加，或者先用打字。",
   "Open the guide": "打开指南",
   "Type for now": "先用打字",
   "The microphone is off": "麦克风已关闭",
   "Microphone is off": "麦克风已关闭",
-  "Wrong button? Easy to fix. macOS only asks once, so the switch is now in System Settings. Opensky takes you straight to it.":
-    "按错了？很容易解决。macOS 只询问一次，开关现在在“系统设置”中。Opensky 会直接带你过去。",
-  "Windows keeps the switch in Settings. Opensky takes you straight to it.":
-    "Windows 的开关在“设置”中。Opensky 会直接带你过去。",
-  "Let Opensky hear you": "让 Opensky 听到你",
+  "Wrong button? Easy to fix. macOS only asks once, so the switch is now in System Settings. SkyVoice takes you straight to it.":
+    "按错了？很容易解决。macOS 只询问一次，开关现在在“系统设置”中。SkyVoice 会直接带你过去。",
+  "Windows keeps the switch in Settings. SkyVoice takes you straight to it.":
+    "Windows 的开关在“设置”中。SkyVoice 会直接带你过去。",
+  "Let SkyVoice hear you": "让 SkyVoice 听到你",
   "Press the button, then choose Allow when your Mac asks. Your speech turns into text right on this Mac.":
     "按下按钮，当 Mac 询问时选择“允许”。你的语音会直接在这台 Mac 上转成文字。",
   "Press the button and start talking. Your speech turns into text right on this computer.":
@@ -1835,13 +1839,13 @@ const simplifiedChinese = {
   "Click “{name}”?": "点按“{name}”？",
   "Double-click “{name}”?": "双击“{name}”？",
   "Right-click “{name}”?": "右键点按“{name}”？",
-  "Opensky will press {keys} in {app}.": "Opensky 将在 {app} 中按下 {keys}。",
-  "Opensky will press {keys}.": "Opensky 将按下 {keys}。",
-  "Opensky will click “{name}” in {app}.":
-    "Opensky 将在 {app} 中点按“{name}”。",
-  "Opensky will click “{name}”.": "Opensky 将点按“{name}”。",
-  "Opensky can’t read what this button does. Check the picture first.":
-    "Opensky 无法识别这个按钮的作用。请先查看图片。",
+  "SkyVoice will press {keys} in {app}.": "SkyVoice 将在 {app} 中按下 {keys}。",
+  "SkyVoice will press {keys}.": "SkyVoice 将按下 {keys}。",
+  "SkyVoice will click “{name}” in {app}.":
+    "SkyVoice 将在 {app} 中点按“{name}”。",
+  "SkyVoice will click “{name}”.": "SkyVoice 将点按“{name}”。",
+  "SkyVoice can’t read what this button does. Check the picture first.":
+    "SkyVoice 无法识别这个按钮的作用。请先查看图片。",
   "Pay for this?": "要付款吗？",
   "Don’t pay": "不付款",
   "Delete this?": "要删除吗？",
@@ -1873,10 +1877,10 @@ const simplifiedChinese = {
   "Scroll to the end first, or press {keys}": "请先滚动到末尾，或按 {keys}",
   "Starting voice…": "正在启动语音识别…",
 
-  "Part of Opensky’s voice is missing. Install Opensky again to use it. You can still type.":
-    "Opensky 的语音识别组件不完整。要使用语音，请重新安装 Opensky。仍可输入文字。",
-  "Voice couldn’t start. Try again, or reopen Opensky. You can still type.":
-    "无法启动语音识别。请重试或重新打开 Opensky。仍可输入文字。",
+  "Part of SkyVoice’s voice is missing. Install SkyVoice again to use it. You can still type.":
+    "SkyVoice 的语音识别组件不完整。要使用语音，请重新安装 SkyVoice。仍可输入文字。",
+  "Voice couldn’t start. Try again, or reopen SkyVoice. You can still type.":
+    "无法启动语音识别。请重试或重新打开 SkyVoice。仍可输入文字。",
   "Voice stopped unexpectedly. Try again.": "语音识别意外停止。请重试。",
   "Your computer’s memory is full. Close some apps or browser tabs, then try again.":
     "电脑内存已满。请关闭一些应用或浏览器标签页，然后重试。",
@@ -1894,8 +1898,8 @@ const simplifiedChinese = {
   "Paused · GNOME couldn’t confirm your keyboard layout.":
     "已暂停 · GNOME 无法确认当前的键盘布局。",
 
-  "Focus a window before opening Opensky.":
-    "打开 Opensky 前，请先选中目标窗口。",
+  "Focus a window before opening SkyVoice.":
+    "打开 SkyVoice 前，请先选中目标窗口。",
 
   "Use one active display on niri or Sway.":
     "在 niri 或 Sway 中，请只启用一台显示器。",
@@ -1916,7 +1920,7 @@ const simplifiedChinese = {
   "This desktop can’t show numbers yet. Say what to click instead.":
     "此桌面还不能显示编号。请直接说出要点击的内容。",
   "Button names": "按钮名称",
-  "Opensky can number buttons.": "Opensky 可以为按钮编号。",
+  "SkyVoice can number buttons.": "SkyVoice 可以为按钮编号。",
   "Install at-spi2-core, python3-dbus and python3-xlib.":
     "请安装 at-spi2-core、python3-dbus 和 python3-xlib。",
   "Stop live sharing before showing numbers.": "请先停止实时共享，再显示编号。",
@@ -1942,8 +1946,8 @@ const simplifiedChinese = {
     "已找到 Hyprland 工具。请仅使用一台显示器。",
   "X11 input via xdotool.": "通过 xdotool 在 X11 中输入。",
   "Install grim to capture your display.": "请安装 grim 以截取屏幕画面。",
-  "Drag to move Opensky": "拖动以移动 Opensky",
-  "Ask Opensky…": "问问 Opensky…",
+  "Drag to move SkyVoice": "拖动以移动 SkyVoice",
+  "Ask SkyVoice…": "问问 SkyVoice…",
   Command: "指令",
   Settings: "设置",
   Close: "关闭",
@@ -1972,10 +1976,10 @@ const simplifiedChinese = {
   Listening: "正在聆听",
   Working: "正在处理",
 
-  "Quit Opensky": "退出 Opensky",
-  "Opensky · Sharing screen and microphone": "Opensky · 正在共享屏幕和麦克风",
-  "Opensky · Listening": "Opensky · 正在聆听",
-  "Opensky · Working": "Opensky · 正在处理",
+  "Quit SkyVoice": "退出 SkyVoice",
+  "SkyVoice · Sharing screen and microphone": "SkyVoice · 正在共享屏幕和麦克风",
+  "SkyVoice · Listening": "SkyVoice · 正在聆听",
+  "SkyVoice · Working": "SkyVoice · 正在处理",
   "Listening…": "正在聆听…",
 
   "Whisper didn’t recognize a command. Try again or type it.":
@@ -2051,10 +2055,10 @@ const simplifiedChinese = {
   Later: "稍后",
   OK: "确定",
   "Checking for updates…": "正在检查更新…",
-  "Opensky is up to date": "Opensky 已是最新版本",
+  "SkyVoice is up to date": "SkyVoice 已是最新版本",
   "You’re running {version}. No newer compatible download is available.":
     "当前版本为 {version}，没有可用的兼容更新。",
-  "Opensky {version} is available": "Opensky {version} 已发布",
+  "SkyVoice {version} is available": "SkyVoice {version} 已发布",
   "Current version {version}. Download the update now? You’ll choose when to restart.":
     "当前版本为 {version}。现在下载更新吗？你可以自行选择重启时间。",
   "Current version {version}. Open the release page to update this installation manually.":
@@ -2063,7 +2067,7 @@ const simplifiedChinese = {
   "View release": "查看版本",
   "Update downloaded": "更新已下载",
 
-  "Opensky {version} is ready": "Opensky {version} 已准备就绪",
+  "SkyVoice {version} is ready": "SkyVoice {version} 已准备就绪",
 
   "A session is active": "会话正在进行中",
   "Stop the session before restarting.": "请先停止会话，再重启。",
@@ -2093,8 +2097,8 @@ const simplifiedChinese = {
   "Sign-in cancelled.": "登录已取消。",
   "Microphone access is restricted by this Mac’s policy.":
     "这台 Mac 的策略限制了麦克风访问。",
-  "Turn on Opensky in System Settings → Privacy & Security → Microphone. Then quit and reopen Opensky.":
-    "请在“系统设置 → 隐私与安全性 → 麦克风”中启用 Opensky，然后退出并重新打开 Opensky。",
+  "Turn on SkyVoice in System Settings → Privacy & Security → Microphone. Then quit and reopen SkyVoice.":
+    "请在“系统设置 → 隐私与安全性 → 麦克风”中启用 SkyVoice，然后退出并重新打开 SkyVoice。",
 
   "Choose a connection in Settings and save before sharing your screen.":
     "请先在设置中选择连接方式并保存，再共享屏幕。",
@@ -2150,8 +2154,8 @@ const simplifiedChinese = {
     "无法保留剪贴板中的内容，因此没有粘贴。请复制其他内容，然后重试。",
   "Clipboard changed. Nothing was pasted.": "剪贴板内容已改变，因此没有粘贴。",
   "Couldn’t put your clipboard back.": "无法恢复剪贴板中原来的内容。",
-  "Opensky could not enable start at login.": "无法打开“登录时打开”设置。",
-  "Opensky could not disable start at login.": "无法关闭“登录时打开”设置。",
+  "SkyVoice could not enable start at login.": "无法打开“登录时打开”设置。",
+  "SkyVoice could not disable start at login.": "无法关闭“登录时打开”设置。",
   "Can't verify the display selected in GNOME.":
     "无法确认在 GNOME 中选择的显示器。",
   "Input requires GNOME, Hyprland or an X11 session.":
@@ -2203,14 +2207,14 @@ const simplifiedChinese = {
 const traditionalChinese = {
   "Paused · Open the app in Wayland mode to type.":
     "已暫停 · 請以 Wayland 模式開啟應用程式以便輸入。",
-  "Opensky checks one picture of your screen on this computer, then discards it.":
-    "Opensky 會在這部電腦上檢查一張螢幕截圖，然後將其刪除。",
+  "SkyVoice checks one picture of your screen on this computer, then discards it.":
+    "SkyVoice 會在這部電腦上檢查一張螢幕截圖，然後將其刪除。",
   "Check screen": "檢查螢幕",
   "Replace text in “{name}”?": "取代「{name}」中的文字？",
   "Choose an option for “{name}”?": "為「{name}」選擇選項？",
   "Inside “{scope}”.": "位於「{scope}」內。",
-  "Opensky couldn’t confirm the change. Check the page before continuing.":
-    "Opensky 無法確認變更。請先檢查頁面再繼續。",
+  "SkyVoice couldn’t confirm the change. Check the page before continuing.":
+    "SkyVoice 無法確認變更。請先檢查頁面再繼續。",
   "Open a site first. Type “open browser” followed by its https:// address.":
     "請先開啟網站。在「open browser」後輸入 https:// 網址。",
   "Keep one matching control in view and check its name.":
@@ -2231,8 +2235,8 @@ const traditionalChinese = {
   "Workflow draft discarded.": "已捨棄工作流程草稿。",
   "That name is taken. Change it or press Escape to discard the draft.":
     "名稱已有人使用。請變更名稱，或按 Esc 捨棄草稿。",
-  "Couldn’t save the workflow. Check that Opensky can write to its data folder.":
-    "無法儲存工作流程。請確認 Opensky 可以寫入其資料夾。",
+  "Couldn’t save the workflow. Check that SkyVoice can write to its data folder.":
+    "無法儲存工作流程。請確認 SkyVoice 可以寫入其資料夾。",
   "Check the name and steps. Use {{text}} for typing. Escape discards the draft.":
     "請檢查名稱和步驟。用 {{text}} 表示要輸入的文字。按 Esc 捨棄草稿。",
   "Type commands, then “review workflow”. Text and clicks become placeholders. Escape discards the draft.":
@@ -2249,8 +2253,8 @@ const traditionalChinese = {
   "Type browser commands in the bar.": "請在輸入列中鍵入瀏覽器指令。",
   Cancelled: "已取消",
   "Paused · Waiting for a new screen.": "已暫停 · 正在等候新畫面。",
-  "Opensky did the first part, but can’t tell if it’s finished. Check the screen, then ask for the next step.":
-    "Opensky 已完成第一部分，但無法確定是否已全部完成。請查看螢幕，然後提出下一步。",
+  "SkyVoice did the first part, but can’t tell if it’s finished. Check the screen, then ask for the next step.":
+    "SkyVoice 已完成第一部分，但無法確定是否已全部完成。請查看螢幕，然後提出下一步。",
   "Your voice and the screen with the active window go to {service} until you stop.":
     "在你停止前，語音和使用中視窗所在的螢幕會傳送給 {service}。",
   "Your voice and the screen with the active window go to {service} until you stop. This can cost money.":
@@ -2259,8 +2263,8 @@ const traditionalChinese = {
     "在你停止之前，聲音和螢幕會持續傳送給 {service}。可能會產生費用。",
   "Encrypted on {computer}. Only ever sent to Google. On its free plan, Google may use what you send to improve its products.":
     "在{computer}上加密儲存。只會傳送給 Google。使用免費版時，Google 可能會用你傳送的內容改進其產品。",
-  "Stop what Opensky is doing, then check for updates again to restart.":
-    "請先停止 Opensky 的操作，然後再次檢查更新以重新啟動。",
+  "Stop what SkyVoice is doing, then check for updates again to restart.":
+    "請先停止 SkyVoice 的操作，然後再次檢查更新以重新啟動。",
   "ChatGPT isn’t connected yet": "ChatGPT 尚未連接",
   "Nothing has changed. You can try again or choose another way.":
     "沒有任何變更。你可以重試或選擇其他方式。",
@@ -2272,15 +2276,15 @@ const traditionalChinese = {
   "Pick the best model on your plan": "選擇你方案中最合適的模型",
   "Needs to see the screen and answer quickly": "需要能看螢幕並快速回答",
   "Connecting ChatGPT": "正在連接 ChatGPT",
-  "Opensky handles each of these for you.": "Opensky 會替你完成每一步。",
+  "SkyVoice handles each of these for you.": "SkyVoice 會替你完成每一步。",
   "{done} of {total} MB": "{done} / {total} MB",
   "{done} of {total} GB": "{done} / {total} GB",
   Added: "已加入",
   "ChatGPT is ready": "ChatGPT 已就緒",
-  "Opensky keeps {model}. You can change it in Settings.":
-    "Opensky 繼續使用 {model}。你可以在設定中更改。",
-  "Opensky picked {model}. You can change it in Settings.":
-    "Opensky 選擇了 {model}。你可以在設定中更改。",
+  "SkyVoice keeps {model}. You can change it in Settings.":
+    "SkyVoice 繼續使用 {model}。你可以在設定中更改。",
+  "SkyVoice picked {model}. You can change it in Settings.":
+    "SkyVoice 選擇了 {model}。你可以在設定中更改。",
   "Enough memory": "記憶體充足",
   "Enough storage": "儲存空間充足",
   "Good at questions and simple steps. ChatGPT does better at longer tasks.":
@@ -2297,30 +2301,30 @@ const traditionalChinese = {
   Checking: "正在檢查",
   "The download stopped. What’s here is kept. Check your internet connection, then carry on.":
     "下載已停止。已下載的部分會保留。請檢查網路連線，然後繼續。",
-  "Opensky couldn’t verify the server’s certificate. Check this computer’s clock, or ask whoever runs your network.":
+  "SkyVoice couldn’t verify the server’s certificate. Check this computer’s clock, or ask whoever runs your network.":
     "無法驗證下載伺服器的憑證。請檢查這台電腦的日期和時間，或聯絡網路管理員。",
   "Check again": "重新檢查",
   Resume: "繼續下載",
-  "This needs the Opensky app for macOS or Windows. Connect Ollama or another server instead.":
-    "這需要 macOS 或 Windows 版 Opensky 應用程式。你可以改為連接 Ollama 或其他伺服器。",
+  "This needs the SkyVoice app for macOS or Windows. Connect Ollama or another server instead.":
+    "這需要 macOS 或 Windows 版 SkyVoice 應用程式。你可以改為連接 Ollama 或其他伺服器。",
   "This model needs more memory than {computer} has. ChatGPT or an API key works well here.":
     "{computer}的記憶體不足以執行這個模型。改用 ChatGPT 或 API 金鑰會更合適。",
   "Paste a key": "貼上金鑰",
   "Checking…": "正在檢查…",
   "Not accepted": "未獲接受",
-  "Encrypted on {computer}. Only ever sent to {service}, never to Opensky.":
-    "在{computer}上加密儲存。只會傳送給 {service}，絕不會傳送給 Opensky。",
+  "Encrypted on {computer}. Only ever sent to {service}, never to SkyVoice.":
+    "在{computer}上加密儲存。只會傳送給 {service}，絕不會傳送給 SkyVoice。",
   "Encrypted on {computer}. Only ever sent to the service it belongs to.":
     "在{computer}上加密儲存。只會傳送給它所屬的服務。",
   "A few services use keys like this. Which one is yours from?":
     "有幾個服務使用這種金鑰。你的來自哪一個？",
-  "Opensky doesn’t recognize this key. It works with keys from":
-    "Opensky 無法辨識這個金鑰。它支援以下服務的金鑰",
+  "SkyVoice doesn’t recognize this key. It works with keys from":
+    "SkyVoice 無法辨識這個金鑰。它支援以下服務的金鑰",
   "Works with keys from these. Choose one to get a key.":
     "支援以下服務的金鑰。選擇一個即可取得金鑰。",
   "Paste your API key": "貼上你的 API 金鑰",
-  "Opensky works out who it’s from and suggests a model. You’ll find more in Settings.":
-    "Opensky 會辨識它的來源並建議模型。設定中還有更多選擇。",
+  "SkyVoice works out who it’s from and suggests a model. You’ll find more in Settings.":
+    "SkyVoice 會辨識它的來源並建議模型。設定中還有更多選擇。",
   "Server address": "伺服器位址",
   "Key, only if your server needs one": "金鑰（僅當伺服器需要時）",
   Connect: "連接",
@@ -2343,10 +2347,10 @@ const traditionalChinese = {
     "那裡沒有回應。請檢查伺服器是否已開啟、是否允許其他電腦連線，以及是否在同一網路中。",
   "Anything that speaks the OpenAI API works, like Ollama, LM Studio or vLLM.":
     "任何支援 OpenAI API 的伺服器都可以，例如 Ollama、LM Studio 或 vLLM。",
-  "Off. Opensky can explain and point, but can’t click.":
-    "已關閉。Opensky 可以說明並指出位置，但無法點按。",
-  "Off. Opensky can’t find things on your screen.":
-    "已關閉。Opensky 無法在螢幕上尋找內容。",
+  "Off. SkyVoice can explain and point, but can’t click.":
+    "已關閉。SkyVoice 可以說明並指出位置，但無法點按。",
+  "Off. SkyVoice can’t find things on your screen.":
+    "已關閉。SkyVoice 無法在螢幕上尋找內容。",
   "Continue for now": "暫時繼續",
   "Open System Settings": "開啟系統設定",
   "Choose a screen": "選擇螢幕",
@@ -2377,14 +2381,14 @@ const traditionalChinese = {
   "No AI yet.": "尚未選擇 AI。",
   "Screen access": "螢幕權限",
   "Screen access is off.": "螢幕權限已關閉。",
-  "Opensky is ready": "Opensky 已準備就緒",
+  "SkyVoice is ready": "SkyVoice 已準備就緒",
   "Press {keys} whenever you need it. It’s also in your menu bar and Dock.":
     "需要時按 {keys}。它也在選單列和 Dock 中。",
   "Press {keys} whenever you need it. It’s also in your tray and taskbar.":
     "需要時按 {keys}。它也在系統匣和工作列中。",
   "Open it from the tray whenever you need it.": "需要時從系統匣開啟。",
   "Open it from the menu bar whenever you need it.": "需要時從選單列開啟。",
-  "Start using Opensky": "開始使用 Opensky",
+  "Start using SkyVoice": "開始使用 SkyVoice",
   "Voice couldn’t start. You can skip this and type, then try again later.":
     "無法啟動語音。你可以略過並打字，稍後再試。",
   "Heard {words}. Now try {phrase}.": "聽到了{words}。現在試試{phrase}。",
@@ -2394,19 +2398,19 @@ const traditionalChinese = {
   "There it is": "就在這裡",
   "Same keys to hide it. You can pick a different shortcut in Settings.":
     "按相同的鍵即可隱藏。你可以在設定中更換快速鍵。",
-  "No answer, so Opensky stopped": "沒有回應，Opensky 已停止",
+  "No answer, so SkyVoice stopped": "沒有回應，SkyVoice 已停止",
   Stopped: "已停止",
-  "Opensky waits 24 seconds, then cancels to be safe.":
-    "Opensky 會等待 24 秒，然後基於安全考量取消。",
+  "SkyVoice waits 24 seconds, then cancels to be safe.":
+    "SkyVoice 會等待 24 秒，然後基於安全考量取消。",
   "Everything is still as it was, in case you cancelled by accident.":
     "一切保持原樣，以防你是不小心取消的。",
   Discard: "放棄",
   "Ask me again": "再問我一次",
   "Did that work?": "成功了嗎？",
-  "Opensky couldn’t confirm the result. It stopped to avoid a second click.":
-    "Opensky 無法確認結果。為避免重複點按，它已停止。",
+  "SkyVoice couldn’t confirm the result. It stopped to avoid a second click.":
+    "SkyVoice 無法確認結果。為避免重複點按，它已停止。",
   "Look again": "再看一次",
-  "Getting Opensky {version}": "正在下載 Opensky {version}",
+  "Getting SkyVoice {version}": "正在下載 SkyVoice {version}",
   "It restarts in a few seconds and keeps your settings.":
     "幾秒內會重新啟動，並保留你的設定。",
   Restart: "重新啟動",
@@ -2424,17 +2428,17 @@ const traditionalChinese = {
   "Connecting to ChatGPT": "正在連接到 ChatGPT",
   "There isn’t enough free space for the ChatGPT connector.":
     "可用空間不足，無法安裝 ChatGPT 連接器。",
-  "The ChatGPT connector didn’t arrive intact, so Opensky threw it away. Try again.":
-    "ChatGPT 連接器下載不完整，Opensky 已將其刪除。請重試。",
+  "The ChatGPT connector didn’t arrive intact, so SkyVoice threw it away. Try again.":
+    "ChatGPT 連接器下載不完整，SkyVoice 已將其刪除。請重試。",
   "The ChatGPT connector couldn’t be downloaded. Check your internet connection.":
     "無法下載 ChatGPT 連接器。請檢查網路連線。",
   "Turn on Voice first.": "請先開啟語音。",
   "That setting couldn’t be changed.": "無法更改此設定。",
-  "Opensky couldn’t see the screen.": "Opensky 無法看到螢幕。",
-  "Opensky couldn’t see the screen. Check screen capture in Windows Settings.":
-    "Opensky 無法看到螢幕。請在 Windows 設定中檢查螢幕擷取設定。",
-  "Opensky can’t turn this language into text on this computer yet. Type instead, or choose another language.":
-    "Opensky 目前無法在這台電腦上將此語言轉成文字。請改用打字，或選擇其他語言。",
+  "SkyVoice couldn’t see the screen.": "SkyVoice 無法看到螢幕。",
+  "SkyVoice couldn’t see the screen. Check screen capture in Windows Settings.":
+    "SkyVoice 無法看到螢幕。請在 Windows 設定中檢查螢幕擷取設定。",
+  "SkyVoice can’t turn this language into text on this computer yet. Type instead, or choose another language.":
+    "SkyVoice 目前無法在這台電腦上將此語言轉成文字。請改用打字，或選擇其他語言。",
   "Your plan has no model that can see the screen yet.":
     "你的方案中還沒有能查看螢幕的模型。",
   "None of its models can see pictures. Load one that can, or type its name.":
@@ -2485,21 +2489,21 @@ const traditionalChinese = {
   "Your server": "你的伺服器",
   "On-device AI": "裝置端 AI",
   "Use another AI": "使用其他 AI",
-  "Opensky can’t hear you": "Opensky 聽不到你",
-  "Check that the microphone is on and that Opensky may use it. You can still type.":
-    "請檢查麥克風是否已開啟，以及 Opensky 是否可以使用它。你仍可以打字。",
-  "Opensky isn’t allowed to click": "Opensky 沒有點按權限",
-  "Turn on “Click and type” and Opensky will finish this for you.":
-    "開啟「點按與輸入」，Opensky 就會替你完成。",
+  "SkyVoice can’t hear you": "SkyVoice 聽不到你",
+  "Check that the microphone is on and that SkyVoice may use it. You can still type.":
+    "請檢查麥克風是否已開啟，以及 SkyVoice 是否可以使用它。你仍可以打字。",
+  "SkyVoice isn’t allowed to click": "SkyVoice 沒有點按權限",
+  "Turn on “Click and type” and SkyVoice will finish this for you.":
+    "開啟「點按與輸入」，SkyVoice 就會替你完成。",
   "Windows blocked this step": "Windows 已阻止這一步操作",
   "An app running as administrator or a security program can cause this. Check the result and finish this step before you carry on.":
     "這可能是以系統管理員身分執行的應用程式或安全軟體造成的。請檢查結果，手動完成這一步後再繼續。",
   "ChatGPT needs a newer connector": "ChatGPT 需要較新的連接器",
-  "The one on {computer} is too old for this model. Opensky adds its own and leaves yours as it is.":
-    "{computer}上的連接器太舊，無法使用此模型。Opensky 會加入自己的連接器，你原有的保持不變。",
+  "The one on {computer} is too old for this model. SkyVoice adds its own and leaves yours as it is.":
+    "{computer}上的連接器太舊，無法使用此模型。SkyVoice 會加入自己的連接器，你原有的保持不變。",
   "Add it": "加入",
-  "This model needs a newer ChatGPT connector. Press Switch, then ChatGPT, and Opensky adds it.":
-    "此模型需要較新的 ChatGPT 連接器。按一下「切換」，再選擇 ChatGPT，Opensky 就會加入。",
+  "This model needs a newer ChatGPT connector. Press Switch, then ChatGPT, and SkyVoice adds it.":
+    "此模型需要較新的 ChatGPT 連接器。按一下「切換」，再選擇 ChatGPT，SkyVoice 就會加入。",
   "ChatGPT needs you to sign in": "ChatGPT 需要你登入",
   "Sign in to carry on. Your settings are still here.":
     "登入後即可繼續。你的設定仍在。",
@@ -2522,12 +2526,12 @@ const traditionalChinese = {
   "Can’t reach {service}": "無法連接 {service}",
   "Check your internet connection. Quick commands like “Scroll down” still work.":
     "請檢查網路連線。「向下捲動」等快速指令仍然可用。",
-  "The AI sent something Opensky can’t use. Try again, or use another AI.":
-    "Opensky 無法使用 AI 傳來的內容。請再試一次，或使用其他 AI。",
-  "The AI used the same ID for two tool calls. Opensky stopped so nothing happens twice. Check your server, or use another AI.":
-    "AI 在兩次工具呼叫中使用了相同的 ID。為避免重複操作，Opensky 已停止。請檢查你的伺服器，或使用其他 AI。",
-  "Opensky can’t do one of these steps. Say it another way, or use another AI.":
-    "Opensky 無法完成其中一個步驟。請換個說法，或使用其他 AI。",
+  "The AI sent something SkyVoice can’t use. Try again, or use another AI.":
+    "SkyVoice 無法使用 AI 傳來的內容。請再試一次，或使用其他 AI。",
+  "The AI used the same ID for two tool calls. SkyVoice stopped so nothing happens twice. Check your server, or use another AI.":
+    "AI 在兩次工具呼叫中使用了相同的 ID。為避免重複操作，SkyVoice 已停止。請檢查你的伺服器，或使用其他 AI。",
+  "SkyVoice can’t do one of these steps. Say it another way, or use another AI.":
+    "SkyVoice 無法完成其中一個步驟。請換個說法，或使用其他 AI。",
   "Your server isn’t answering": "你的伺服器沒有回應",
   "Check that {service} is open on {computer}.":
     "請檢查 {service} 是否已在{computer}上開啟。",
@@ -2569,14 +2573,14 @@ const traditionalChinese = {
   "Tells you in plain words, and what to do next.":
     "用簡單的話解釋，並告訴你下一步。",
   "You’re in control": "一切由你掌控",
-  "Say or press Stop at any time to end what Opensky is doing.":
-    "隨時說「停止」或按停止，即可結束 Opensky 的操作。",
+  "Say or press Stop at any time to end what SkyVoice is doing.":
+    "隨時說「停止」或按停止，即可結束 SkyVoice 的操作。",
   "Some access is still off": "部分權限仍未開啟",
   "You can turn it on now, or carry on and do it later.":
     "你可以現在開啟，也可以繼續，稍後再設定。",
-  "Let Opensky help on screen": "讓 Opensky 在螢幕上協助你",
-  "macOS asks you to allow two things. Drag Opensky into each list and you’re done.":
-    "macOS 需要你允許兩項權限。將 Opensky 拖入每個清單即可。",
+  "Let SkyVoice help on screen": "讓 SkyVoice 在螢幕上協助你",
+  "macOS asks you to allow two things. Drag SkyVoice into each list and you’re done.":
+    "macOS 需要你允許兩項權限。將 SkyVoice 拖入每個清單即可。",
   "Your desktop asks once. Pick a screen, turn on remote interaction, then press Share.":
     "桌面只會詢問一次。選擇螢幕，開啟遠端互動，然後按「分享」。",
   "This one happens on your real computer, and it’s easy to undo.":
@@ -2584,13 +2588,13 @@ const traditionalChinese = {
   "Ask to switch it back whenever you like.": "隨時可以讓它切換回來。",
   "How do I make text bigger?": "怎麼把文字放大？",
   "Ask how, and it shows you where to click.": "問它怎麼做，它會告訴你按哪裡。",
-  "Click it yourself, or ask Opensky to do it.":
-    "你可以自己點按，或讓 Opensky 來做。",
+  "Click it yourself, or ask SkyVoice to do it.":
+    "你可以自己點按，或讓 SkyVoice 來做。",
   "Before it moves, sends or buys anything, it checks with you.":
     "在移動、傳送或購買任何內容之前，它會先詢問你。",
   "That’s all it takes": "就這麼簡單",
-  "Opensky always asks before a step like that.":
-    "執行這類步驟前，Opensky 總會先詢問。",
+  "SkyVoice always asks before a step like that.":
+    "執行這類步驟前，SkyVoice 總會先詢問。",
   "Menu bar": "選單列",
   Dock: "Dock",
   Tray: "系統匣",
@@ -2605,8 +2609,8 @@ const traditionalChinese = {
   "Say “Turn off” and the name.": "請說「關閉」，再說名稱。",
   "To the clipboard": "複製到剪貼簿",
   "Seconds of video": "錄影秒數",
-  "The local model isn’t part of this version of Opensky.":
-    "此版本的 Opensky 不包含本機模型。",
+  "The local model isn’t part of this version of SkyVoice.":
+    "此版本的 SkyVoice 不包含本機模型。",
   "I couldn’t locate that control.": "找不到該控制項。",
   "Ask a follow-up…": "繼續提問…",
   Send: "傳送",
@@ -2614,23 +2618,23 @@ const traditionalChinese = {
   "Recording, {now} of {total}": "正在錄製，{now} / {total}",
   Answer: "回答",
   Answering: "正在回答",
-  "Press + below the list, then choose Opensky. Finder shows where it is.":
-    "按一下清單下方的 +，然後選擇 Opensky。Finder 會顯示它的位置。",
-  "Drag Opensky into the list": "將 Opensky 拖到清單中",
+  "Press + below the list, then choose SkyVoice. Finder shows where it is.":
+    "按一下清單下方的 +，然後選擇 SkyVoice。Finder 會顯示它的位置。",
+  "Drag SkyVoice into the list": "將 SkyVoice 拖到清單中",
   "This turns on “Click and type”. Your Mac may ask for Touch ID.":
     "這會開啟「點按與輸入」。Mac 可能會要求使用 Touch ID。",
   "This turns on “See your screen”. If your Mac offers “Quit & Reopen”, choose it.":
     "這會開啟「查看螢幕」。如果 Mac 顯示「結束並重新打開」，請選擇它。",
   "Not now": "暫時不要",
-  "Add Opensky to the list": "將 Opensky 加入清單",
+  "Add SkyVoice to the list": "將 SkyVoice 加入清單",
   "A key is still held down. Press Ctrl, Shift and Alt once, then choose Carry on.":
     "有按鍵仍處於按下狀態。請依序按一下 Ctrl、Shift 和 Alt，然後選擇「繼續」。",
   "Paused. You took over.": "已暫停。你接手了操作。",
   Paused: "已暫停",
   "Carry on": "繼續",
   "You can keep working.": "你可以繼續工作。",
-  "Opensky asks again": "Opensky 會重新詢問",
-  "Opensky asks less now": "Opensky 現在會少問一些",
+  "SkyVoice asks again": "SkyVoice 會重新詢問",
+  "SkyVoice asks less now": "SkyVoice 現在會少問一些",
   "It checks with you only when it matters, like before paying or deleting. You can go back to approving every step.":
     "只在重要操作前詢問你，例如付款或刪除。你可以改回逐步核准。",
   "You switched AI, so it checks with you before anything that matters.":
@@ -2651,7 +2655,7 @@ const traditionalChinese = {
   "Try again": "重試",
   "Looking at your screen": "正在查看你的螢幕",
   "Couldn’t find that on your screen.": "在螢幕上找不到它。",
-  "Ask Opensky": "詢問 Opensky",
+  "Ask SkyVoice": "詢問 SkyVoice",
   "Stop listening": "停止聆聽",
   "Settings…": "設定…",
   "Check for updates": "檢查更新",
@@ -2686,7 +2690,7 @@ const traditionalChinese = {
   "Everything is on": "全部已開啟",
   Shortcut: "快速鍵",
   "Not set": "未設定",
-  "Show Opensky in": "Opensky 顯示位置",
+  "Show SkyVoice in": "SkyVoice 顯示位置",
   Both: "兩者",
   "Open at login": "登入時開啟",
   More: "更多",
@@ -2721,12 +2725,12 @@ const traditionalChinese = {
     "新 AI 可用之前，目前的 AI 會保持連接。",
   "Say it instead of typing": "以語音代替打字",
   "You can still type": "你仍可以打字",
-  "Start listening when Opensky opens": "開啟 Opensky 時開始聆聽",
-  "Start with “Hey Opensky”": "說「Hey Opensky」開始",
+  "Start listening when SkyVoice opens": "開啟 SkyVoice 時開始聆聽",
+  "Start with “Hey SkyVoice”": "說「Hey SkyVoice」開始",
   "Say it to begin without touching anything": "不用動手，說出來就能開始",
   "The microphone stays on. Only {computer} listens for it.":
     "麥克風會一直開著。只有{computer}在聽這句話。",
-  "Waiting for “Hey Opensky”": "正在等待「Hey Opensky」",
+  "Waiting for “Hey SkyVoice”": "正在等待「Hey SkyVoice」",
   "{service} hears you directly while you talk.":
     "說話時，{service} 會直接聽到你的聲音。",
   "Turn speech into text on {computer}": "在{computer}上把語音轉成文字",
@@ -2753,7 +2757,7 @@ const traditionalChinese = {
   "Slower. You approve each step.": "較慢，每一步都由你核准。",
   Never: "從不",
   "Never asks": "從不詢問",
-  "Opensky acts without checking with you.": "Opensky 會直接操作，不再詢問。",
+  "SkyVoice acts without checking with you.": "SkyVoice 會直接操作，不再詢問。",
   "A wrong click could send, buy or delete something. Stop still works at any time.":
     "誤按可能會傳送、購買或刪除內容。你仍可隨時停止。",
   "You can always say or press Stop.": "你隨時可以說「停止」或按停止。",
@@ -2766,8 +2770,8 @@ const traditionalChinese = {
   "The test picture was discarded.": "測試圖片已捨棄。",
   "One window only is on. Screen test skipped.":
     "已開啟「僅限一個視窗」。已略過螢幕測試。",
-  "Turn on screen access and reopen Opensky.":
-    "請允許存取螢幕並重新開啟 Opensky。",
+  "Turn on screen access and reopen SkyVoice.":
+    "請允許存取螢幕並重新開啟 SkyVoice。",
   Display: "顯示器",
   "Check your display selection in More.": "請在「更多」中檢查選取的顯示器。",
   "This desktop can’t report keyboard focus.": "此桌面無法回報鍵盤焦點。",
@@ -2813,14 +2817,14 @@ const traditionalChinese = {
   "Look again only checks the result.": "「再看一次」只會檢查結果。",
   "Scroll sent": "已送出捲動指令",
   "Testing…": "正在測試…",
-  "Your desktop doesn’t let apps set this. Add a shortcut in its keyboard settings that opens Opensky.":
-    "你的桌面不允許應用程式設定快速鍵。請在鍵盤設定中加入開啟 Opensky 的快速鍵。",
-  "Opens and hides Opensky from any app.":
-    "在任何應用程式中開啟或隱藏 Opensky。",
+  "Your desktop doesn’t let apps set this. Add a shortcut in its keyboard settings that opens SkyVoice.":
+    "你的桌面不允許應用程式設定快速鍵。請在鍵盤設定中加入開啟 SkyVoice 的快速鍵。",
+  "Opens and hides SkyVoice from any app.":
+    "在任何應用程式中開啟或隱藏 SkyVoice。",
   "What you can say": "你可以說什麼",
   "Quick commands that skip your AI": "不需 AI 的快速指令",
   Instructions: "指示",
-  "How Opensky should work with you": "Opensky 應如何配合你",
+  "How SkyVoice should work with you": "SkyVoice 應如何配合你",
   "Pause when I move the mouse": "移動滑鼠時暫停",
   Easily: "靈敏",
   Less: "較不靈敏",
@@ -2838,14 +2842,14 @@ const traditionalChinese = {
     "會隨你的請求傳送給 {service}。請勿在此輸入密碼。",
   Save: "儲存",
   "Check every day": "每天檢查",
-  "Opensky keeps itself up to date": "Opensky 會自動保持最新",
+  "SkyVoice keeps itself up to date": "SkyVoice 會自動保持最新",
   "Once a day, it gets new versions from GitHub and installs them when you quit. GitHub sees your internet address, but nothing you say or do.":
-    "每天從 GitHub 取得一次新版本，並在你結束 Opensky 時安裝。GitHub 能看到你的 IP 位址，但看不到你說了什麼或做了什麼。",
+    "每天從 GitHub 取得一次新版本，並在你結束 SkyVoice 時安裝。GitHub 能看到你的 IP 位址，但看不到你說了什麼或做了什麼。",
   "This copy can’t update itself. Download the new one.":
     "這個副本無法自行更新。請下載新版本。",
   "Update automatically": "自動更新",
   "Restart to update": "重新啟動以更新",
-  "Opensky checks for updates": "Opensky 會檢查更新",
+  "SkyVoice checks for updates": "SkyVoice 會檢查更新",
   "Once a day, it asks GitHub if there’s a new version. GitHub sees your internet address, but nothing you say or do.":
     "每天向 GitHub 詢問一次是否有新版本。GitHub 能看到你的 IP 位址，但看不到你說了什麼或做了什麼。",
   "Keep on": "保持開啟",
@@ -2866,21 +2870,21 @@ const traditionalChinese = {
   Back: "返回",
   "Step {now} of {total}": "第 {now} 步，共 {total} 步",
   "Your computer, by voice": "用聲音操作電腦",
-  "Say what you want, or type it. Opensky sees your screen and does the clicking.":
-    "說出或輸入你的需求。Opensky 會查看螢幕並替你點按。",
-  "Set up Opensky": "設定 Opensky",
+  "Say what you want, or type it. SkyVoice sees your screen and does the clicking.":
+    "說出或輸入你的需求。SkyVoice 會查看螢幕並替你點按。",
+  "Set up SkyVoice": "設定 SkyVoice",
   "Voice needs one more step": "語音還需要一步",
-  "This copy of Opensky came without speech. You can add it with a short guide, or type for now.":
-    "這份 Opensky 沒有內建語音。你可以依簡短指南加入，或先用打字。",
+  "This copy of SkyVoice came without speech. You can add it with a short guide, or type for now.":
+    "這份 SkyVoice 沒有內建語音。你可以依簡短指南加入，或先用打字。",
   "Open the guide": "開啟指南",
   "Type for now": "先改用打字",
   "The microphone is off": "麥克風已關閉",
   "Microphone is off": "麥克風已關閉",
-  "Wrong button? Easy to fix. macOS only asks once, so the switch is now in System Settings. Opensky takes you straight to it.":
-    "按錯了？很容易解決。macOS 只詢問一次，開關現在在「系統設定」中。Opensky 會直接帶你過去。",
-  "Windows keeps the switch in Settings. Opensky takes you straight to it.":
-    "Windows 的開關在「設定」中。Opensky 會直接帶你過去。",
-  "Let Opensky hear you": "讓 Opensky 聽到你",
+  "Wrong button? Easy to fix. macOS only asks once, so the switch is now in System Settings. SkyVoice takes you straight to it.":
+    "按錯了？很容易解決。macOS 只詢問一次，開關現在在「系統設定」中。SkyVoice 會直接帶你過去。",
+  "Windows keeps the switch in Settings. SkyVoice takes you straight to it.":
+    "Windows 的開關在「設定」中。SkyVoice 會直接帶你過去。",
+  "Let SkyVoice hear you": "讓 SkyVoice 聽到你",
   "Press the button, then choose Allow when your Mac asks. Your speech turns into text right on this Mac.":
     "按下按鈕，當 Mac 詢問時選擇「允許」。你的語音會直接在這台 Mac 上轉成文字。",
   "Press the button and start talking. Your speech turns into text right on this computer.":
@@ -2912,13 +2916,13 @@ const traditionalChinese = {
   "Click “{name}”?": "要按一下「{name}」嗎？",
   "Double-click “{name}”?": "要按兩下「{name}」嗎？",
   "Right-click “{name}”?": "要在「{name}」上按右鍵嗎？",
-  "Opensky will press {keys} in {app}.": "Opensky 會在 {app} 中按下 {keys}。",
-  "Opensky will press {keys}.": "Opensky 會按下 {keys}。",
-  "Opensky will click “{name}” in {app}.":
-    "Opensky 會在 {app} 中按一下「{name}」。",
-  "Opensky will click “{name}”.": "Opensky 會按一下「{name}」。",
-  "Opensky can’t read what this button does. Check the picture first.":
-    "Opensky 無法辨識這個按鈕的作用。請先查看圖片。",
+  "SkyVoice will press {keys} in {app}.": "SkyVoice 會在 {app} 中按下 {keys}。",
+  "SkyVoice will press {keys}.": "SkyVoice 會按下 {keys}。",
+  "SkyVoice will click “{name}” in {app}.":
+    "SkyVoice 會在 {app} 中按一下「{name}」。",
+  "SkyVoice will click “{name}”.": "SkyVoice 會按一下「{name}」。",
+  "SkyVoice can’t read what this button does. Check the picture first.":
+    "SkyVoice 無法辨識這個按鈕的作用。請先查看圖片。",
   "Pay for this?": "要付款嗎？",
   "Don’t pay": "不付款",
   "Delete this?": "要刪除嗎？",
@@ -2950,10 +2954,10 @@ const traditionalChinese = {
   "Scroll to the end first, or press {keys}": "請先捲動到最後，或按 {keys}",
   "Starting voice…": "正在啟動語音辨識…",
 
-  "Part of Opensky’s voice is missing. Install Opensky again to use it. You can still type.":
-    "Opensky 的語音辨識元件不完整。若要使用語音，請重新安裝 Opensky。仍可輸入文字。",
-  "Voice couldn’t start. Try again, or reopen Opensky. You can still type.":
-    "無法啟動語音辨識。請再試一次或重新開啟 Opensky。仍可輸入文字。",
+  "Part of SkyVoice’s voice is missing. Install SkyVoice again to use it. You can still type.":
+    "SkyVoice 的語音辨識元件不完整。若要使用語音，請重新安裝 SkyVoice。仍可輸入文字。",
+  "Voice couldn’t start. Try again, or reopen SkyVoice. You can still type.":
+    "無法啟動語音辨識。請再試一次或重新開啟 SkyVoice。仍可輸入文字。",
   "Voice stopped unexpectedly. Try again.": "語音辨識意外停止。請再試一次。",
   "Your computer’s memory is full. Close some apps or browser tabs, then try again.":
     "電腦記憶體已滿。請關閉一些應用程式或瀏覽器分頁，然後再試一次。",
@@ -2971,8 +2975,8 @@ const traditionalChinese = {
   "Paused · GNOME couldn’t confirm your keyboard layout.":
     "已暫停 · GNOME 無法確認目前的鍵盤配置。",
 
-  "Focus a window before opening Opensky.":
-    "開啟 Opensky 前，請先選取目標視窗。",
+  "Focus a window before opening SkyVoice.":
+    "開啟 SkyVoice 前，請先選取目標視窗。",
 
   "Use one active display on niri or Sway.":
     "在 niri 或 Sway 中，請只啟用一台顯示器。",
@@ -2993,7 +2997,7 @@ const traditionalChinese = {
   "This desktop can’t show numbers yet. Say what to click instead.":
     "此桌面還不能顯示編號。請直接說出要點擊的內容。",
   "Button names": "按鈕名稱",
-  "Opensky can number buttons.": "Opensky 可以為按鈕編號。",
+  "SkyVoice can number buttons.": "SkyVoice 可以為按鈕編號。",
   "Install at-spi2-core, python3-dbus and python3-xlib.":
     "請安裝 at-spi2-core、python3-dbus 和 python3-xlib。",
   "Stop live sharing before showing numbers.": "請先停止即時分享，再顯示編號。",
@@ -3019,8 +3023,8 @@ const traditionalChinese = {
     "已找到 Hyprland 工具。請只使用一台顯示器。",
   "X11 input via xdotool.": "透過 xdotool 在 X11 中輸入。",
   "Install grim to capture your display.": "請安裝 grim 以擷取螢幕畫面。",
-  "Drag to move Opensky": "拖曳以移動 Opensky",
-  "Ask Opensky…": "問問 Opensky…",
+  "Drag to move SkyVoice": "拖曳以移動 SkyVoice",
+  "Ask SkyVoice…": "問問 SkyVoice…",
   Command: "指令",
   Settings: "設定",
   Close: "關閉",
@@ -3049,10 +3053,10 @@ const traditionalChinese = {
   Listening: "正在聆聽",
   Working: "正在處理",
 
-  "Quit Opensky": "結束 Opensky",
-  "Opensky · Sharing screen and microphone": "Opensky · 正在分享螢幕與麥克風",
-  "Opensky · Listening": "Opensky · 正在聆聽",
-  "Opensky · Working": "Opensky · 正在處理",
+  "Quit SkyVoice": "結束 SkyVoice",
+  "SkyVoice · Sharing screen and microphone": "SkyVoice · 正在分享螢幕與麥克風",
+  "SkyVoice · Listening": "SkyVoice · 正在聆聽",
+  "SkyVoice · Working": "SkyVoice · 正在處理",
   "Listening…": "正在聆聽…",
 
   "Whisper didn’t recognize a command. Try again or type it.":
@@ -3128,10 +3132,10 @@ const traditionalChinese = {
   Later: "稍後",
   OK: "確定",
   "Checking for updates…": "正在檢查更新…",
-  "Opensky is up to date": "Opensky 已是最新版本",
+  "SkyVoice is up to date": "SkyVoice 已是最新版本",
   "You’re running {version}. No newer compatible download is available.":
     "目前版本為 {version}，沒有可用的相容更新。",
-  "Opensky {version} is available": "Opensky {version} 已推出",
+  "SkyVoice {version} is available": "SkyVoice {version} 已推出",
   "Current version {version}. Download the update now? You’ll choose when to restart.":
     "目前版本為 {version}。要立即下載更新嗎？你可以自行選擇重新啟動的時間。",
   "Current version {version}. Open the release page to update this installation manually.":
@@ -3140,7 +3144,7 @@ const traditionalChinese = {
   "View release": "檢視版本",
   "Update downloaded": "更新已下載",
 
-  "Opensky {version} is ready": "Opensky {version} 已準備就緒",
+  "SkyVoice {version} is ready": "SkyVoice {version} 已準備就緒",
 
   "A session is active": "工作階段正在進行中",
   "Stop the session before restarting.": "請先停止工作階段，再重新啟動。",
@@ -3170,8 +3174,8 @@ const traditionalChinese = {
   "Sign-in cancelled.": "已取消登入。",
   "Microphone access is restricted by this Mac’s policy.":
     "這台 Mac 的政策限制了麥克風存取權限。",
-  "Turn on Opensky in System Settings → Privacy & Security → Microphone. Then quit and reopen Opensky.":
-    "請在「系統設定 → 隱私權與安全性 → 麥克風」中開啟 Opensky，然後結束並重新開啟 Opensky。",
+  "Turn on SkyVoice in System Settings → Privacy & Security → Microphone. Then quit and reopen SkyVoice.":
+    "請在「系統設定 → 隱私權與安全性 → 麥克風」中開啟 SkyVoice，然後結束並重新開啟 SkyVoice。",
 
   "Choose a connection in Settings and save before sharing your screen.":
     "請先在設定中選擇連線方式並儲存，再分享螢幕。",
@@ -3227,8 +3231,8 @@ const traditionalChinese = {
     "無法保留剪貼簿中的內容，因此沒有貼上。請複製其他內容，然後重試。",
   "Clipboard changed. Nothing was pasted.": "剪貼簿內容已變更，因此沒有貼上。",
   "Couldn’t put your clipboard back.": "無法還原剪貼簿中原來的內容。",
-  "Opensky could not enable start at login.": "無法開啟「登入時開啟」設定。",
-  "Opensky could not disable start at login.": "無法關閉「登入時開啟」設定。",
+  "SkyVoice could not enable start at login.": "無法開啟「登入時開啟」設定。",
+  "SkyVoice could not disable start at login.": "無法關閉「登入時開啟」設定。",
   "Can't verify the display selected in GNOME.":
     "無法確認在 GNOME 中選擇的顯示器。",
   "Input requires GNOME, Hyprland or an X11 session.":

@@ -1,4 +1,4 @@
-[← Opensky](../README.md) · [Language guides](languages/README.md) · [Local voice setup](local.md#add-voice-with-whisper)
+[← SkyVoice](../README.md) · [Language guides](languages/README.md) · [Local voice setup](local.md#add-voice-with-whisper)
 
 # Local desktop commands
 
@@ -13,15 +13,15 @@ reset zoom
 open downloads
 ```
 
-[Opensky 0.9.22](../README.md#download) includes [numbered navigation](#choose-a-control-by-number) and [saved workflows](#save-and-replay-a-workflow). Both work with typed commands or local Whisper on supported connections.
+[SkyVoice 0.9.22](../README.md#download) includes [numbered navigation](#choose-a-control-by-number) and [saved workflows](#save-and-replay-a-workflow). Both work with typed commands or local Whisper on supported connections.
 
 ## What runs locally?
 
-- **Typed commands.** Opensky checks the whole phrase before asking a model. Matching commands run directly. For a strict offline test, choose **Decide later** when setup asks for an AI. With a provider connected, a phrase that doesn't match can go to the model. Use **Stop** to end any live sharing session first.
-- **Voice.** When speech becomes text on your computer, Opensky checks for a built-in command before asking your AI or taking a screenshot. Try “go to the next tab” or “zoom in”. Other requests send the text and a screenshot to the AI you chose. This is how Opensky starts. If **Settings → Voice** says an AI hears you directly, your voice goes there first.
+- **Typed commands.** SkyVoice checks the whole phrase before asking a model. Matching commands run directly. For a strict offline test, choose **Decide later** when setup asks for an AI. With a provider connected, a phrase that doesn't match can go to the model. Use **Stop** to end any live sharing session first.
+- **Voice.** When speech becomes text on your computer, SkyVoice checks for a built-in command before asking your AI or taking a screenshot. Try “go to the next tab” or “zoom in”. Other requests send the text and a screenshot to the AI you chose. This is how SkyVoice starts. If **Settings → Voice** says an AI hears you directly, your voice goes there first.
 - **Live conversation.** Google or OpenAI hears you directly and can see your screen until you stop. [Privacy details](../SECURITY.md)
 
-Spoken English can include “Hey Opensky”, “Can you”, “Could you” and “please”. For example, try “Hey Opensky, can you open Chrome?” The greeting is optional. It turns the microphone on only if you chose that under **Settings → Voice → Start with “Hey Opensky”**. For other languages, see the [exact local phrases](../app/phrases.json) or choose a [translated README](languages/README.md).
+Spoken English can include “Hey SkyVoice”, “Can you”, “Could you” and “please”. For example, try “Hey SkyVoice, can you open Chrome?” The greeting is optional. It turns the microphone on only if you chose that under **Settings → Voice → Start with “Hey SkyVoice”**. For other languages, see the [exact local phrases](../app/phrases.json) or choose a [translated README](languages/README.md).
 
 ## Keep other windows private
 
@@ -31,11 +31,11 @@ This needs a window the system can identify on Mac, Windows or X11 at 100% scale
 
 ## Check my computer
 
-Type or say `check my computer` to open **Settings → Access**. Choose **Check my computer** to run the local checks, then **Check again** after fixing a problem. The results show display size and scale, capture, focus, pointer and voice readiness separately. On X11 they also show whether Opensky can read button names. No clicks, typing or audio recordings are involved. The test picture is discarded. Screen capture is skipped in One window only.
+Type or say `check my computer` to open **Settings → Access**. Choose **Check my computer** to run the local checks, then **Check again** after fixing a problem. The results show display size and scale, capture, focus, pointer and voice readiness separately. On X11 they also show whether SkyVoice can read button names. No clicks, typing or audio recordings are involved. The test picture is discarded. Screen capture is skipped in One window only.
 
-## Change Opensky’s settings
+## Change SkyVoice’s settings
 
-Type or say `open your settings` or `opensky settings`. After you say it, Opensky keeps listening, so say the name of what you see: “Voice”, “Language”, “Turn on Slower mouse”, “Back” or “Close”. `open settings` opens your computer’s settings instead. Voice works here when speech is turned into text on your computer.
+Type or say `open your settings` or `opensky settings`. After you say it, SkyVoice keeps listening, so say the name of what you see: “Voice”, “Language”, “Turn on Slower mouse”, “Back” or “Close”. `open settings` opens your computer’s settings instead. Voice works here when speech is turned into text on your computer.
 
 ## Use a separate browser window
 
@@ -52,7 +52,7 @@ list workflows
 delete workflow find-text
 ```
 
-With local Whisper transcription you can also say “Hey Opensky, could you run workflow find text with ferry tickets?” or “List workflows”. Use the bar to save and delete workflows. Pick a name of up to 48 letters, numbers or hyphens, starting with a letter. Spaces become hyphens. Delete a workflow before reusing its name.
+With local Whisper transcription you can also say “Hey SkyVoice, could you run workflow find text with ferry tickets?” or “List workflows”. Use the bar to save and delete workflows. Pick a name of up to 48 letters, numbers or hyphens, starting with a letter. Spaces become hyphens. Delete a workflow before reusing its name.
 
 The definition is a JSON array of up to eight local commands. For typing, use a named input like `type {{query}}`. Values stay literal, even if they sound like commands. Supply one value after `with` or pass a JSON object for multiple inputs.
 
@@ -76,7 +76,7 @@ Running this again on Page 2 stops before clicking **Next**. Use the same checks
 | Checkbox or switch | `checked` · `unchecked` |
 | Menu item with a submenu | `expanded` · `collapsed` |
 
-For example, `expect unchecked Preview` needs a unique **Preview** control that the app explicitly reports as off. Missing state, mixed values and duplicate names cannot satisfy a check. Opensky checks the state again before the next action, including after an approval. You can use an input such as `wait for selected {{section}}`.
+For example, `expect unchecked Preview` needs a unique **Preview** control that the app explicitly reports as off. Missing state, mixed values and duplicate names cannot satisfy a check. SkyVoice checks the state again before the next action, including after an approval. You can use an input such as `wait for selected {{section}}`.
 
 To look for a label that starts with a check word or “named”, use `expect named Selected photos` or `wait for named Selected photos`. Existing saved names, values supplied when you run a workflow, and names after `click` keep their literal meaning.
 
@@ -85,11 +85,11 @@ To look for a label that starts with a check word or “named”, use `expect na
 - Clicks, typing, most keyboard shortcuts, recording and copying screen regions require approval even if you’ve reduced prompts for model actions. Press Escape or Stop to interrupt. A failed check skips the remaining steps. Completed steps stay in effect.
 - The limited local mode for niri and Sway does not support workflows.
 
-Opensky stores names and step templates as plain text in `workflows.json` in its app data directory. Keep private text out of names and literal labels. The file excludes runtime inputs, audio and screen images. Opensky handles recognized typed and local Whisper workflow commands on your computer, including requests for missing workflows. Other voice connections may already be sharing audio and video, so stop live sharing before entering private information.
+SkyVoice stores names and step templates as plain text in `workflows.json` in its app data directory. Keep private text out of names and literal labels. The file excludes runtime inputs, audio and screen images. SkyVoice handles recognized typed and local Whisper workflow commands on your computer, including requests for missing workflows. Other voice connections may already be sharing audio and video, so stop live sharing before entering private information.
 
 ### Learn a workflow
 
-To build a draft from a task, open a page and type each of these commands separately in the bar. Opensky actually performs the steps, so use sample text.
+To build a draft from a task, open a page and type each of these commands separately in the bar. SkyVoice actually performs the steps, so use sample text.
 
 ```text
 learn workflow find-text
@@ -103,17 +103,17 @@ Check the steps below the bar. You can edit the whole command before you save it
 - The bar counts up to eight steps. Learning supports opening known apps, common navigation shortcuts, scrolling at the pointer, waits, typing and single clicks. Unsupported, interrupted or unverified actions discard the entire draft.
 - Each typed value and click becomes a separate input, such as `{{text}}`, `{{text2}}` or `{{control}}`. At replay, give the exact visible name of a unique control. You can also edit the draft to use a public label like `click Reports`. Check the names and labels you save.
 - **Stop**, Escape or `cancel workflow` discards the draft. Learning also ends after five idle minutes before review. **One window only** and the limited local mode on niri and Sway don’t support learning.
-- Learning starts with voice off. It uses only the actions Opensky performs. It keeps no personal keystrokes, original typed values, model replies, screen images or click coordinates in the draft. The learning commands and edits stay local. If you ask for an AI task during learning, your request and screen can still go to your chosen provider.
+- Learning starts with voice off. It uses only the actions SkyVoice performs. It keeps no personal keystrokes, original typed values, model replies, screen images or click coordinates in the draft. The learning commands and edits stay local. If you ask for an AI task during learning, your request and screen can still go to your chosen provider.
 
 ## Open an app or a folder
 
 | Type | Result |
 | --- | --- |
-| `open browser` · `open chrome` · `open files` | Launch the configured browser, Chrome or the file manager. On Windows, Opensky checks Chrome’s standard system and per-user install folders. On Linux, `open chrome` starts Google Chrome, or Chromium if Chrome isn’t installed. |
+| `open browser` · `open chrome` · `open files` | Launch the configured browser, Chrome or the file manager. On Windows, SkyVoice checks Chrome’s standard system and per-user install folders. On Linux, `open chrome` starts Google Chrome, or Chromium if Chrome isn’t installed. |
 | `open calculator` · `open calendar` · `open notes` · `open discord` | Open the corresponding app if installed. See the [Mac and Windows list](../app/commands.js) or [Linux list](../app/linux.js). |
 | `open safari` · `open finder` · `open up the calculator app` | Common names such as Safari, Finder, File Explorer, Google Chrome and System Settings map to the entries above. `open up` and a trailing `app` are optional. |
-| `open edge` · `open word` · `open excel` · `open vs code` | On Windows, Opensky looks in the standard install folders for Edge, Office 16 or Microsoft 365, and VS Code. |
-| `open whatsapp` · `open teams` | On Windows, Opensky opens the packaged version registered for your account. |
+| `open edge` · `open word` · `open excel` · `open vs code` | On Windows, SkyVoice looks in the standard install folders for Edge, Office 16 or Microsoft 365, and VS Code. |
+| `open whatsapp` · `open teams` | On Windows, SkyVoice opens the packaged version registered for your account. |
 | `open downloads` · `open my pictures folder` | Open a standard folder in the system file manager. Desktop, Documents and Videos also work. The command accepts only these five folder names. |
 
 ## Move around
@@ -154,26 +154,26 @@ Focus a scratch document before testing. Commands use the active application's k
 | `type Hello, world!` | Type the text after the first space. Start the command with `type` to preserve its content. |
 | `press primary+a` | Send Command+A on Mac or Ctrl+A on Windows and Linux. Other modifiers include `ctrl`, `alt`, `shift` and `meta`. |
 
-## Your mouse and Opensky
+## Your mouse and SkyVoice
 
-On Mac and Windows, Opensky has its own blue pointer. It shows where Opensky is about to act. Keep using your mouse. Moving it doesn’t pause anything. On Windows 10, the blue pointer blinks when Opensky looks at the screen.
+On Mac and Windows, SkyVoice has its own blue pointer. It shows where SkyVoice is about to act. Keep using your mouse. Moving it doesn’t pause anything. On Windows 10, the blue pointer blinks when SkyVoice looks at the screen.
 
 - **Buttons it can press directly** don’t involve your mouse at all.
-- **Other clicks and scrolling** borrow your mouse for a few hundredths of a second, then put it back. If you’re holding a mouse button, Opensky waits up to 5 seconds for you to let go, then pauses.
+- **Other clicks and scrolling** borrow your mouse for a few hundredths of a second, then put it back. If you’re holding a mouse button, SkyVoice waits up to 5 seconds for you to let go, then pauses.
 - **A request to hover** moves your real pointer and leaves it there, because a menu closes when the pointer leaves.
-- **Typing in another app** can continue during a voice request. Opensky can read, point or press a visible button directly. If it needs the keyboard or would have to move your mouse, it pauses. Opening the bar during work also pauses it.
+- **Typing in another app** can continue during a voice request. SkyVoice can read, point or press a visible button directly. If it needs the keyboard or would have to move your mouse, it pauses. Opening the bar during work also pauses it.
 
-**Using two screens.** On Mac, Windows and X11, Opensky works on the display with the window you’re using. Live video can switch screens as you change windows between requests. Moving your pointer alone leaves it where it is.
+**Using two screens.** On Mac, Windows and X11, SkyVoice works on the display with the window you’re using. Live video can switch screens as you change windows between requests. Moving your pointer alone leaves it where it is.
 
-To let it work on one screen while you type on the other, or to keep your notes private, place the video editor in the middle of the display you want Opensky to work on. In **Settings → More → Screen to share until you quit**, choose that display. Leave the editor visible, click into your notes on the other screen and ask “Click the Play button”. Opensky checks the button and its window again before pressing it. If it needs focus, click the editor and choose **Carry on**. The setting also controls screenshots, live sharing and recordings. Changing it stops the current session. Choose **The screen I’m using** or quit and reopen Opensky to follow your windows again.
+To let it work on one screen while you type on the other, or to keep your notes private, place the video editor in the middle of the display you want SkyVoice to work on. In **Settings → More → Screen to share until you quit**, choose that display. Leave the editor visible, click into your notes on the other screen and ask “Click the Play button”. SkyVoice checks the button and its window again before pressing it. If it needs focus, click the editor and choose **Carry on**. The setting also controls screenshots, live sharing and recordings. Changing it stops the current session. Choose **The screen I’m using** or quit and reopen SkyVoice to follow your windows again.
 
-To stop, press or say **Stop**, or press <kbd>Esc</kbd>. After a spoken “Stop” during work, Opensky keeps listening. “Stop listening” ends that too.
+To stop, press or say **Stop**, or press <kbd>Esc</kbd>. After a spoken “Stop” during work, SkyVoice keeps listening. “Stop listening” ends that too.
 
-**In a Windows remote desktop that fills the screen,** Opensky can click, type and scroll, but your own keys all go to the other computer. That includes <kbd>Esc</kbd> and Opensky’s shortcut. Click Opensky’s bar to pause it. To use the keys as usual, open **Remote Desktop Connection** before you connect, choose **Show Options → Local Resources** and set **Apply Windows key combinations** to **On this computer**.
+**In a Windows remote desktop that fills the screen,** SkyVoice can click, type and scroll, but your own keys all go to the other computer. That includes <kbd>Esc</kbd> and SkyVoice’s shortcut. Click SkyVoice’s bar to pause it. To use the keys as usual, open **Remote Desktop Connection** before you connect, choose **Show Options → Local Resources** and set **Apply Windows key combinations** to **On this computer**.
 
 ### Linux
 
-On Linux, Opensky drives your real pointer. You can move the mouse while it thinks or types. Before a click or a scroll it waits up to 5 seconds until the pointer has rested for a quarter of a second. Moving the mouse during the click pauses it. If it says “Paused. You took over.” while your hands are off the mouse or stick, open **Settings → More → Pause when I move the mouse**. Changes apply right away.
+On Linux, SkyVoice drives your real pointer. You can move the mouse while it thinks or types. Before a click or a scroll it waits up to 5 seconds until the pointer has rested for a quarter of a second. Moving the mouse during the click pauses it. If it says “Paused. You took over.” while your hands are off the mouse or stick, open **Settings → More → Pause when I move the mouse**. Changes apply right away.
 
 | Setting | When to use it |
 | --- | --- |
@@ -197,7 +197,7 @@ If input goes to the wrong window, use **Stop**, refocus the app and try a singl
 
 Try this in a window with several buttons on your shared display. Type the commands or say them. Stop a live conversation first. Typed commands work without a model.
 
-1. Enter `show numbers`. Opensky numbers up to 48 named controls in the active window for 20 seconds. It skips ambiguous targets and badges that would overlap.
+1. Enter `show numbers`. SkyVoice numbers up to 48 named controls in the active window for 20 seconds. It skips ambiguous targets and badges that would overlap.
 2. Enter `click 2` or say “click number two”. Check the number, name and picture in the question. Press **Allow**, use the keys shown there or say it with the number in the question. That isn’t the number of the button. **Cancel** dismisses it.
 3. Use `hide numbers` to dismiss the badges without selecting anything. A selection uses up the list. If the window changes or a number expires, use `show numbers` again.
 
@@ -205,38 +205,38 @@ A button that’s still there keeps its number the next time, even if the page m
 
 With **Language** set to Automatic or Chinese, try `显示编号`, then `点击编号 2` or `隐藏编号`. In Traditional Chinese, use `顯示編號`, then `點擊編號二` or `隱藏編號`. Include `编号` or `編號` when selecting a control. Both scripts accept digits or Chinese numerals from 1 to 48.
 
-Numbering uses the [same desktop support as local pointing](#how-opensky-checks-a-target). On Linux it requires X11 at normal display scaling. GNOME Wayland and Hyprland do not support numbering. The review needs screen capture access. Recognized number commands stay local, including a selection that cannot be verified. When no numbers are on the screen, a request such as “click three dots” isn’t a selection and goes to your AI. Whisper can mishear a number, so always check the preview.
+Numbering uses the [same desktop support as local pointing](#how-skyvoice-checks-a-target). On Linux it requires X11 at normal display scaling. GNOME Wayland and Hyprland do not support numbering. The review needs screen capture access. Recognized number commands stay local, including a selection that cannot be verified. When no numbers are on the screen, a request such as “click three dots” isn’t a selection and goes to your AI. Whisper can mishear a number, so always check the preview.
 
-## How Opensky checks a target
+## How SkyVoice checks a target
 
-Open a window with a visible Search button and type **point to the Search button**. If Opensky finds a single matching control and can verify its location, it marks it locally. An exact match also works with local Whisper on supported connections. If the lookup fails, your configured model can still receive a screenshot to help locate it. Use **Stop** first to end any live stream.
+Open a window with a visible Search button and type **point to the Search button**. If SkyVoice finds a single matching control and can verify its location, it marks it locally. An exact match also works with local Whisper on supported connections. If the lookup fails, your configured model can still receive a screenshot to help locate it. Use **Stop** first to end any live stream.
 
 Pointing and workflows can search past the first 64 controls on Mac and X11 or 96 on Windows. They check for duplicates throughout the supported controls in the window. A partial list can’t establish that a name is unique. Workflows always stay local.
 
-With **Language** set to Automatic or Chinese, try **指出静音按钮** for a button named **静音**, or **指出靜音按鈕** for **靜音**. The name must match the button's accessibility label. If the local lookup fails, Ollama and Studio can return coordinates for a marker. Opensky rejects click instructions from these models for a pointing request.
+With **Language** set to Automatic or Chinese, try **指出静音按钮** for a button named **静音**, or **指出靜音按鈕** for **靜音**. The name must match the button's accessibility label. If the local lookup fails, Ollama and Studio can return coordinates for a marker. SkyVoice rejects click instructions from these models for a pointing request.
 
-- **Mac** uses Accessibility. Make sure Opensky is enabled in **Privacy & Security → Accessibility**.
-- **Windows** uses UI Automation through a small program that comes with Opensky. Elevated windows, slow applications and security software can prevent a match. Windows doesn’t let Opensky click or type in an app that runs as administrator. Do that step yourself, or close the app and open it normally.
+- **Mac** uses Accessibility. Make sure SkyVoice is enabled in **Privacy & Security → Accessibility**.
+- **Windows** uses UI Automation through a small program that comes with SkyVoice. Elevated windows, slow applications and security software can prevent a match. Windows doesn’t let SkyVoice click or type in an app that runs as administrator. Do that step yourself, or close the app and open it normally.
 - **Linux** uses AT-SPI on X11 at normal display scaling. It needs system Python 3 with the D-Bus and Xlib modules. On Debian or Ubuntu the packages are `at-spi2-core`, `python3-dbus` and `python3-xlib`. If one is missing, **Check my computer** and “show numbers” say so. Hyprland keeps the existing screenshot and pointer path.
 
-When the model targets the center of a supported button, Opensky can press it directly without moving your pointer. Your usual approval rules apply. A covered button, a different window or a changed label can cancel the action. An app may open another window when its button is pressed.
+When the model targets the center of a supported button, SkyVoice can press it directly without moving your pointer. Your usual approval rules apply. A covered button, a different window or a changed label can cancel the action. An app may open another window when its button is pressed.
 
 ### When a step has no visible effect
 
-Check the field before typing again. If a list did not move, check whether you reached the end or move the pointer over the list. Opensky pauses when it cannot verify a change. **Look again** asks your AI to inspect the result without entering more input. A direct `scroll down` stays local and reports that the scroll was sent.
+Check the field before typing again. If a list did not move, check whether you reached the end or move the pointer over the list. SkyVoice pauses when it cannot verify a change. **Look again** asks your AI to inspect the result without entering more input. A direct `scroll down` stays local and reports that the scroll was sent.
 
 ### Reviewing an action
 
-When Opensky asks, check the app and exactly what it will click, type or send. **Allow** covers that one action. You can press it, use the keys shown or say it with the number in the question, such as “Allow 47”. Without the number, “Allow” is enough for anything but paying, deleting, running a command and a shortcut Opensky doesn’t know. The other button, **Stop** or 24 seconds without an answer cancels. Where global shortcuts work, **Esc** cancels too. After a button press it isn’t sure about, Opensky stops rather than click twice.
+When SkyVoice asks, check the app and exactly what it will click, type or send. **Allow** covers that one action. You can press it, use the keys shown or say it with the number in the question, such as “Allow 47”. Without the number, “Allow” is enough for anything but paying, deleting, running a command and a shortcut SkyVoice doesn’t know. The other button, **Stop** or 24 seconds without an answer cancels. Where global shortcuts work, **Esc** cancels too. After a button press it isn’t sure about, SkyVoice stops rather than click twice.
 
-**Settings → Ask before** has three choices. **Only when it matters** is the default for new setups. It asks before a step that could pay, send, share, delete, move or record something, or when Opensky can’t tell. **Every click and keystroke** asks before nearly everything. **Never** doesn’t ask. If you had **Every click and keystroke** before 0.9.1, the update moves you to **Only when it matters** once and tells you. Choose it again and it stays. [What it can miss](../SECURITY.md#when-opensky-asks-first)
+**Settings → Ask before** has three choices. **Only when it matters** is the default for new setups. It asks before a step that could pay, send, share, delete, move or record something, or when SkyVoice can’t tell. **Every click and keystroke** asks before nearly everything. **Never** doesn’t ask. If you had **Every click and keystroke** before 0.9.1, the update moves you to **Only when it matters** once and tells you. Choose it again and it stays. [What it can miss](../SECURITY.md#when-skyvoice-asks-first)
 
-Numbered selections always ask. Switching to another AI changes **Never** back to **Only when it matters**. Opensky still checks the target and pauses if you take control or an action has no visible effect.
+Numbered selections always ask. Switching to another AI changes **Never** back to **Only when it matters**. SkyVoice still checks the target and pauses if you take control or an action has no visible effect.
 
-After an input that should affect the screen, Opensky checks for a visible response. For a click with coordinates it checks the area around the click first. If that area stays the same after a second sample, Opensky skips dependent steps and asks the model to inspect the new image. The click can still count if the rest of the window changed and came to rest, such as the display of a calculator or the next month in a calendar. An animation that keeps moving doesn’t count. A changed image alone cannot prove that a payment, save or other operation succeeded. Check the result in the app.
+After an input that should affect the screen, SkyVoice checks for a visible response. For a click with coordinates it checks the area around the click first. If that area stays the same after a second sample, SkyVoice skips dependent steps and asks the model to inspect the new image. The click can still count if the rest of the window changed and came to rest, such as the display of a calculator or the next month in a calendar. An animation that keeps moving doesn’t count. A changed image alone cannot prove that a payment, save or other operation succeeded. Check the result in the app.
 
-For a single click, Opensky also checks whether a checkbox or switch toggled, a tab or radio button is selected, or a submenu opened or closed. This works when the app reports a clear state before the click. If the app can’t confirm the expected result afterward, Opensky stops. **Look again** lets you check the result without repeating the click.
+For a single click, SkyVoice also checks whether a checkbox or switch toggled, a tab or radio button is selected, or a submenu opened or closed. This works when the app reports a clear state before the click. If the app can’t confirm the expected result afterward, SkyVoice stops. **Look again** lets you check the result without repeating the click.
 
-When a sequence opens a Mac app or directly launches a known Windows executable, Opensky waits for that app to come forward before continuing. For folders, system links and launchers that can hand off to another program, Opensky keeps using the window and screen checks.
+When a sequence opens a Mac app or directly launches a known Windows executable, SkyVoice waits for that app to come forward before continuing. For folders, system links and launchers that can hand off to another program, SkyVoice keeps using the window and screen checks.
 
-**Settings → More → Share button names** is optional. It lets your AI choose a named control from the latest view. You won’t see it with Gemini Live from Google AI Studio, which finds buttons better without their names. For example, ask it to “Click the Search button beside the date”. Opensky checks the same control again before clicking. Your usual approval rules still apply. If the control moves or disappears, Opensky pauses. Check [what gets shared](../SECURITY.md#active-window-controls) before turning it on.
+**Settings → More → Share button names** is optional. It lets your AI choose a named control from the latest view. You won’t see it with Gemini Live from Google AI Studio, which finds buttons better without their names. For example, ask it to “Click the Search button beside the date”. SkyVoice checks the same control again before clicking. Your usual approval rules still apply. If the control moves or disappears, SkyVoice pauses. Check [what gets shared](../SECURITY.md#active-window-controls) before turning it on.

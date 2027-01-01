@@ -66,11 +66,19 @@ function noTranscript(client, pending) {
   client.done(client.tr?.(message) ?? message);
 }
 // How long somebody can think in the middle of a sentence, in 20 ms blocks.
-// Give a speaker a full second to pick up the sentence, plus a little room
-// for the beginning of the next word to register.
-const thinkingBlocks = 60;
+// Give a speaker a moment to pick up the sentence, plus a little room for the
+// beginning of the next word to register.
+const thinkingBlocks = 40;
 const onsetBlocks = 4;
-const previewBlocks = 15;
+// How often words are read while somebody is still speaking. A fresh read
+// starts after this many blocks of sound, so the text keeps up with the voice.
+const previewBlocks = 10;
+// A computer that needs longer than this for one clip has none to spare for
+// previews that the next word throws away.
+const previewBudget = 300;
+// Quiet blocks after the last sound before the clip is read ahead of the end
+// of the pause. By the time the pause is over, the words are usually ready.
+const earlyBlocks = 5;
 // Early guesses read a clip again after each short gap. Past half a minute,
 // wait for the end instead. A room that never goes quiet can't record forever.
 const guessBlocks = 1500;
@@ -111,7 +119,7 @@ class Speech {
   // `complete` says whether these words are a whole built-in command. It must
   // not act on them.
   useLocalTranscription(recognize, onPartial, complete = () => false) {
-    this.pauseBlocks = 13;
+    this.pauseBlocks = 10;
     this.recognize = recognize;
     this.onPartial = onPartial;
     this.complete = complete;
@@ -148,8 +156,7 @@ class Speech {
   }
   // Whether there's time to transcribe words while they're still being said.
   get quick() {
-    const every = previewBlocks * 20;
-    return !(this.took >= every) && canPreviewSpeech(every);
+    return !(this.took >= previewBudget) && canPreviewSpeech(previewBudget);
   }
   startPartial() {
     if (!this.onPartial || this.parts.length < 12) return;
@@ -414,7 +421,7 @@ class Speech {
       // server during longer dictation.
       if (
         this.recognize &&
-        this.quiet === this.pauseBlocks - 7 &&
+        this.quiet === earlyBlocks &&
         (this.undecided || this.parts.length <= 150) &&
         this.attempts < (this.took > slow ? 1 : this.undecided ? Infinity : 2)
       ) {

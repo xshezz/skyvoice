@@ -3,7 +3,7 @@ const { x11 } = require("./x11");
 
 // xdotool lends one spare key to a character that isn't on the keyboard,
 // presses it and takes it back at once. A busy app then looks up a key that no
-// longer means anything, and the character is missing. So Opensky gives each of
+// longer means anything, and the character is missing. So SkyVoice gives each of
 // these characters a spare key before xdotool runs, and takes the keys back
 // once the text is in. xdotool uses a key that already has the character.
 const symbol = (character) => {

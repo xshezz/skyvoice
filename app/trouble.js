@@ -129,8 +129,8 @@ function trouble(message, { connection, platform, tr, original = message }) {
       right: { label: "Settings", act: "settings", page: "voice" },
     },
     microphone: {
-      title: "Opensky can’t hear you",
-      text: "Check that the microphone is on and that Opensky may use it. You can still type.",
+      title: "SkyVoice can’t hear you",
+      text: "Check that the microphone is on and that SkyVoice may use it. You can still type.",
       left: dismiss("Type instead"),
       // Linux has no page for it.
       right:
@@ -139,8 +139,8 @@ function trouble(message, { connection, platform, tr, original = message }) {
           : { label: "Turn on", act: "mic" },
     },
     access: {
-      title: "Opensky isn’t allowed to click",
-      text: "Turn on “Click and type” and Opensky will finish this for you.",
+      title: "SkyVoice isn’t allowed to click",
+      text: "Turn on “Click and type” and SkyVoice will finish this for you.",
       left: dismiss("Not now"),
       right: { label: "Turn on", act: "setup:access" },
     },
@@ -159,7 +159,7 @@ function trouble(message, { connection, platform, tr, original = message }) {
     },
     outdated: {
       title: "ChatGPT needs a newer connector",
-      text: "The one on {computer} is too old for this model. Opensky adds its own and leaves yours as it is.",
+      text: "The one on {computer} is too old for this model. SkyVoice adds its own and leaves yours as it is.",
       left: dismiss("Not now"),
       right: { label: "Add it", act: "setup:chatgpt" },
     },
@@ -229,25 +229,25 @@ function trouble(message, { connection, platform, tr, original = message }) {
     },
     unusable: {
       title: "That didn’t work",
-      text: "The AI sent something Opensky can’t use. Try again, or use another AI.",
+      text: "The AI sent something SkyVoice can’t use. Try again, or use another AI.",
       left: another,
       right: retry,
     },
     sameId: {
       title: "That didn’t work",
-      text: "The AI used the same ID for two tool calls. Opensky stopped so nothing happens twice. Check your server, or use another AI.",
+      text: "The AI used the same ID for two tool calls. SkyVoice stopped so nothing happens twice. Check your server, or use another AI.",
       left: another,
       right: retry,
     },
     impossible: {
       title: "That didn’t work",
-      text: "Opensky can’t do one of these steps. Say it another way, or use another AI.",
+      text: "SkyVoice can’t do one of these steps. Say it another way, or use another AI.",
       left: another,
       right: retry,
     },
     unseen: {
       title: "That didn’t work",
-      text: "Opensky couldn’t see the screen.",
+      text: "SkyVoice couldn’t see the screen.",
       left: dismiss("OK"),
       right: retry,
     },
@@ -302,11 +302,11 @@ function unanswered(why, effect, tr) {
   return {
     id: timeout ? "timeout" : "cancelled",
     title: tr(
-      timeout ? "No answer, so Opensky stopped" : stopped[effect] || "Stopped",
+      timeout ? "No answer, so SkyVoice stopped" : stopped[effect] || "Stopped",
     ),
     text: tr(
       timeout
-        ? "Opensky waits 24 seconds, then cancels to be safe."
+        ? "SkyVoice waits 24 seconds, then cancels to be safe."
         : "Everything is still as it was, in case you cancelled by accident.",
     ),
     left: dismiss(tr("Discard")),
@@ -328,7 +328,7 @@ function unsure(tr, reason, canLook = true) {
     title: tr("Did that work?"),
     text: tr(
       advice[reason] ??
-        "Opensky couldn’t confirm the result. It stopped to avoid a second click.",
+        "SkyVoice couldn’t confirm the result. It stopped to avoid a second click.",
     ),
     ...(canLook
       ? {

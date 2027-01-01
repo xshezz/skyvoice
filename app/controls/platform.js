@@ -33,7 +33,7 @@ function macAdapter() {
     created.once("online", () => (created.running = true));
     return created;
   }
-  // The first start after the Mac or Opensky did can take longer than an answer
+  // The first start after the Mac or SkyVoice did can take longer than an answer
   // may. Starting early reads nothing. Resolves to whether it runs now, and is
   // undefined if it did already.
   function warm(signal) {
@@ -76,7 +76,7 @@ function macAdapter() {
     });
   }
   // The worker asks an app about its own windows only. Whether another app or
-  // Opensky covers a control is checked here, on the thread AppKit wants.
+  // SkyVoice covers a control is checked here, on the thread AppKit wants.
   const onTop = (points) => require("./window-mac").ownersAt(points);
   async function snapshot({ at, ...options }) {
     const [above] = at ? onTop([at]) : [];

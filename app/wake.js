@@ -1,6 +1,6 @@
 const { Room, wave } = require("./speech");
 
-// Waits for “Hey Opensky”. The microphone is on, so this keeps as little as it
+// Waits for “Hey SkyVoice”. The microphone is on, so this keeps as little as it
 // can: the last moment of quiet, and the first two seconds after somebody
 // starts to speak. Those are read on this computer. If they aren't the phrase,
 // they're gone.
@@ -9,7 +9,7 @@ const rate = 16000;
 const size = 640;
 const lead = 14;
 const onset = 4;
-// “Hey Opensky” takes longer than this, with the moment before and after it.
+// “Hey SkyVoice” takes longer than this, with the moment before and after it.
 const shortest = 36;
 const longest = 120;
 // The shortest pause is read at once, or the bar would open late.
@@ -44,7 +44,7 @@ function blocks(data, length) {
 }
 
 class Wake {
-  // `read` gives the words after “Hey Opensky”, or undefined if somebody said
+  // `read` gives the words after “Hey SkyVoice”, or undefined if somebody said
   // something else. `heard` opens the bar.
   constructor({ read, heard }) {
     Object.assign(this, { read, heard });
@@ -124,7 +124,7 @@ class Wake {
     if (woken.parts.length > patience) this.stop();
   }
   // The bar listens now, and `bytes` is what it hears. Returns what it should
-  // hear instead: everything since “Hey Opensky” if there's more than that, or
+  // hear instead: everything since “Hey SkyVoice” if there's more than that, or
   // nothing until that's clear.
   follow(bytes, to) {
     const { woken } = this;

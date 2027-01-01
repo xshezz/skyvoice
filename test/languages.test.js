@@ -113,7 +113,7 @@ test("a spoken stop works in every language of the phrasebook, and only alone", 
   }
 });
 
-test("a spoken stop can be polite, addressed to Opensky or said twice", () => {
+test("a spoken stop can be polite, addressed to SkyVoice or said twice", () => {
   for (const text of [
     // As Whisper writes them.
     "Stop! Please",
@@ -121,7 +121,7 @@ test("a spoken stop can be polite, addressed to Opensky or said twice", () => {
     "Please stop",
     "Please, stop listening.",
     "Hey open sky, stop",
-    "Hey Opensky. Stop!",
+    "Hey SkyVoice. Stop!",
     "Could you stop listening",
     "Can you please stop?",
     "Stop, stop, stop!",
@@ -137,10 +137,10 @@ test("a spoken stop can be polite, addressed to Opensky or said twice", () => {
     "Please stop the video",
     "Could you stop the music?",
     "Don’t stop, please",
-    "Hey Opensky, don't stop",
+    "Hey SkyVoice, don't stop",
     "Stop, then stop the video",
     "Stop stopping",
-    "Opensky, please",
+    "SkyVoice, please",
     "please",
     "",
     // Never slow, whatever a long recording turns into.
@@ -295,7 +295,7 @@ test("translated READMEs keep installation, provider and support details current
   const downloads = (page) =>
     new Set(
       page.match(
-        /https:\/\/github\.com\/saadkamal\/opensky\/releases\/download\/[^)\s"]+/g,
+        /https:\/\/github\.com\/xshezz\/skyvoice\/releases\/download\/[^)\s"]+/g,
       ),
     );
   const expected = downloads(
@@ -334,7 +334,7 @@ test("translated READMEs keep installation, provider and support details current
       "Settings → Preferences",
       "Skip for now",
       "Check for Updates",
-      "Show Opensky",
+      "Show SkyVoice",
       "**Refresh**",
       "Listen automatically",
     ])
@@ -350,19 +350,19 @@ test("translated READMEs keep installation, provider and support details current
   }
 });
 
-test("Opensky's own settings have a name, and the computer's keep theirs", () => {
+test("SkyVoice's own settings have a name, and the computer's keep theirs", () => {
   for (const text of [
-    "Opensky settings",
+    "SkyVoice settings",
     "Open Sky settings.",
-    "Open Opensky’s settings",
-    "Hey Opensky, settings",
+    "Open SkyVoice’s settings",
+    "Hey SkyVoice, settings",
     "Show Open Sky Settings!",
     "Open-Spy settings",
     "Open your settings.",
     "Show me your settings",
     "오픈스카이 설정 열어 줘",
-    "打开Opensky设置。",
-    "Opensky 設定",
+    "打开SkyVoice设置。",
+    "SkyVoice 設定",
   ])
     assert(settingsCommand(text), text);
   for (const text of [
@@ -370,8 +370,8 @@ test("Opensky's own settings have a name, and the computer's keep theirs", () =>
     "Open the sky settings page in Chrome",
     "Open your settings in Chrome",
     "Your settings",
-    "Opensky settings are confusing",
-    "What are the Opensky settings?",
+    "SkyVoice settings are confusing",
+    "What are the SkyVoice settings?",
     "설정 열어 줘",
     "",
   ])

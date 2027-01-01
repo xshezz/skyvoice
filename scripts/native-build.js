@@ -25,7 +25,7 @@ function run(program, args, cwd) {
   });
   if (error?.code === "ENOENT")
     throw Error(
-      `${program} is required to build Opensky's servers. Install Git, CMake and a C++ toolchain (Xcode Command Line Tools, Visual Studio Build Tools or g++).`,
+      `${program} is required to build SkyVoice's servers. Install Git, CMake and a C++ toolchain (Xcode Command Line Tools, Visual Studio Build Tools or g++).`,
     );
   if (error) throw error;
   if (signal) throw Error(`${program} stopped by ${signal}.`);

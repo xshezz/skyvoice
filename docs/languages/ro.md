@@ -1,20 +1,20 @@
 [← Limbi](README.md) · română · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="SkyVoice"></a>
 </p>
 
-# Opensky — Cea mai bună alternativă cu sursă deschisă la OpenAI Skydive
+# SkyVoice — Cea mai bună alternativă cu sursă deschisă la OpenAI Skydive
 
-**Opensky este un agent AI gratuit pentru macOS, Windows și Linux.** Spune-i sau scrie-i ce aplicații să deschidă, unde să dea clic și ce să tasteze în ferestre diferite. Folosește [ChatGPT](#connections) prin Codex sau alege [Gemini Live](#connections). Cu [Ollama](#local) și [Whisper](#local) poți lucra fără internet.
+**SkyVoice este un agent AI gratuit pentru macOS, Windows și Linux.** Spune-i sau scrie-i ce aplicații să deschidă, unde să dea clic și ce să tasteze în ferestre diferite. Folosește [ChatGPT](#connections) prin Codex sau alege [Gemini Live](#connections). Cu [Ollama](#local) și [Whisper](#local) poți lucra fără internet.
 
-**[Descărcare și instalare](#download)** · [Demonstrație · 33 s](https://saadkamal.github.io/opensky/#demo) · [Prima pornire](#quick-start) · [Comparație între Opensky și OpenAI Skydive](#compare)
+**[Descărcare și instalare](#download)** · [Demonstrație · 33 s](https://saadkamal.github.io/opensky/#demo) · [Prima pornire](#quick-start) · [Comparație între SkyVoice și OpenAI Skydive](#compare)
 
 <p align="center">
   <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Demonstrație · 33 s"></a>
 </p>
 
-**„Îmi poți arăta recenziile?”** Opensky găsește o singură recenzie pe pagina aparatului foto roz și observă că se referă la modelul alb.
+**„Îmi poți arăta recenziile?”** SkyVoice găsește o singură recenzie pe pagina aparatului foto roz și observă că se referă la modelul alb.
 
 [Alegerea conexiunii](#connections) · [Modele locale](#local) · [Latență și arhitectură](#latency) · [Costuri](#costs) · [Compilare din codul sursă](#build-from-source)
 
@@ -22,15 +22,15 @@
 
 ## Descărcare și instalare
 
-[Opensky 0.9.22](https://github.com/saadkamal/opensky/releases/tag/v0.9.22) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.22/SHA256SUMS) · [Compilare din codul sursă](#build-from-source)
+[SkyVoice 0.9.22](https://github.com/xshezz/skyvoice/releases/tag/v0.9.22) · [SHA-256](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SHA256SUMS) · [Compilare din codul sursă](#build-from-source)
 
 | Platforma | Descărcați | Instalarea |
 | --- | --- | --- |
-| macOS · Apple Silicon | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-mac-arm64.zip) | Pe Mac, deschide fișierul DMG și trage Opensky în **Applications**. |
-| Windows · x64 | [Setup.exe](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-win-x64.zip) | Pe Windows, rulează `Setup.exe`. Pentru ZIP portabil, extrage întregul dosar și lansează `Opensky.exe`. |
-| Linux · x64 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-linux-x64.tar.gz) | **AppImage** — `chmod +x Opensky-0.9.22-linux-x64.AppImage` → `./Opensky-0.9.22-linux-x64.AppImage`. **tar.gz** — Pe Linux, instalează instrumentele, dezarhivează fișierul și rulează `./opensky`. [Ghidul Linux](../linux.md) |
+| macOS · Apple Silicon | [DMG](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SkyVoice-0.9.22-mac-arm64.dmg) · [ZIP](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SkyVoice-0.9.22-mac-arm64.zip) | Pe Mac, deschide fișierul DMG și trage SkyVoice în **Applications**. |
+| Windows · x64 | [Setup.exe](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SkyVoice-0.9.22-win-x64-Setup.exe) · [ZIP](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SkyVoice-0.9.22-win-x64.zip) | Pe Windows, rulează `Setup.exe`. Pentru ZIP portabil, extrage întregul dosar și lansează `SkyVoice.exe`. |
+| Linux · x64 | [AppImage](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SkyVoice-0.9.22-linux-x64.AppImage) · [tar.gz](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SkyVoice-0.9.22-linux-x64.tar.gz) | **AppImage** — `chmod +x SkyVoice-0.9.22-linux-x64.AppImage` → `./SkyVoice-0.9.22-linux-x64.AppImage`. **tar.gz** — Pe Linux, instalează instrumentele, dezarhivează fișierul și rulează `./opensky`. [Ghidul Linux](../linux.md) |
 
-Caută actualizări în zona de notificare sau în **Settings → More → Updates**. Opensky descarcă versiunile noi de pe GitHub o dată pe zi și le instalează când îl închizi. Arhiva `tar.gz` o actualizezi singur.
+Caută actualizări în zona de notificare sau în **Settings → More → Updates**. SkyVoice descarcă versiunile noi de pe GitHub o dată pe zi și le instalează când îl închizi. Arhiva `tar.gz` o actualizezi singur.
 
 Fișierele pentru macOS și Windows sunt semnate digital. Apple a verificat aplicația pentru Mac și imaginea de disc prin serviciul său de notarizare. Pe Linux, instalați instrumentul X11 de mai jos sau urmați ghidul Omarchy pentru a folosi Hyprland cu un singur ecran activ. `xdotool` (X11) · [Omarchy / Hyprland](../linux.md)
 
@@ -38,9 +38,9 @@ Fișierele pentru macOS și Windows sunt semnate digital. Apple a verificat apli
 
 ## Demonstrație
 
-[![Opensky cumpără prin voce pe Linux](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![SkyVoice cumpără prin voce pe Linux](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
-În demonstrație, Opensky găsește un aparat foto Instax Mini 13 roz la JB Hi-Fi, deschide o recenzie și adaugă aparatul în coș când i se cere. Înregistrarea a fost realizată pe Linux cu ChatGPT și GPT-6.3 Astra în modul Fast. Rularea a durat 73 de secunde. În clipul de 33 de secunde au fost tăiate pauzele și au fost adăugate o voce sintetică și muzică. [Vizionează cu subtitrări](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+În demonstrație, SkyVoice găsește un aparat foto Instax Mini 13 roz la JB Hi-Fi, deschide o recenzie și adaugă aparatul în coș când i se cere. Înregistrarea a fost realizată pe Linux cu ChatGPT și GPT-6.3 Astra în modul Fast. Rularea a durat 73 de secunde. În clipul de 33 de secunde au fost tăiate pauzele și au fost adăugate o voce sintetică și muzică. [Vizionează cu subtitrări](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
 
 [![A doua demonstrație · 3:40 · 2048 → LibreOffice → Excalidraw → fundalul desktopului](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
 
@@ -50,16 +50,16 @@ Fișierele pentru macOS și Windows sunt semnate digital. Apple a verificat apli
 
 ## Prima pornire
 
-1. Deschide Opensky și urmează configurarea. Îți încearcă microfonul, te ajută să alegi un AI și cere accesul necesar.
+1. Deschide SkyVoice și urmează configurarea. Îți încearcă microfonul, te ajută să alegi un AI și cere accesul necesar.
 2. Nu ai cont? Alege **Decide later** și termină configurarea. Apoi scrie `label Salut` în bară și apasă <kbd>Enter</kbd>. O etichetă apare pentru scurt timp. [`open downloads`](../commands.md) îți deschide dosarul cu descărcări.
-3. Opensky întreabă înainte să trimită, să cumpere, să șteargă, să mute sau să înregistreze ceva. Apasă sau spune **Allow**.
+3. SkyVoice întreabă înainte să trimită, să cumpere, să șteargă, să mute sau să înregistreze ceva. Apasă sau spune **Allow**.
 
-<kbd>Ctrl</kbd> + <kbd>Space</kbd> · **Ask Opensky**
+<kbd>Ctrl</kbd> + <kbd>Space</kbd> · **Ask SkyVoice**
 
 Vocea este inclusă pe Mac, Windows și Linux. Acolo, în mod implicit, ce spui se transformă în text pe computerul tău. Într-o conversație live, vocea ta ajunge la acel AI. Și ChatGPT te aude direct dacă **Turn speech into text on this computer** este dezactivat. Verifică **Settings → Voice** înainte să vorbești. Dacă microfonul este oprit, deschide **Settings → Access**.
 
 > [!IMPORTANT]
-> **Stop** — Încheie sesiunea din bară sau din meniul zonei de notificare. Gemini Live și MiniCPM Live transmit sunetul microfonului și imaginea ecranului principal chiar și atunci când taci. MiniCPM prelucrează fluxul local. **Start listening when Opensky opens** — Cu această setare activată, transmiterea începe când deschizi Opensky. Închide ferestrele private și urmărește acțiunile. [Confidențialitatea și fluxurile de date](../../SECURITY.md)
+> **Stop** — Încheie sesiunea din bară sau din meniul zonei de notificare. Gemini Live și MiniCPM Live transmit sunetul microfonului și imaginea ecranului principal chiar și atunci când taci. MiniCPM prelucrează fluxul local. **Start listening when SkyVoice opens** — Cu această setare activată, transmiterea începe când deschizi SkyVoice. Închide ferestrele private și urmărește acțiunile. [Confidențialitatea și fluxurile de date](../../SECURITY.md)
 
 <kbd>Esc</kbd> — Apasă o dată în timpul unei sarcini pentru a o opri și încă o dată în cel mult o secundă pentru a ascunde bara. Pe Omarchy, folosește regulile pentru fereastra flotantă și scurtăturile din ghid. <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>O</kbd> / <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd> · `opensky --stop` · [Hyprland](../../packaging/omarchy/opensky.lua)
 
@@ -86,9 +86,9 @@ Tipă o comandă direct în bară pentru a trece modelul. Opreşte orice sesiune
 
 Cererile mai lungi depind de model. Pentru vorbirea offline folosiți Whisper multilingv atunci când susține limba. Şoaptele pot auzi greşit vorbirea şi o comandă recunoscută poate acţiona imediat, aşa că rămâi la tastatură. [Whisper](../benchmarks/whisper.md)
 
-| **Ask Opensky** | **Settings** |
+| **Ask SkyVoice** | **Settings** |
 | --- | --- |
-| ![Ask Opensky](../screenshots/bar-reply.png) | ![Settings](../screenshots/settings-main.png) |
+| ![Ask SkyVoice](../screenshots/bar-reply.png) | ![Settings](../screenshots/settings-main.png) |
 | **Your AI** | **Access** |
 | ![Your AI](../screenshots/setup-ai.png) | ![Access](../screenshots/setup-access.png) |
 
@@ -96,9 +96,9 @@ Cererile mai lungi depind de model. Pentru vorbirea offline folosiți Whisper mu
 
 <a id="compare"></a>
 
-## Comparație între Opensky și OpenAI Skydive
+## Comparație între SkyVoice și OpenAI Skydive
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | SkyVoice | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | Descărcare și instalare | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | Alegerea conexiunii | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -108,9 +108,9 @@ Cererile mai lungi depind de model. Pentru vorbirea offline folosiți Whisper mu
 
 **Pot folosi comenzi vocale fără internet?** Da. **Keep it on this Mac** / **this PC** — Privat și gratuit după o singură descărcare de 1.9 GB. [Modele locale](#local)
 
-**Ce îi pot cere aplicației Opensky?** „Arată-mi butonul pentru oprirea microfonului.”
+**Ce îi pot cere aplicației SkyVoice?** „Arată-mi butonul pentru oprirea microfonului.”
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[SkyVoice vs. OpenAI Skydive (English)](../../README.md#skyvoice-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -156,7 +156,7 @@ npm run opensky -- whisper
 
 ## Latență și arhitectură
 
-Opensky se ocupă direct de comenzile locale recunoscute. Pentru alte solicitări captează ecranul atunci când conexiunea aleasă are nevoie de o imagine. Articolul de inginerie explică decizia de capturare a ecranului, de ce mai multe modele păreau să rateze aceeași cutie de verificare și cum au fost efectuate testele audio și video live. [În interiorul lui Opensky](https://saadkamal.github.io/opensky/inside-opensky/)
+SkyVoice se ocupă direct de comenzile locale recunoscute. Pentru alte solicitări captează ecranul atunci când conexiunea aleasă are nevoie de o imagine. Articolul de inginerie explică decizia de capturare a ecranului, de ce mai multe modele păreau să rateze aceeași cutie de verificare și cum au fost efectuate testele audio și video live. [În interiorul lui SkyVoice](https://saadkamal.github.io/opensky/inside-opensky/)
 
 În simulare, fundalul s-a schimbat din albastru în roșu la jumătatea înregistrării vocale. Gemini Live a răspuns „roșu” la toate cele opt încercări, câte patru pentru fiecare model. Valorile sunt mediane ale apelurilor API reale cu voce sintetică. Conectarea are loc o singură dată pe sesiune. Al doilea timp se măsoară de la finalul vorbirii până la prima cerere de acțiune, înainte de clic sau apăsarea unei taste.
 
@@ -169,7 +169,7 @@ Google limitează fluxul video Gemini Live la un cadru pe secundă. În teste, p
 
 Cu Whisper deja încărcat pe un M3 Max cu 48 GB de memorie, derularea a durat 369 ms de la sfârșitul vorbirii la cererea de acțiune și 309 ms la repetare. Nu a fost necesară o captură de ecran. În 20 de încercări cu `label` pe Apple Silicon, cu bara deschisă, mediana a fost de 7,7 ms, iar percentila 95 de 10,1 ms până la actualizarea suprapunerii, înainte de reîmprospătarea ecranului.
 
-Testele de mai jos au cerut modelelor de viziune să pună la punct șapte controale. Timpul începe cu imaginea în memorie și se termină după ce Opensky verifică marca propusă. Sunt incluse și încercările nereușite.
+Testele de mai jos au cerut modelelor de viziune să pună la punct șapte controale. Timpul începe cu imaginea în memorie și se termină după ce SkyVoice verifică marca propusă. Sunt incluse și încercările nereușite.
 
 | Model de viziune | Mediana în secunde | Marci în interiorul ţintei |
 | --- | ---: | ---: |
@@ -185,7 +185,7 @@ Testele de mai jos au cerut modelelor de viziune să pună la punct șapte contr
 
 ## Costuri
 
-Opensky este gratuit. Comenzile integrate și modelele locale nu au costuri API. ChatGPT folosește cota din Codex. Estimările în dolari SUA presupun 30 de comenzi vocale a câte șase secunde pe oră, o acțiune și o cerere ulterioară per comandă și o sesiune nouă la fiecare trei comenzi.
+SkyVoice este gratuit. Comenzile integrate și modelele locale nu au costuri API. ChatGPT folosește cota din Codex. Estimările în dolari SUA presupun 30 de comenzi vocale a câte șase secunde pe oră, o acțiune și o cerere ulterioară per comandă și o sesiune nouă la fiecare trei comenzi.
 
 | Conexiune | 1 h | 5 h | 8 h |
 | --- | ---: | ---: | ---: |
@@ -201,7 +201,7 @@ Ambele rânduri pentru Gemini Live pornesc de la aceleași 30 de comenzi. Costul
 ## Depanare și confidențialitate
 
 - Dacă barul nu se deschide, utilizați meniul cutii pentru a verifica scurtătura de tastatură. Hyprland poate intercepta cheile implicite. Urmați ghidul Omarchy și testați scurtătura stop înainte de a delega acțiunile desktop. [Ghidul Linux](../linux.md)
-- În cazul în care clicurile, tiparea sau captarea nu reușesc, verificați permisiunile pe macOS și instrumentele desktop necesare pe Linux. Testarea cu un document gol și verificarea alinierii indicatorului dacă se utilizează scalarea afișării. Pe Linux, Opensky poate observa mișcarea indicatorului în timpul unei sarcini, dar nu poate detecta în mod fiabil când începeți să scrieți.
+- În cazul în care clicurile, tiparea sau captarea nu reușesc, verificați permisiunile pe macOS și instrumentele desktop necesare pe Linux. Testarea cu un document gol și verificarea alinierii indicatorului dacă se utilizează scalarea afișării. Pe Linux, SkyVoice poate observa mișcarea indicatorului în timpul unei sarcini, dar nu poate detecta în mod fiabil când începeți să scrieți.
 - Furnizorii de cloud pot primi capturi de ecran, audio sau transcrieri, în funcție de conexiune. Serviciile locale folosesc adrese loopback. Alt software de pe calculator ar putea imita un server local, iar un proces MiniCPM oprit poate lăsa în urmă fișiere media temporare. [Securitate și intimitate](../../SECURITY.md)
 
 <a name="build-from-source"></a>
@@ -215,7 +215,7 @@ Aplicația, testele și pachetele au fost realizate cu [GPT-6.3 Astra](https://d
 Foloseşte Node.js 24 şi npm. Pe Linux, instalaţi mai întâi instrumentele desktop. [Ghidul Linux](../linux.md)
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/xshezz/skyvoice.git
 cd opensky
 npm ci
 npm start
@@ -230,10 +230,10 @@ npm start
 | `npm run pack` | Construiți și inspectați o aplicație despachetată pentru sistemul de operare actual. |
 | `npm run dist` | Construieşte instalatori şi arhive pentru sistemul ţintă. |
 
-Când raportezi o eroare, include sistemul de operare, intrarea pe care ai încercat-o și ce s-a întâmplat. Ghidul contributiv explică controalele desktop, recunoașterea de comenzi, sesiunile de model și verificările de eliberare. [Raportaţi o problemă](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [Ghidul contributiv](../../CONTRIBUTING.md)
+Când raportezi o eroare, include sistemul de operare, intrarea pe care ai încercat-o și ce s-a întâmplat. Ghidul contributiv explică controalele desktop, recunoașterea de comenzi, sesiunile de model și verificările de eliberare. [Raportaţi o problemă](https://github.com/xshezz/skyvoice/issues/new?template=bug.yml) · [Ghidul contributiv](../../CONTRIBUTING.md)
 
 ## Licență
 
-Licența MIT permite utilizarea, modificarea și crearea de versiuni derivate ale Opensky. Nu ai nevoie de un cont Opensky sau server privat. Serviciile și modelele terțe au condiții proprii. [MIT](../../LICENSE) · [Credite de referință](../../demo/README.md#credits)
+Licența MIT permite utilizarea, modificarea și crearea de versiuni derivate ale SkyVoice. Nu ai nevoie de un cont SkyVoice sau server privat. Serviciile și modelele terțe au condiții proprii. [MIT](../../LICENSE) · [Credite de referință](../../demo/README.md#credits)
 
-Copyright 2026 Saad Kamal and Opensky contributors.
+Copyright 2026 Saad Kamal and SkyVoice contributors.

@@ -1,12 +1,12 @@
-# How to tell if Opensky heard you
+# How to tell if SkyVoice heard you
 
 “Stop” ends a session. “Type stop” puts four letters in a text field. “Stop the video” asks for something else again. A single missing word can turn one request into another.
 
-Start with the [English voice cases](../scripts/voice-cases.js). Score the words, the action Opensky would choose and the details that action needs. Count a missed command and a wrong action separately. A transcript can have every word right and still lead to the wrong action.
+Start with the [English voice cases](../scripts/voice-cases.js). Score the words, the action SkyVoice would choose and the details that action needs. Count a missed command and a wrong action separately. A transcript can have every word right and still lead to the wrong action.
 
 ## Results on Apple silicon
 
-On 27 December 2026, an Apple M3 Max with 48 GB of memory running macOS 27.2.1 and Node 24 ran the original code at [75ce63b](https://github.com/saadkamal/opensky/tree/75ce63bf75be938fd9c676ad996db527574e093e) and the revised code. Both used [whisper.cpp v1.9.6](https://github.com/ggml-org/whisper.cpp/tree/96ec4d9823e9d0211944172da35f9f29134af990), four threads, Metal and Automatic. [The aggregate reports](benchmarks/voice-commands.jsonl) include the hashes, word counts and scores by noise level and category.
+On 27 December 2026, an Apple M3 Max with 48 GB of memory running macOS 27.2.1 and Node 24 ran the original code at [75ce63b](https://github.com/xshezz/skyvoice/tree/75ce63bf75be938fd9c676ad996db527574e093e) and the revised code. Both used [whisper.cpp v1.9.6](https://github.com/ggml-org/whisper.cpp/tree/96ec4d9823e9d0211944172da35f9f29134af990), four threads, Metal and Automatic. [The aggregate reports](benchmarks/voice-commands.jsonl) include the hashes, word counts and scores by noise level and category.
 
 | English test | Original word errors | Revised word errors | Original exact | Revised exact |
 | --- | ---: | ---: | ---: | ---: |
@@ -20,7 +20,7 @@ The 1,200 clips have the same audio hash for the baseline (`original`) and the l
 
 The first 64 single-word clips exposed long delays in the first revision of Small. In a separate run it returned 56 exact words with a 95th percentile of 2,306 ms. Turning off retries alone produced hundreds of extra words. Instead, the final version skips timestamps for English clips from 0.8 through 1 second, where Small uses a shorter audio window. A trial without timestamps or retries at all lengths lost a synthetic “Stop”. Small keeps ordinary timing for shorter and longer clips.
 
-We chose a second set of speakers and phrases before running the timing fix. Each row below compares the original code with that revision on identical PCM. The original used the signed helper from Opensky 0.9.17 with the same Base weight hash as the original 0.9.18 benchmark. The last two columns show warm recognition time. The original result comes first in every pair.
+We chose a second set of speakers and phrases before running the timing fix. Each row below compares the original code with that revision on identical PCM. The original used the signed helper from SkyVoice 0.9.17 with the same Base weight hash as the original 0.9.18 benchmark. The last two columns show warm recognition time. The original result comes first in every pair.
 
 | English speech | Exact words throughout | Word errors | Median | 95th percentile |
 | --- | ---: | ---: | ---: | ---: |
@@ -145,7 +145,7 @@ On Apple silicon, the revised code checks each 40 ms window for correlation betw
 Small reads a short English request in a shorter window, which answers a built-in command sooner and now and then costs a word. Two changes on 27 December 2026 use what the full window knows without making anybody wait.
 
 - **A second reading.** Words that aren’t Stop, a built-in command or a numbered button go to an AI after the longer pause. In that time Small reads the same clip once more with the full window. A built-in command that only the full window hears is taken. Other words are replaced only if Small was surer of the second reading, measured as the mean log probability of the pieces it wrote. The second reading never becomes text to type and never empties a request. It has 0.3 seconds, and a computer that needs longer reads once, as before.
-- **Staying in English.** In the shorter window Small named another language for one English request in forty, mostly with an accent or a noise, and Opensky then read the request in Malay or Hindi. English words now stay English unless the other language is clear: with a fifth of the probability for English, or when the full window hears English. A command or Stop in the other language is still taken at once, and so is a language the computer is set to.
+- **Staying in English.** In the shorter window Small named another language for one English request in forty, mostly with an accent or a noise, and SkyVoice then read the request in Malay or Hindi. English words now stay English unless the other language is clear: with a fifth of the probability for English, or when the full window hears English. A command or Stop in the other language is still taken at once, and so is a language the computer is set to.
 
 Each row compares the branch before these changes with the branch after them on identical audio, through the app’s own `transcribe()` on Automatic, on an English computer, one run at a time on the Mac above. Main’s changes came [later](#with-mains-changes).
 
@@ -174,7 +174,7 @@ What we tried and left out:
 
 ### Sounds that aren’t speech
 
-For a knock, a hum or an alert sound, Whisper writes a label such as “[BEEP]” or “(thumping)”, and Opensky hears no words. The branch with Small didn’t always. We made 68 sounds that aren’t speech: tones, hums, bursts, clicks and slides between two pitches, each loud enough to start a recording. Small wrote words for 38 of them, and for 8 a built-in command: “click”, which clicks.
+For a knock, a hum or an alert sound, Whisper writes a label such as “[BEEP]” or “(thumping)”, and SkyVoice hears no words. The branch with Small didn’t always. We made 68 sounds that aren’t speech: tones, hums, bursts, clicks and slides between two pitches, each loud enough to start a recording. Small wrote words for 38 of them, and for 8 a built-in command: “click”, which clicks.
 
 **The cause is the list.** Small gets a list of computer terms before each English clip, [without commas](#why-this-build), because commas bring quotation marks into text to type. A list without punctuation reads like the start of a sentence, and for a sound Small carries on with it: “click”, “button”, “Google Docs”, “click on the icon to select the page”. The same 68 sounds, read directly:
 
@@ -199,7 +199,7 @@ In the final runs 116 of 5,734 English clips were read once more, and 3 lost the
 | 119 from everyday sounds | 27, one a built-in command | 3 | A baby (“Oh”), a dog (“Woo”) and a cat (“Bye”, in Korean) |
 | 60 from the made sounds | 2 | 0 | |
 
-**A sound in another language.** Most of what was left after the guard came from Automatic. A sound has no language, but Whisper has to name one, often Korean or Norwegian, and Opensky then read the clip in that language, where Small wrote “네”, “감사합니다” or “오늘은 오늘의 주인공입니다”. The English reading tells the two apart. For somebody who speaks another language, Small’s English reading has words of some kind (“scroll below”, “open browser”, “the walk”): of 950 such requests two had none, and one of those was Stop. For a sound it is a label, or words that the guard above takes away. So words in another language now count only if the English reading shows speech. Stop in any language is taken at once, which kept the one Stop.
+**A sound in another language.** Most of what was left after the guard came from Automatic. A sound has no language, but Whisper has to name one, often Korean or Norwegian, and SkyVoice then read the clip in that language, where Small wrote “네”, “감사합니다” or “오늘은 오늘의 주인공입니다”. The English reading tells the two apart. For somebody who speaks another language, Small’s English reading has words of some kind (“scroll below”, “open browser”, “the walk”): of 950 such requests two had none, and one of those was Stop. For a sound it is a label, or words that the guard above takes away. So words in another language now count only if the English reading shows speech. Stop in any language is taken at once, which kept the one Stop.
 
 Base, on Windows and Intel Macs, needs another rule. Its English reading is a label such as “[Speaking in Spanish]” or “[Music]” for one request in ten that is spoken in another language. There a label counts as a sound only when Base is also at least 90% sure that nobody spoke: no request came that high without being Stop, and 14 of the 18 sounds that became words did. We measured Base on the Mac above with the same server build, not on Windows.
 
@@ -218,7 +218,7 @@ Small’s “before” here already has the guard. The counts differ a little be
 
 **The figure came from the wrong clip.** whisper.cpp v1.9.6 reads the probability that nobody spoke from the first row of the model’s output for a prompt, and keeps only the last row. So each request reported what the request before it had left there. After a hum, real speech came back with the hum’s figure: 92.6% for “Stop listening”, which by itself has 5.6%. Whisper drops a clip above 60% when it is also unsure of the words, so a request spoken just after a noise could vanish: after a low thump, 4 of 216 requests came back empty and built-in commands fell from 76 to 72 of 96. [Our patch](../packaging/servers/whisper-first-window.patch) keeps the right row, for every platform’s server. `npm run test:whisper` reads the same speech after speech and after a hum and fails on a server without the patch.
 
-Opensky also switches Whisper’s own silence rule off. With the right figure it would still drop real words: on Base it lost 4 of the Stops that were heard correctly in the 1,032 requests above, because a short word in a noisy room can look like silence. What the figure means is decided by the rules above, which never apply to Stop.
+SkyVoice also switches Whisper’s own silence rule off. With the right figure it would still drop real words: on Base it lost 4 of the Stops that were heard correctly in the 1,032 requests above, because a short word in a noisy room can look like silence. What the figure means is decided by the rules above, which never apply to Stop.
 
 **The whole pipeline.** The [streaming test](../scripts/check-voice.js) plays requests at speaking speed through the detector, the previews and the final reading. Same audio before and after:
 
@@ -236,7 +236,7 @@ Last, all 228 sounds went through the same pipeline one after another, at the sp
 What this doesn’t cover:
 
 - A voice that isn’t a request: a baby, a pet, a television or another person. Those are speech to Whisper, and words from them can still reach an AI.
-- A computer set to another language, and the clip after a request in another language. Opensky reads those in that language first, and a sound is read as before.
+- A computer set to another language, and the clip after a request in another language. SkyVoice reads those in that language first, and a sound is read as before.
 - Time. A sound can keep Whisper busy for a few seconds, as before, because of its retries, and a request spoken right after it waits that long.
 - Windows and Intel Macs. The guard is for Small. Base has the rule for another language and the corrected figure, and both were measured on the Mac above only.
 - Real microphones. Every sound here is a recording or was made by a program.
@@ -245,7 +245,7 @@ What this doesn’t cover:
 
 Everything above was measured before this branch took in what main changed on the same days. Main counts English three times as much as other foreign languages on every computer, because an accent can make it sound like Hindi or Malay. French and Chinese have computer terms of their own. In Japanese, Korean, Chinese, Hindi and Arabic, a sound without a voice in it has to be heard twice. [The voice guide](fast-voice.md#which-language-you-speak) has main’s own results, with Base.
 
-The same clips went through three versions on the Mac above, one run at a time, on 28 December 2026: main at [7bfe09b](https://github.com/saadkamal/opensky/tree/7bfe09b35393c87039d642e795716a629b893dd4) with the speech program and Base of 0.9.18, the branch before the merge, and the two together.
+The same clips went through three versions on the Mac above, one run at a time, on 28 December 2026: main at [7bfe09b](https://github.com/xshezz/skyvoice/tree/7bfe09b35393c87039d642e795716a629b893dd4) with the speech program and Base of 0.9.18, the branch before the merge, and the two together.
 
 | Same clips | Main, Base | Branch, Small | Merged, Small |
 | --- | ---: | ---: | ---: |
@@ -266,7 +266,7 @@ The same clips went through three versions on the Mac above, one run at a time, 
 | 202 clips of sounds: became words | 0 | 3 | 3 |
 
 - **English.** Main’s weighting and the branch’s second look both keep English words English, and together fewer clips leave it: 7 instead of 20, and 13 instead of 25 of the held-out ones.
-- **No words.** 66 of the 67 are requests to type that Opensky held back because Small was in doubt, [as above](#what-changed-during-testing). For 59 of them the first reading had the wrong text, and for 7 the right one. The person has to say it again. Of the 1,044 requests to type in these sets, 627 were typed exactly, up from 383 on main. The merge changed none of this.
+- **No words.** 66 of the 67 are requests to type that SkyVoice held back because Small was in doubt, [as above](#what-changed-during-testing). For 59 of them the first reading had the wrong text, and for 7 the right one. The person has to say it again. Of the 1,044 requests to type in these sets, 627 were typed exactly, up from 383 on main. The merge changed none of this.
 - **Other languages on an English computer.** With the weighting, Small reads 214 of the 1,032 requests in English, up from 127, and 16 fewer come out word for word. Right commands stayed, and no version made a command that nobody asked for. Main’s guide reports the same cost for Hindi with Base, and that adding the language to the computer’s languages or choosing it in Settings avoids it. We measured neither with Small.
 - **Time.** The merge adds one reading, for a clip without a voice in it that came out in one of those five languages. A request in another language took 241 ms at the median (243 ms on the branch), and 95 of 100 came within 804 ms (843 ms).
 - **Base, as on Windows and Intel Macs.** Read with Base on the same Mac, the merged code hears speech as main does: as many commands were right in every set, none of the 1,032 requests in other languages came out differently, and 8 of the 5,734 English clips did. Sounds are the difference. This branch switches Whisper’s own silence rule off, and main’s check for noise leans on that rule. One of the 202 clips of sounds became words: wind, read as a web address. Without [the rule for Base](#sounds-that-arent-speech) three did, and on main none.
@@ -311,16 +311,16 @@ done
 
 ### Handy
 
-[Handy](https://github.com/cjpais/Handy) uses Silero to detect speech and offers Whisper and Parakeet locally. Releasing a key can tell Handy when to stop. Opensky also has to tell a pause from the end of a request.
+[Handy](https://github.com/cjpais/Handy) uses Silero to detect speech and offers Whisper and Parakeet locally. Releasing a key can tell Handy when to stop. SkyVoice also has to tell a pause from the end of a request.
 
 ## What to try on the computer
 
-Change one thing at a time. First give each recognizer the same complete clips. Then replay them at speaking speed through [Opensky’s speech detector](../app/speech.js). If only the second test drops the first or last word, check where the detector cut the audio.
+Change one thing at a time. First give each recognizer the same complete clips. Then replay them at speaking speed through [SkyVoice’s speech detector](../app/speech.js). If only the second test drops the first or last word, check where the detector cut the audio.
 
 | Candidate | Question to test |
 | --- | --- |
 | [Whisper](https://github.com/openai/whisper) and [whisper.cpp](https://github.com/ggml-org/whisper.cpp/blob/v1.9.6/LICENSE), both MIT | How does the [bundled model](../app/whisper.js) compare with multilingual `small` and `large-v3-turbo`? For English, include `base.en` and `small.en`. Keep the model fixed when testing language selection or a short list of computer terms. |
-| [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx/blob/v2.0.4/LICENSE), Apache 2.0, with NVIDIA Parakeet TDT 0.6B, CC BY 4.0 | Compare English [v2](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2) and multilingual [v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) on short commands and long requests. V3 covers 25 languages. Check memory use alongside Opensky’s local vision model. |
+| [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx/blob/v2.0.4/LICENSE), Apache 2.0, with NVIDIA Parakeet TDT 0.6B, CC BY 4.0 | Compare English [v2](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2) and multilingual [v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) on short commands and long requests. V3 covers 25 languages. Check memory use alongside SkyVoice’s local vision model. |
 | [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift), MIT | On Apple silicon, does the Swift implementation of Whisper reduce energy use or latency when vision is running too? Include the cost of loading the models. |
 | [FluidAudio](https://github.com/FluidInference/FluidAudio), [Apache 2.0](https://github.com/FluidInference/FluidAudio/blob/main/LICENSE) | Does its English streaming Parakeet model with end-of-utterance detection improve the wait after a pause? Test mid-sentence hesitation and interrupted commands. |
 | [faster-whisper](https://github.com/SYSTRAN/faster-whisper), [MIT](https://github.com/SYSTRAN/faster-whisper/blob/master/LICENSE) | Test CTranslate2 on Windows and Linux CPUs and CUDA, one short clip at a time. Batch throughput on long audio says little about a single “Stop”. |
@@ -344,7 +344,7 @@ Reusing the encoder, ignoring discarded guesses and keeping the full spoken audi
 
 1. **Fewer wrong actions.** Use a simulated desktop. Check the action, target, direction, number, key combination and exact text to type. For requests that need an AI, score what reaches it separately from whether it finishes the task. Count requests to repeat too.
 2. **Less waiting.** From the last spoken sound, measure time to the final transcript and time to the first correct action. Report the median and 95th percentile. Keep first use separate from runs with the model already loaded.
-3. **Results that hold up.** Reserve speakers and phrases for a final check. Include different accents, microphones, background voices, pauses and corrections. Synthetic clips make regressions repeatable. They can’t establish how often Opensky understands a particular person.
+3. **Results that hold up.** Reserve speakers and phrases for a final check. Include different accents, microphones, background voices, pauses and corrections. Synthetic clips make regressions repeatable. They can’t establish how often SkyVoice understands a particular person.
 4. **Language choice still works.** Test each language with native speakers. Check both a fixed language and **Automatic**, including a language switch between requests. English results alone can’t predict those outcomes.
 
 ## Who stays in control?

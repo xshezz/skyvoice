@@ -6,10 +6,10 @@ const { isLoopback } = require("./gateway-url");
 // Some networks only let programs out through a proxy, and VPN programs such as
 // V2Ray often set one too. Browsers follow that setting. Node doesn't, so every
 // download and online service would fail there. Ask the system where each address
-// goes, because the setting can change while Opensky runs.
+// goes, because the setting can change while SkyVoice runs.
 // Node wants the last one in brackets, and Codex without them.
 const local = "localhost,127.0.0.1,[::1],::1";
-// Without encryption, a proxy could read keys and screenshots. Opensky only
+// Without encryption, a proxy could read keys and screenshots. SkyVoice only
 // allows that for servers on this computer or its own network anyway.
 const direct = ({ protocol, hostname }) =>
   !["https:", "wss:"].includes(protocol) || isLoopback(hostname);
@@ -108,7 +108,7 @@ class ProxiedSocket extends WebSocket {
   }
 }
 
-// For a program that Opensky starts. What somebody set by hand goes first.
+// For a program that SkyVoice starts. What somebody set by hand goes first.
 function proxyVariables(env, to = proxy?.current) {
   if (
     !to ||

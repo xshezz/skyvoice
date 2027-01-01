@@ -49,7 +49,7 @@ process.on("exit", () => console.error(JSON.stringify([
   );
   const { stderr } = spawnSync(
     process.execPath,
-    ["-r", probe, require.resolve("../bin/opensky-cli"), "--help"],
+    ["-r", probe, require.resolve("../bin/skyvoice-cli"), "--help"],
     { encoding: "utf8", timeout: 15_000 },
   );
   fs.rmSync(folder, { recursive: true });
@@ -300,7 +300,7 @@ test("explicit custom gateway options still fail before any CLI action", async (
 test("help goes to stdout and exits 0", async () => {
   const run = harness({ argv: ["--help"] });
   assert.equal(await run.code, 0);
-  assert.match(run.stdout(), /^Usage: opensky-cli/);
+  assert.match(run.stdout(), /^Usage: skyvoice-cli/);
   assert.match(run.stdout(), /--provider <id>  fake/);
 });
 
@@ -601,7 +601,7 @@ test("Ctrl+C cancels a one-shot request, stops input and exits 130", async () =>
   assert.deepEqual(events.at(-1), { type: "error", message: "Cancelled" });
 });
 
-// Runs one request and exits the way bin/opensky-cli.js does, on a fake macOS
+// Runs one request and exits the way bin/skyvoice-cli.js does, on a fake macOS
 // screen whose capture helper writes its file and then runs until stopped.
 // Once cancelled, the helper keeps running until the parent sends "finish",
 // so the parent can interrupt again during cleanup. Windows has no SIGINT
@@ -1153,7 +1153,7 @@ test("typing aimed at the terminal that approves it sends nothing", async () => 
   });
   assert.equal(await run.code, 1);
   assert.deepEqual(d.log, []);
-  assert.match(run.stderr(), /type into the terminal running Opensky/);
+  assert.match(run.stderr(), /type into the terminal running SkyVoice/);
 });
 
 test("focus moving away mid-batch stops the remaining typing", async () => {
@@ -1252,7 +1252,7 @@ test("a launcher that leaves the terminal focused gets no typing", async () => {
   assert.deepEqual(launched, ["notes"]);
   assert.deepEqual(typedInto(d), []);
   assert.deepEqual(review.shown[1], [{ action: "type", text: "hunter2" }]);
-  assert.match(run.stderr(), /type into the terminal running Opensky/);
+  assert.match(run.stderr(), /type into the terminal running SkyVoice/);
 });
 
 test("an unreadable focus after approval sends no typing", async () => {

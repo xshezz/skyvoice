@@ -1,6 +1,6 @@
 # Every step
 
-What people do, what Opensky does and what happens when it goes wrong. Names like `mic` match the pictures in [SCREENS.md](SCREENS.md), and open directly in the prototype: `prototype.html#mic`.
+What people do, what SkyVoice does and what happens when it goes wrong. Names like `mic` match the pictures in [SCREENS.md](SCREENS.md), and open directly in the prototype: `prototype.html#mic`.
 
 Every screen must appear here. `npm run check` looks for it.
 
@@ -16,20 +16,20 @@ flowchart LR
   ready -. "something off" .-> off-ready
 ```
 
-Windows has no `access` step. Linux has one system dialog there. Each step can be revisited with the back button, and closing the window keeps what’s done. Opening Opensky again returns to the same step.
+Windows has no `access` step. Linux has one system dialog there. Each step can be revisited with the back button, and closing the window keeps what’s done. Opening SkyVoice again returns to the same step.
 
 ### 1. Welcome
 
-| Person | Opensky | Screen |
+| Person | SkyVoice | Screen |
 | --- | --- | --- |
-| Opens Opensky for the first time | Plays three requests in the bar, so the idea lands without reading | `welcome`, `win-welcome` |
-| Presses **Set up Opensky** | Goes to the microphone | |
+| Opens SkyVoice for the first time | Plays three requests in the bar, so the idea lands without reading | `welcome`, `win-welcome` |
+| Presses **Set up SkyVoice** | Goes to the microphone | |
 
 Nothing is asked for, installed or sent on this screen.
 
 ### 2. Voice
 
-| Person | Opensky | Screen |
+| Person | SkyVoice | Screen |
 | --- | --- | --- |
 | Sees the microphone | The large microphone and the main button do the same thing | `mic`, `win-mic` |
 | Presses it | macOS asks. Windows doesn’t, so listening starts at once | `mic-prompt` |
@@ -38,24 +38,24 @@ Nothing is asked for, installed or sent on this screen.
 
 | If | Then | Screen |
 | --- | --- | --- |
-| They press **Don’t Allow** | macOS won’t ask twice. Opensky says so and opens the exact page | `off-mic`, `off-mic-settings` |
-| They turn it on there | Opensky notices within a second and continues by itself | `voice-try` |
+| They press **Don’t Allow** | macOS won’t ask twice. SkyVoice says so and opens the exact page | `off-mic`, `off-mic-settings` |
+| They turn it on there | SkyVoice notices within a second and continues by itself | `voice-try` |
 | Windows blocks the microphone | The same page says so, before or after they press the button. **Open Microphone Settings** opens the switch, and turning it on continues by itself | `off-mic` |
 | They choose **Continue without voice** or **Type instead** | Setup carries on, and every later step says “type” instead of “say” | `ai` |
-| They’re on Linux, with a copy that was built without speech | Opensky checks for local Whisper. When it’s ready, they can turn on the microphone. Otherwise they can open the guide or type. Coming back from the guide checks again | `linux-voice`, `mic` |
+| They’re on Linux, with a copy that was built without speech | SkyVoice checks for local Whisper. When it’s ready, they can turn on the microphone. Otherwise they can open the guide or type. Coming back from the guide checks again | `linux-voice`, `mic` |
 | Nothing is heard for 8 seconds | The sentence under the heading suggests checking the right microphone is selected. **Skip** stays | `voice-try` |
 
 ### 3. Choose your AI
 
 Four ways in. All of them end with a model already chosen. People can press back and pick another at any time without losing the first one.
 
-| Person | Opensky | Screen |
+| Person | SkyVoice | Screen |
 | --- | --- | --- |
 | Arrives | One large choice and three smaller ones | `ai`, `win-ai` |
 
 **ChatGPT**
 
-| Person | Opensky | Screen |
+| Person | SkyVoice | Screen |
 | --- | --- | --- |
 | Chooses it | Installs OpenAI’s connector, then opens the browser | `chatgpt` |
 | Approves in the browser | Comes back to the front, picks the best model on their plan and waits | `chatgpt-done` |
@@ -64,7 +64,7 @@ Four ways in. All of them end with a model already chosen. People can press back
 
 **On this computer**
 
-| Person | Opensky | Screen |
+| Person | SkyVoice | Screen |
 | --- | --- | --- |
 | Chooses it | Checks memory and storage before offering anything | `local` |
 | Presses **Download** | Shows real progress, **Cancel** and **Continue while it downloads**. Cancel also works during verification | `local-getting` |
@@ -74,7 +74,7 @@ Four ways in. All of them end with a model already chosen. People can press back
 
 **API key**
 
-| Person | Opensky | Screen |
+| Person | SkyVoice | Screen |
 | --- | --- | --- |
 | Chooses it | Names the services it works with, and says where the key is kept | `key` |
 | Pastes a Google key | Recognizes it, selects Gemini 4 Live and says the voice goes to Google | `key-google` |
@@ -83,11 +83,11 @@ Four ways in. All of them end with a model already chosen. People can press back
 | Pastes something else | Lists the services again | `key-unknown` |
 | Presses **Continue** | Encrypts the key, makes one small request to prove it works, then continues | `access` |
 
-If the computer can’t encrypt, Opensky doesn’t save the key. It says it will ask again next time.
+If the computer can’t encrypt, SkyVoice doesn’t save the key. It says it will ask again next time.
 
 **Your own server**
 
-| Person | Opensky | Screen |
+| Person | SkyVoice | Screen |
 | --- | --- | --- |
 | Chooses it | Asks for an address, and a key if there is one | `server` |
 | Presses **Connect** | Lists the models. For a server on this computer or the local network, waits for **Continue** to test just the chosen model. For a public server, checks up to four likely models. Grays out models that can’t see the test picture. | `server-done` |
@@ -102,7 +102,7 @@ If the computer can’t encrypt, Opensky doesn’t save the key. It says it will
 
 macOS and Linux only.
 
-| Person | Opensky | Screen |
+| Person | SkyVoice | Screen |
 | --- | --- | --- |
 | Arrives | Two rows. The whole row opens the right page | `access` |
 | Presses either row or the main button | Opens System Settings with a tile floating below it | `access-drag` |
@@ -110,11 +110,11 @@ macOS and Linux only.
 | Is on Linux | One “Share your screen” dialog covers both | `linux-share` |
 | Presses **Not now** | Says what won’t work. **Continue for now** | `off-access` |
 
-macOS may need Opensky to restart after seeing the screen is allowed. Opensky restarts itself and comes back to this step.
+macOS may need SkyVoice to restart after seeing the screen is allowed. SkyVoice restarts itself and comes back to this step.
 
 ### 5. Shortcut
 
-| Person | Opensky | Screen |
+| Person | SkyVoice | Screen |
 | --- | --- | --- |
 | Presses both keys | The keys move, and the bar drops in where it will always be | `shortcut`, `shortcut-done`, `win-shortcut` |
 | Can’t, because another app has them | Offers another shortcut, already checked to be free | `settings-shortcut-taken` |
@@ -135,7 +135,7 @@ If there are no screenshots on the desktop, task 3 makes a folder called “Prac
 
 ### 7. Ready
 
-| Person | Opensky | Screen |
+| Person | SkyVoice | Screen |
 | --- | --- | --- |
 | Arrives | Daylight. Lists what’s on, and offers to open at login | `ready` |
 | Skipped something | Shows it in amber with **Turn on**. The main button still works | `off-ready` |
@@ -221,7 +221,7 @@ Marks disappear when the window under them moves, when the next request starts o
 | Windows tray | Right-click. A click opens the bar | `menu-tray` |
 | Windows taskbar | Right-click | `menu-taskbar` |
 
-The menu shows only what works now. While Opensky is busy, **Stop** is first: `menu-working`. If something is off, the fix is first: `menu-mic-off`.
+The menu shows only what works now. While SkyVoice is busy, **Stop** is first: `menu-working`. If something is off, the fix is first: `menu-mic-off`.
 
 ## Settings
 
@@ -246,7 +246,7 @@ Settings opens inside the bar, one page at a time. The × on every page closes i
 | Settings | Eight rows, each with its current value | `settings`, `win-settings` |
 | Your AI | The account, the model, speed on ChatGPT plans, live conversation where it exists. On a local server, **More models** lists and searches without loading any model. Switching checks only the new choice and keeps the previous model on failure | `settings-ai`, `settings-ai-google` |
 | Switch AI | Offers the four setup options. Back on any of them shows all four, and **Keep** there closes setup. If an OpenRouter environment key is available, choosing its row checks the key before switching. The old AI stays connected until the new one works | `settings-switch` |
-| Voice | On or off, language, listen when opened, start with “Hey Opensky” (`settings-wake`). With ChatGPT, whether speech becomes text on this computer. If that’s off and the model can’t hear, the page says so and offers another model. With any other AI, one line says who hears you | `settings-voice`, `settings-voice-chatgpt`, `settings-voice-deaf`, `settings-voice-google` |
+| Voice | On or off, language, listen when opened, start with “Hey SkyVoice” (`settings-wake`). With ChatGPT, whether speech becomes text on this computer. If that’s off and the model can’t hear, the page says so and offers another model. With any other AI, one line says who hears you | `settings-voice`, `settings-voice-chatgpt`, `settings-voice-deaf`, `settings-voice-google` |
 | Language | Automatic, recent ones, search | `settings-language` |
 | Ask before | Only when it matters, every click and keystroke, never | `settings-ask`, `settings-ask-never` |
 | Access | Check my computer runs local checks without sending input. Back returns to permissions. Closing before the test starts skips it. A failed check has help and Check again | `settings-access`, `settings-checks`, `settings-checks-off` |
@@ -268,22 +268,22 @@ Each of these says what happened, what still works and the next step. None of th
 | The service or their server refused the key | **Paste a new key**. For their server, it opens the page with its address | `off-key` |
 | The plan’s limit was reached | **Use another AI** | `off-limit` |
 | ChatGPT signed them out | **Sign in** | `off-signed-out` |
-| Their own Codex is too old for ChatGPT’s models | **Add it** gets Opensky’s own copy and keeps theirs | `off-old-connector` |
+| Their own Codex is too old for ChatGPT’s models | **Add it** gets SkyVoice’s own copy and keeps theirs | `off-old-connector` |
 | Their server stopped answering | **Try again** or **Use another AI** | `off-server` |
-| The AI sent something Opensky can’t use | **Try again** or **Use another AI**. If their own server gave two steps the same ID, it says to check the server | `off-answer` |
-| Opensky couldn’t confirm an action | Gives help for the last step. **Look again** checks a model result without sending input. Local commands only offer dismissal. After a scroll, the AI’s answer stays and the help goes below it | `off-unsure` |
+| The AI sent something SkyVoice can’t use | **Try again** or **Use another AI**. If their own server gave two steps the same ID, it says to check the server | `off-answer` |
+| SkyVoice couldn’t confirm an action | Gives help for the last step. **Look again** checks a model result without sending input. Local commands only offer dismissal. After a scroll, the AI’s answer stays and the help goes below it | `off-unsure` |
 | Windows protects the window | They do one step, then **Carry on** | `off-protected` |
 
-After any of these, the original request is kept, so nobody has to say it again. If they were speaking, Opensky listens again while the message is open. They say the name of a button, such as “Try again”, or something new.
+After any of these, the original request is kept, so nobody has to say it again. If they were speaking, SkyVoice listens again while the message is open. They say the name of a button, such as “Try again”, or something new.
 
 ## Updates
 
-| Step | Opensky | Screen |
+| Step | SkyVoice | Screen |
 | --- | --- | --- |
 | They open the bar after updating, and the earlier version had saved **Every click and keystroke** | Says once that it now asks only when it matters. **Change** opens Ask before | `update-asks-less` |
 | They open the bar after setup, or after updating from an earlier version | Says that it gets new versions from GitHub once a day, before the first check. **Keep on** or **Turn off**. Not answered: it stays on | `update-daily` |
 | There’s a new version | Downloads it quietly. Shown only if they asked to check | `update-getting` |
 | It’s ready | Says so the next time the bar has nothing else to show. **Restart** or **Later**. Never restarts by itself | `update-ready` |
-| They choose Later, or say nothing | Installs it when Opensky quits. The menu says **Restart to update** | |
+| They choose Later, or say nothing | Installs it when SkyVoice quits. The menu says **Restart to update** | |
 | This copy can’t replace itself | Says there’s a new version. **View release** or **Later** | `update-manual` |
-| The daily check or download fails | Says nothing and tries again the next day, or the next time Opensky starts | |
+| The daily check or download fails | Says nothing and tries again the next day, or the next time SkyVoice starts | |

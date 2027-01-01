@@ -264,7 +264,7 @@ test("a failed mouse release preserves the blocked warning without retrying", (t
   }
 });
 
-test("both halves of Opensky's own double click count as one press", (t) => {
+test("both halves of SkyVoice's own double click count as one press", (t) => {
   // Windows says once that a button went down since the last look.
   let presses = [];
   t.after(() => (calls.GetAsyncKeyState = () => 0));

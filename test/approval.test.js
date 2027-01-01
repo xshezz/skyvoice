@@ -389,7 +389,7 @@ test("the AI hears what every effect means, and what has none", () => {
   assert.equal(Math.min(...places), places[effects.indexOf("none")]);
 });
 
-test("anything Opensky can’t place asks first", () => {
+test("anything SkyVoice can’t place asks first", () => {
   assert.equal(cost(click(), {}), "unknown");
   assert.equal(cost(press("enter"), { app: browser }), "unknown");
   assert.equal(cost(press("enter", "none"), { app: null }), "unknown");
@@ -544,7 +544,7 @@ test("paying, deleting, commands and unfamiliar keys need the number of the ques
   assert(!needsNumber({ action: "record" }, "record"));
 });
 
-test("“Accept All” that Opensky can’t read can be allowed by voice", () => {
+test("“Accept All” that SkyVoice can’t read can be allowed by voice", () => {
   const ask = (step, options) => {
     const kind = cost(step, {});
     const strict = needsNumber(step, kind);
@@ -575,7 +575,7 @@ test("the question names the action and shows the exact words", () => {
     { number: 47, keys: "⌘ ⇧ Return", platform: "darwin" },
   );
   assert.equal(send.title, "Send this?");
-  assert.match(send.details, /^“Hi”\nOpensky will click “Send” in Slack\.$/);
+  assert.match(send.details, /^“Hi”\nSkyVoice will click “Send” in Slack\.$/);
   assert.equal(send.no, "Don’t send");
   assert.equal(send.how, "Say “Allow 47” or “Don’t send”");
   const pay = question(
@@ -611,7 +611,7 @@ test("Page Up and Page Down keep their two-word names in a question", () => {
   assert.equal(review.title, "Send this?");
   assert.equal(
     review.details,
-    "Opensky will press Ctrl + Page Down in Google Chrome.",
+    "SkyVoice will press Ctrl + Page Down in Google Chrome.",
   );
   assert.equal(step.text, "ctrl+pagedown");
 });
@@ -644,7 +644,7 @@ test("only a whole “Allow” allows, and no is easy", () => {
     "¡Para!",
     "停止",
     "Stop, please.",
-    "Hey Opensky, stop",
+    "Hey SkyVoice, stop",
     "No, no, no!",
     "Cancel, please.",
     "Please don't.",
@@ -664,7 +664,7 @@ test("only a whole “Allow” allows, and no is easy", () => {
     "Allow, please",
     "Please allow",
     "Allow, allow",
-    "Hey Opensky, allow",
+    "Hey SkyVoice, allow",
     "No, allow",
   ])
     assert.notEqual(spokenAnswer(text, words), true, text);

@@ -1,4 +1,4 @@
-// How well does Opensky hear a request? This streams generated speech through
+// How well does SkyVoice hear a request? This streams generated speech through
 // the real voice pipeline and the packaged speech server at the speed a
 // microphone would. Nothing is recorded, captured, clicked or sent anywhere.
 //   npm run test:voice -- [path to the whisper folder] [room]
@@ -57,7 +57,7 @@ function roomFor(name, index) {
   const next = generator(7 + index);
   return (i) => rooms[name](i, next);
 }
-// Sounds that aren't a request, while Opensky works on an earlier one.
+// Sounds that aren't a request, while SkyVoice works on an earlier one.
 const burst = (seconds, level, tone) => (i) => {
   const t = i / rate;
   if (t > seconds) return 0;

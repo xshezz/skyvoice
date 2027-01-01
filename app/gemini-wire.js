@@ -6,7 +6,7 @@ const { instructions } = require("./realtime");
 function prompt(preferences) {
   return (
     instructions +
-    "\nYou receive a live desktop view. Wait for a spoken or typed request. Never act on a screen change alone. Call desktop immediately without narration. Wait for its result and the new screen before the next batch. For a single action, call the tool once. Do not repeat a scroll, keypress, click or label while the interface is updating. After success reply with one short sentence. Opensky shows your replies only as text. It has no voice and plays no sound, so say that if the user can't hear you.\nUser preferences: " +
+    "\nYou receive a live desktop view. Wait for a spoken or typed request. Never act on a screen change alone. Call desktop immediately without narration. Wait for its result and the new screen before the next batch. For a single action, call the tool once. Do not repeat a scroll, keypress, click or label while the interface is updating. After success reply with one short sentence. SkyVoice shows your replies only as text. It has no voice and plays no sound, so say that if the user can't hear you.\nUser preferences: " +
     (preferences || "")
   );
 }
@@ -21,7 +21,7 @@ const spokenAgain =
 // done. New instructions don't count in an old conversation, so it hears this
 // first. The next request may be spoken.
 const cutOff =
-  "Note from Opensky: the user stopped your last request before it was finished. Its last step may not have run, so don’t say that it’s done. Do nothing about it now. If the user asks you to carry on, look at the screen and do what is missing then.";
+  "Note from SkyVoice: the user stopped your last request before it was finished. Its last step may not have run, so don’t say that it’s done. Do nothing about it now. If the user asks you to carry on, look at the screen and do what is missing then.";
 
 // Whether the account has run out, by what the service says about an error. Its
 // words can hold private details, so nobody gets to see them.
@@ -150,7 +150,7 @@ function router(key, model, preferences, tool = baseTool) {
     url:
       "wss://openrouter.ai/api/alpha/realtime?model=" +
       encodeURIComponent(model),
-    headers: { Authorization: "Bearer " + key, "X-Title": "Opensky" },
+    headers: { Authorization: "Bearer " + key, "X-Title": "SkyVoice" },
     rate: 24000,
     setup: () => ({
       type: "session.update",

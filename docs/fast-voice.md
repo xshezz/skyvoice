@@ -1,6 +1,6 @@
 # How I got a page to scroll in 266 ms
 
-When I say “scroll down”, my computer already knows which window has focus. Sending a picture of it to a model adds a round trip. I let Whisper start transcribing the command during the pause at the end of my sentence. By the time Opensky decides I’ve stopped speaking, the words are usually ready.
+When I say “scroll down”, my computer already knows which window has focus. Sending a picture of it to a model adds a round trip. I let Whisper start transcribing the command during the pause at the end of my sentence. By the time SkyVoice decides I’ve stopped speaking, the words are usually ready.
 
 **266 ms** was the median time from the last voiced audio block to the first changed pixels in my test window. I had ChatGPT connected and GPT-6.1 Terra selected. **Whisper alone took 267 ms.** Neither set of scrolls called a vision model. I wouldn't buy an API key to speed up a scroll.
 
@@ -8,7 +8,7 @@ When I say “scroll down”, my computer already knows which window has focus. 
 
 ## Choose a setup
 
-[Opensky 0.9.22](../README.md#download) turns speech into text on your computer, with nothing else to install. If you have an older version, choose **Check for updates** in the menu bar or tray.
+[SkyVoice 0.9.22](../README.md#download) turns speech into text on your computer, with nothing else to install. If you have an older version, choose **Check for updates** in the menu bar or tray.
 
 <p align="center">
   <img src="screenshots/setup-ai.png" width="60%" alt="Choose your AI: ChatGPT, this computer, an API key or your own server">
@@ -52,25 +52,25 @@ npm run setup:opensky -- whisper
 npm run opensky -- whisper
 ```
 
-Setup builds whisper.cpp and downloads the multilingual `base` weights (148 MB). The default address is `127.0.0.1:8178`. If your server uses another port, set `OPENSKY_WHISPER_PORT` for Opensky too. [More local setup help](local.md#add-voice-with-whisper)
+Setup builds whisper.cpp and downloads the multilingual `base` weights (148 MB). The default address is `127.0.0.1:8178`. If your server uses another port, set `OPENSKY_WHISPER_PORT` for SkyVoice too. [More local setup help](local.md#add-voice-with-whisper)
 
 ## What happens during the pause?
 
-![Two routes through Opensky. Local speech recognition starts during the pause and either runs a built-in action or asks a model. Gemini Live streams audio and samples the screen while acting.](voice-paths.svg)
+![Two routes through SkyVoice. Local speech recognition starts during the pause and either runs a built-in action or asks a model. Gemini Live streams audio and samples the screen while acting.](voice-paths.svg)
 
 The [speech detector](../app/speech.js) works in 20 ms blocks. On the local speech path it needs 13 quiet blocks, 260 ms, to end a command. Six blocks in, it can start Whisper. That gives transcription **140 ms** to run while the detector waits for the rest of the pause.
 
-**What you’ve said so far decides how long it waits.** If the words are a whole command that runs on this computer, such as “scroll down”, “open Chrome” or “new tab”, it goes straight to the desktop controller after those 260 ms. Anything else could be half a sentence, so Opensky waits for **1.2 seconds** of quiet before it takes the model route. Go on within that time and it stays one request. That includes “click”, typing and keys such as Return, because “click” is often followed by what to click. The bar keeps listening during the pause, with **Stop** in reach, and nothing goes to an AI until it’s over.
+**What you’ve said so far decides how long it waits.** If the words are a whole command that runs on this computer, such as “scroll down”, “open Chrome” or “new tab”, it goes straight to the desktop controller after those 260 ms. Anything else could be half a sentence, so SkyVoice waits for **1.2 seconds** of quiet before it takes the model route. Go on within that time and it stays one request. That includes “click”, typing and keys such as Return, because “click” is often followed by what to click. The bar keeps listening during the pause, with **Stop** in reach, and nothing goes to an AI until it’s over.
 
-If you keep talking, Opensky discards the early transcript. It starts one ahead of the 260 ms at most twice per utterance, only on clips up to three seconds long. Otherwise it starts when they’re over. If your computer needs 0.3 seconds or more for a clip, Opensky shows no previews, so nothing holds up the final transcript. Above 0.6 seconds it also starts early only once. A short noise doesn’t restart the wait. Stop cancels pending work. Whisper can still mishear a command, so stay at the keyboard.
+If you keep talking, SkyVoice discards the early transcript. It starts one ahead of the 260 ms at most twice per utterance, only on clips up to three seconds long. Otherwise it starts when they’re over. If your computer needs 0.3 seconds or more for a clip, SkyVoice shows no previews, so nothing holds up the final transcript. Above 0.6 seconds it also starts early only once. A short noise doesn’t restart the wait. Stop cancels pending work. Whisper can still mishear a command, so stay at the keyboard.
 
 **A quiet block is quiet compared with the room.** The detector keeps the last three seconds of sound levels. A block counts as speech if it’s above a fixed level and at least three times as loud as the quietest moments in those three seconds. It never asks for more than clear speech, so a spoken “stop” still gets through in a very loud room. Only a room about as loud as speech itself needs more, 1.7 times its own level. Without that, a steady fan above the fixed level never lets a request end.
 
 **A sound during a request only stops it if there are words in it.** Transcription starts about 0.25 seconds after the sound does. Until there’s an answer, the running request doesn’t start another step.
 
-If the AI gets a voice clip directly, Opensky has no words to look at. It waits for 1.2 seconds of quiet, or 0.9 seconds with ChatGPT’s **Fast** mode.
+If the AI gets a voice clip directly, SkyVoice has no words to look at. It waits for 1.2 seconds of quiet, or 0.9 seconds with ChatGPT’s **Fast** mode.
 
-[OpenAI’s Skydive](https://openai.com/index/meet-skydive/) streams voice and screen video while it acts. In Opensky, [Gemini Live](../app/gemini.js) comes closest. The microphone stays live, background samples go out about once a second when the screen changes, and tool feedback can include a fresh image. The [ChatGPT route](../app/codex.js) uses a screenshot when the model needs one. A change between samples can cost time. The local scrolling shortcut avoids that wait entirely.
+[OpenAI’s Skydive](https://openai.com/index/meet-skydive/) streams voice and screen video while it acts. In SkyVoice, [Gemini Live](../app/gemini.js) comes closest. The microphone stays live, background samples go out about once a second when the screen changes, and tool feedback can include a fresh image. The [ChatGPT route](../app/codex.js) uses a screenshot when the model needs one. A change between samples can cost time. The local scrolling shortcut avoids that wait entirely.
 
 ## How I measured it
 
@@ -84,7 +84,7 @@ I played “Scroll down” and “Scroll up” in real time through the voice pi
 Both medians fall in my **200–300 ms** target range for a familiar voice shortcut. Every warm trial finished in under 300 ms. The 1 ms gap is too small to prefer one setup. The pause itself takes about 260 ms.
 
 - **Start** is delivery of the last loud 20 ms block. **Finish** is the first matching paint event in a 500 × 352 offscreen window set to 60 fps. Each log retains a separate warm-up trial, excluded from the table.
-- **Machine** was an Apple M3 Max with 48 GB of memory, macOS 27.2.1 and Electron 45.7.0. I used the [speech code at 28cee97](https://github.com/saadkamal/opensky/tree/28cee97/app), macOS Samantha, 16 kHz mono PCM, English, multilingual Whisper `base` and [whisper.cpp](https://github.com/ggml-org/whisper.cpp/tree/96ec4d9823e9d0211944172da35f9f29134af990) with four threads.
+- **Machine** was an Apple M3 Max with 48 GB of memory, macOS 27.2.1 and Electron 45.7.0. I used the [speech code at 28cee97](https://github.com/xshezz/skyvoice/tree/28cee97/app), macOS Samantha, 16 kHz mono PCM, English, multilingual Whisper `base` and [whisper.cpp](https://github.com/ggml-org/whisper.cpp/tree/96ec4d9823e9d0211944172da35f9f29134af990) with four threads.
 - **Limits** include repeated synthetic clips, a warm server and a single machine. The test skips microphone hardware, OS input injection, other applications and physical display scanout. It fails on a screenshot request or a remote model turn. The signed-in test includes an account check and session setup outside the timed section.
 
 [OpenAI’s visual reaction test](https://openai.com/index/meet-skydive/) starts when new information appears on screen and ends at a click. A full desktop task can require many such decisions. The scroll timings above answer a different question and can’t establish a speed advantage over [Skydive](https://learn.chatgpt.com/docs/features/skydive).
@@ -107,11 +107,11 @@ npm run test:voice
 | Loud fan | 0 of 32 | 32 of 32 | 15 | 0.69 s |
 | Hum | 0 of 32 | 32 of 32 | 25 | 0.72 s |
 
-While Opensky worked on a request, 12 of 15 doors, coughs and similar noises stopped it in 0.9.9. In 0.9.10, 1 or 2 of 15 do, when Whisper hears a word in one. All 32 spoken corrections still interrupted. These are synthetic voices and noises on one Mac, measured on 22 December 2026. The Mac was busy with other work during the last run. A wrong word doesn’t always matter, because the AI is told that words can be misheard.
+While SkyVoice worked on a request, 12 of 15 doors, coughs and similar noises stopped it in 0.9.9. In 0.9.10, 1 or 2 of 15 do, when Whisper hears a word in one. All 32 spoken corrections still interrupted. These are synthetic voices and noises on one Mac, measured on 22 December 2026. The Mac was busy with other work during the last run. A wrong word doesn’t always matter, because the AI is told that words can be misheard.
 
 ### Which language you speak
 
-On **Automatic**, the small speech model has to find out the language first. For a short request it often gets that wrong: it took “Abre Chrome” for Polish and “Baja un poco” for Korean. Since 0.9.13, Opensky expects the languages your computer is set to, and gives the model common computer words in five languages.
+On **Automatic**, the small speech model has to find out the language first. For a short request it often gets that wrong: it took “Abre Chrome” for Polish and “Baja un poco” for Korean. Since 0.9.13, SkyVoice expects the languages your computer is set to, and gives the model common computer words in five languages.
 
 I had 40 macOS voices say four built-in examples each, or up to nine in English, once in a quiet room and once with a fan. The table shows how many letters were wrong in the text, on a computer set to that language.
 
@@ -152,15 +152,15 @@ Arabic, Hindi, Japanese and Korean stayed the same. On a computer that is only s
 | Hindi | 19 | 0 |
 | Korean | 14 | 0 |
 
-A voice repeats itself 80 to 400 times a second, and a door doesn’t. If a sound has no voice in it, Opensky reads it again without the hint, in these languages and in Chinese. It counts only if there are words then too, and they’re similar. Whispered requests still get through. I tested that with 65 of them, made from the same voices, and only lost some that 0.9.18 turned into nonsense.
+A voice repeats itself 80 to 400 times a second, and a door doesn’t. If a sound has no voice in it, SkyVoice reads it again without the hint, in these languages and in Chinese. It counts only if there are words then too, and they’re similar. Whispered requests still get through. I tested that with 65 of them, made from the same voices, and only lost some that 0.9.18 turned into nonsense.
 
-I measured this on the same Mac on 28 December 2026, also with synthetic voices and made-up noises. If Opensky often mishears you, choose your language under **Settings → Voice → Language**.
+I measured this on the same Mac on 28 December 2026, also with synthetic voices and made-up noises. If SkyVoice often mishears you, choose your language under **Settings → Voice → Language**.
 
 ## Run the test
 
-To inspect the published data without a microphone, model, key or network connection, run `npm run results` from the Opensky checkout.
+To inspect the published data without a microphone, model, key or network connection, run `npm run results` from the SkyVoice checkout.
 
-For a fresh run, [start Whisper](#start-whisper), then in a second terminal use the [Opensky source checkout](../README.md#build-from-source).
+For a fresh run, [start Whisper](#start-whisper), then in a second terminal use the [SkyVoice source checkout](../README.md#build-from-source).
 
 ```sh
 npm ci

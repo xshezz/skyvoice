@@ -219,7 +219,7 @@ async function launch(name, list = apps) {
 // so it would take the keys, end up in the next picture and pause the request
 // when the mouse passes over it. It also draws a box around every window and
 // blurs what's behind it, over the whole screen for the one with the marks.
-// These rules cover Opensky's own windows only.
+// These rules cover SkyVoice's own windows only.
 // They live in the running compositor, never in a file, and a reload drops them.
 const barRules = `
 if not opensky_quiet then
@@ -228,18 +228,18 @@ if not opensky_quiet then
     effects.match = { title = title, xwayland = true }
     return hl.window_rule(effects)
   end
-  rule("opensky-look", "^Opensky( Overlay)?$", {
+  rule("opensky-look", "^SkyVoice( Overlay)?$", {
     border_size = 0,
     no_shadow = true,
     no_blur = true,
   })
-  rule("opensky-steady", "^Opensky$", {
+  rule("opensky-steady", "^SkyVoice$", {
     no_anim = true,
     no_follow_mouse = true,
     focus_on_activate = true,
     no_initial_focus = false,
   })
-  opensky_quiet = rule("opensky-quiet", "^Opensky$", { enabled = false, no_initial_focus = true })
+  opensky_quiet = rule("opensky-quiet", "^SkyVoice$", { enabled = false, no_initial_focus = true })
 end`;
 // The bar still gets the keyboard when somebody opens it, so this ends by itself.
 const quietBar = `${barRules}
@@ -317,7 +317,7 @@ function linux(env = process.env, exec = run, keys = spareKeys({ env })) {
       ? { pid, address, xwayland, frame: { x, y, width, height } }
       : null;
   }
-  // The window that had the keyboard before Opensky's. One on another workspace
+  // The window that had the keyboard before SkyVoice's. One on another workspace
   // doesn't count, because Hyprland would take the person there.
   async function windowBefore(signal) {
     const read = async (what) =>
@@ -472,7 +472,7 @@ function linux(env = process.env, exec = run, keys = spareKeys({ env })) {
       const window = await hyprWindow(signal);
       return window && { pid: window.pid, address: window.address };
     },
-    // Without a window, the one before Opensky's gets the keyboard. A window
+    // Without a window, the one before SkyVoice's gets the keyboard. A window
     // comes from activeWindow, which checks its address. Resolves to false if
     // the person sees no other window that could take it.
     async release(signal, window) {

@@ -5,12 +5,7 @@ const { join } = require("node:path");
 
 const docs = join(__dirname, "../docs");
 // The peaks from the icon, without its tile.
-const logo = `<svg viewBox="18 26 92 70">${readFileSync(
-  join(docs, "icon.svg"),
-  "utf8",
-)
-  .match(/<path[^>]+>/g)
-  .join("")}</svg>`;
+const logo = readFileSync(join(docs, "icon.svg"), "utf8");
 const covers = [
   {
     file: "social.png",
@@ -29,7 +24,7 @@ const covers = [
       .hero .bar { font-size: 33px; width: 19em }`,
     up: 0.24,
     mark: true,
-    title: "Opensky",
+    title: "SkyVoice",
     words: "Your computer, by voice",
     request: "Show me my next meeting",
     more: "Open source. Use your ChatGPT plan, your own key or local AI.",

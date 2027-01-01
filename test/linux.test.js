@@ -174,7 +174,7 @@ test("Hyprland returns the keyboard to one window and leaves the mouse where it 
   await driver.steady();
   await driver.quiet(signal);
   const [steady, quiet] = calls.splice(0);
-  // Only Opensky's own windows, never one that a browser gave this title.
+  // Only SkyVoice's own windows, never one that a browser gave this title.
   for (const [command, script] of [steady, quiet]) {
     assert.equal(command, "eval");
     assert.match(script, /match = \{ title = title, xwayland = true \}/);
@@ -182,7 +182,7 @@ test("Hyprland returns the keyboard to one window and leaves the mouse where it 
     const titles = [...script.matchAll(/rule\("[a-z-]+", ("[^"]*")/g)];
     assert.deepEqual(
       titles.map(([, title]) => title),
-      ['"^Opensky( Overlay)?$"', '"^Opensky$"', '"^Opensky$"'],
+      ['"^SkyVoice( Overlay)?$"', '"^SkyVoice$"', '"^SkyVoice$"'],
     );
   }
   // They draw their own round edge. The desktop's would be a box around it, and

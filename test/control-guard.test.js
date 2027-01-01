@@ -179,7 +179,7 @@ test("exact local pointing rechecks identity and never presses a button", async 
 });
 test("pointing takes the same polite words as other built-in commands", async () => {
   for (const input of [
-    "Hey Opensky, point to the Search button",
+    "Hey SkyVoice, point to the Search button",
     "Can you point to the Search button?",
     "Please could you highlight the Search button",
     "Point to the Search button, please.",
@@ -482,7 +482,7 @@ test("reducing model prompts never waives sensitive workflow approvals", async (
 
 test("if an approved target changes, or a native press fails, never retry with the pointer", async () => {
   for (const options of [
-    // It stays changed, however often Opensky looks.
+    // It stays changed, however often SkyVoice looks.
     { screen: Array(9).fill("changed") },
     { press: () => false },
     {
@@ -591,7 +591,7 @@ test("a button check that the helper was too slow for leaves it to the picture",
     [null, "private-window", false],
     [false, "private-window", false],
     [
-      // An app that doesn't answer until Opensky gives up.
+      // An app that doesn't answer until SkyVoice gives up.
       ({ signal }) =>
         new Promise((done) => signal.addEventListener("abort", () => done())),
       "private-window",

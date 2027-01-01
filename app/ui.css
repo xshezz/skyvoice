@@ -1,11 +1,12 @@
-/* Parts shared by every Opensky window. See design/COMPONENTS.md. */
+/* Parts shared by every SkyVoice window. See design/COMPONENTS.md. */
 :root {
-  color-scheme: dark;
+  color-scheme: light;
   --ui:
     -apple-system, BlinkMacSystemFont, "SF Pro Display",
     "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
   --mono: ui-monospace, "SF Mono", Consolas, monospace;
   --surface: linear-gradient(
+    155deg,
     var(--color-surface-top),
     var(--color-surface-bottom)
   );
@@ -13,6 +14,10 @@
 @media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
   :root {
     --surface: var(--color-surface-solid);
+  }
+  .surface {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
   }
 }
 * {
@@ -53,7 +58,7 @@ img {
   display: none !important;
 }
 :focus-visible {
-  outline: 2px solid var(--color-primary);
+  outline: 2px solid var(--color-ice);
   outline-offset: 3px;
 }
 svg.i {
@@ -69,8 +74,13 @@ button svg {
   pointer-events: none;
 }
 .surface {
+  -webkit-backdrop-filter: blur(28px) saturate(165%);
+  backdrop-filter: blur(28px) saturate(165%);
   background: var(--surface);
-  box-shadow: inset 0 0 0 1px var(--color-line);
+  box-shadow:
+    inset 0 0 0 1px var(--color-line),
+    inset 0 1px 0 var(--color-edge),
+    0 14px 34px -18px var(--color-shadow);
 }
 
 /* Buttons */
@@ -82,13 +92,21 @@ button svg {
   padding: 7px 12px;
   transition:
     background var(--motion-quick),
+    box-shadow var(--motion-quick),
     transform var(--motion-quick) var(--ease-out);
 }
 .btn:active:not(:disabled) {
   transform: scale(0.97);
 }
 .btn.pri {
-  background: var(--color-primary);
+  background: linear-gradient(
+    180deg,
+    var(--color-primary),
+    color-mix(in srgb, var(--color-primary) 86%, var(--color-accent))
+  );
+  box-shadow:
+    inset 0 0 0 1px var(--color-edge),
+    0 6px 16px -8px var(--color-shadow);
   color: var(--color-on-light);
 }
 .btn.pri:hover {
@@ -96,6 +114,7 @@ button svg {
 }
 .btn.sec {
   background: var(--color-fill);
+  box-shadow: inset 0 0 0 1px var(--color-edge);
 }
 .btn.sec:hover {
   background: var(--color-fill-hover);
@@ -121,7 +140,7 @@ button svg {
   color: var(--color-text-2);
   font-size: var(--size-label);
   text-decoration: underline;
-  text-decoration-color: var(--color-fill-hover);
+  text-decoration-color: var(--color-ice);
   text-underline-offset: 3px;
 }
 .link:hover {
@@ -150,9 +169,15 @@ button svg {
     var(--color-sky) 60%,
     var(--color-indigo)
   );
+  box-shadow:
+    inset 0 1px 0 var(--color-edge),
+    0 5px 12px -5px var(--color-shadow);
 }
 .rnd.stop {
   background: var(--color-primary);
+  box-shadow:
+    inset 0 0 0 1px var(--color-edge),
+    0 5px 12px -5px var(--color-shadow);
   color: var(--color-on-light);
 }
 
@@ -168,7 +193,7 @@ button svg {
 }
 .st.go {
   animation: turn 0.9s linear infinite;
-  background: conic-gradient(var(--color-primary), transparent);
+  background: conic-gradient(var(--color-ice), transparent);
   box-shadow: none;
   mask: radial-gradient(farthest-side, transparent 66%, black 69%);
 }
@@ -270,6 +295,7 @@ button.ln:disabled {
 .sw {
   background: var(--color-off);
   border-radius: var(--radius-pill);
+  box-shadow: inset 0 0 0 1px var(--color-line);
   display: block;
   flex: none;
   height: 21px;
@@ -280,6 +306,9 @@ button.ln:disabled {
 .sw::after {
   background: var(--color-primary);
   border-radius: 50%;
+  box-shadow:
+    0 1px 2px var(--color-shadow),
+    0 0 0 1px var(--color-line);
   content: "";
   height: 17px;
   left: 2px;
@@ -352,7 +381,7 @@ button.ln:disabled {
   width: 20px;
 }
 .md[aria-checked="true"] > i {
-  box-shadow: inset 0 0 0 6px var(--color-primary);
+  box-shadow: inset 0 0 0 6px var(--color-ice);
 }
 .md em {
   background: var(--color-fill);
@@ -492,7 +521,7 @@ button.ln:disabled {
   overflow: hidden;
 }
 .prog i {
-  background: var(--color-primary);
+  background: linear-gradient(90deg, var(--color-ice), var(--color-sky));
   display: block;
   height: 100%;
   transition: width var(--motion-quick) linear;

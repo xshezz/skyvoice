@@ -73,7 +73,7 @@ test("ChatGPT local voice is opt-in and survives switching providers", () => {
     false,
   );
 });
-test("Opensky listens when it opens, unless sound would leave the computer", () => {
+test("SkyVoice listens when it opens, unless sound would leave the computer", () => {
   const here = { voiceHere: true, direct: false };
   assert.equal(listensOnOpen({}, here), true);
   // A live conversation also sends the screen, so that stays a choice.
@@ -320,7 +320,7 @@ test("the bar stays until the speech is submitted, however often the speaker pau
   push(17, 0);
   assert.deepEqual(events, ["start"]);
   push(5, 40);
-  push(59, 0);
+  push(39, 0);
   assert.deepEqual(events, ["start"]);
   push(1, 0);
   assert.deepEqual(events, ["start", "prepare", "submit"]);
@@ -395,15 +395,15 @@ test("an old Mac permission is removed once, and only for this app", async () =>
         return text;
       },
     );
-  const old = make(plist("app.opensky.desktop"));
+  const old = make(plist("app.skyvoice.desktop"));
   assert.equal(await old.clear("input"), true);
   assert.equal(await old.clear("input"), false);
   assert.equal(await old.clear("screen"), true);
   assert.equal(await old.clear("constructor"), false);
   const reset = ["/usr/bin/tccutil", "reset"];
   assert.deepEqual(calls, [
-    [...reset, "Accessibility", "app.opensky.desktop"],
-    [...reset, "ScreenCapture", "app.opensky.desktop"],
+    [...reset, "Accessibility", "app.skyvoice.desktop"],
+    [...reset, "ScreenCapture", "app.skyvoice.desktop"],
   ]);
   // Without its own ID, it must not run at all. That would reset every app.
   calls.length = 0;
@@ -411,7 +411,7 @@ test("an old Mac permission is removed once, and only for this app", async () =>
     assert.equal(await make(text).clear("mic"), false);
   assert.equal(calls.length, 0);
   assert.equal(
-    await make(plist("app.opensky.desktop"), Error("failed")).clear("mic"),
+    await make(plist("app.skyvoice.desktop"), Error("failed")).clear("mic"),
     false,
   );
 });

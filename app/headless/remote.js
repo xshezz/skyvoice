@@ -1,5 +1,5 @@
 // Answering a question moves the focus to the terminal, if it's on the desktop
-// that Opensky controls. Somebody who is signed in over SSH answers on another
+// that SkyVoice controls. Somebody who is signed in over SSH answers on another
 // computer, so the window in front stays the same. That's only true if all of
 // this fits. Anything unclear counts as a terminal on this desktop.
 const fs = require("node:fs");
@@ -39,7 +39,7 @@ function answersElsewhere({
   interfaces = os.networkInterfaces,
 } = {}) {
   if (platform !== "linux") return false;
-  // With X11 forwarding, Opensky controls the desktop that shows the terminal.
+  // With X11 forwarding, SkyVoice controls the desktop that shows the terminal.
   if (
     !env.HYPRLAND_INSTANCE_SIGNATURE &&
     !/^(?:unix)?:\d/.test(env.DISPLAY ?? "")
@@ -92,7 +92,7 @@ function showsTerminals(pid, proc = "/proc") {
   }
 }
 
-// `window` had the focus before and after the answer. Can Opensky type into it?
+// `window` had the focus before and after the answer. Can SkyVoice type into it?
 async function safeToType(window, screen, options) {
   if (!answersElsewhere(options)) return false;
   const pid = await screen.owner?.(window).catch(() => null);

@@ -85,7 +85,7 @@ function catalog(data) {
     }
   };
 }
-test("the person's own Codex servers and instructions stay out of Opensky", async () => {
+test("the person's own Codex servers and instructions stay out of SkyVoice", async () => {
   const mcp_servers = { notes: { command: "notes" }, "with.dot": {} };
   let asked;
   const { bot } = client(
@@ -602,7 +602,7 @@ test("a vision-only ChatGPT connection can navigate by voice without a screensho
   assert.equal(bot.rate, 16000);
   for (let i = 1; i <= lines.length; i++) {
     push(10, true);
-    push(12);
+    push(9);
     await tick();
     assert.equal(signals.length, i);
     assert.equal(events.length, 2 * (i - 1));
@@ -625,7 +625,7 @@ test("an exact screenshot request from Whisper stays on the computer", async () 
   const { bot, events, push } = withWhisper(() => "Take a screenshot.");
   await bot.voiceReady();
   push(10, true);
-  push(59);
+  push(39);
   await tick();
   // The speaker might still add “of this panel”.
   assert.deepEqual(events, []);
@@ -655,7 +655,7 @@ test("other Whisper commands go to ChatGPT as text with a fresh frame, even on a
     push(8, true);
     // They may be thinking about the rest, so it waits longer than for a
     // command that can run here.
-    push(59);
+    push(39);
     await tick();
     assert.deepEqual(events, []);
     push(1);
@@ -667,13 +667,13 @@ test("other Whisper commands go to ChatGPT as text with a fresh frame, even on a
     ]);
   }
 });
-test("a one-second pause inside a spoken instruction keeps both halves together", async () => {
+test("a long pause inside a spoken instruction keeps both halves together", async () => {
   const { bot, events, push, signals } = withWhisper((n) =>
     n === 1 ? "Type the words" : "Type the words sample text.",
   );
   await bot.voiceReady();
   push(10, true);
-  push(50);
+  push(35);
   await tick();
   assert.equal(signals.length, 1);
   assert.deepEqual(events, []);
@@ -689,8 +689,8 @@ test("a one-second pause inside a spoken instruction keeps both halves together"
 });
 
 for (const [speed, pause, limit] of [
-  ["", 50, 60],
-  ["priority", 40, 45],
+  ["", 30, 40],
+  ["priority", 20, 30],
 ])
   test(`direct ChatGPT audio (${speed || "standard"}) sends one clip after a pause`, async () => {
     const { bot, events } = client(Fast, { speed });
@@ -719,14 +719,14 @@ for (const [speed, pause, limit] of [
 
 test("ChatGPT drops paused, corrected and stopped Whisper requests", async () => {
   for (const action of ["close", "interrupt"]) {
-    for (const quiet of [6, 13]) {
+    for (const quiet of [5, 10]) {
       const late = Promise.withResolvers();
       const { bot, events, push, signals } = withWhisper((n) =>
         n === 1 ? "Open Chrome." : late.promise,
       );
       await bot.voiceReady();
       push(9, true);
-      push(10);
+      push(8);
       await tick();
       push(6, true);
       push(quiet);
@@ -1246,7 +1246,7 @@ test("a request that ChatGPT refuses explains itself in normal words", async () 
       "offline",
       /internet connection/,
     ],
-    // Before a turn, Codex answers a question of Opensky's with these.
+    // Before a turn, Codex answers a question of SkyVoice's with these.
     [
       undefined,
       "workspace routing discovery failed",
@@ -1449,7 +1449,7 @@ test("Fast requires an advertised tier and explicit selection", async () => {
     const { bot } = client(transport, { speed });
     await bot.ask("test");
     assert.equal(bot.server.messages.at(-1).p.serviceTierForTurn, expected);
-    assert.equal(bot.speech.pauseBlocks, expected === "priority" ? 45 : 60);
+    assert.equal(bot.speech.pauseBlocks, expected === "priority" ? 30 : 40);
   }
 });
 

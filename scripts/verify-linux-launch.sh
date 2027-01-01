@@ -1,15 +1,15 @@
 #!/bin/bash
 # Run the same four checks on a trusted build and a public download.
 set -euo pipefail
-version=${1:?Expected an Opensky version}
+version=${1:?Expected an SkyVoice version}
 [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
 [[ -c /dev/fuse && -r /dev/fuse && -w /dev/fuse ]] || {
   echo "Runner lacks usable /dev/fuse. Mounted launch remains untested." >&2
   exit 1
 }
 script=$(cd "$(dirname "$0")" && pwd)/check-linux-launch.js
-prefix="Opensky-$version-linux-x64"
-work=$(mktemp -d "$RUNNER_TEMP/Opensky launch.XXXXXXXX")
+prefix="SkyVoice-$version-linux-x64"
+work=$(mktemp -d "$RUNNER_TEMP/SkyVoice launch.XXXXXXXX")
 trap 'rm -rf -- "$work"' EXIT
 cp -- "$prefix.AppImage" "$work/"
 tar -xzf "$prefix.tar.gz" -C "$work"

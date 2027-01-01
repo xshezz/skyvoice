@@ -16,7 +16,7 @@ const still = 2; // This many pieces that stayed are where a pane ends.
 const patience = 250; // Milliseconds. Nothing else runs meanwhile, not even Stop.
 // The mouse pointer can be in the picture. It stays where it is, on top of what
 // moves. An arrow points at the spot from below, and a text cursor is around it.
-// `mouse` is where the person's own rests, if that isn't where Opensky scrolled.
+// `mouse` is where the person's own rests, if that isn't where SkyVoice scrolled.
 const cursor = { left: 12, right: 24, above: 16, below: 28 };
 
 // Returns true if it scrolled and false if it didn't. If much changed there and

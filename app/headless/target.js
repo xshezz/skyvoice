@@ -140,7 +140,7 @@ async function bindTarget(steps, screen, { signal, review = true } = {}) {
           );
         if (answered === window && !(await remote(window)))
           throw Error(
-            "Paused · This could type into the terminal running Opensky. Nothing was sent.",
+            "Paused · This could type into the terminal running SkyVoice. Nothing was sent.",
           );
       }
       for (let waited = false; ; waited = true) {

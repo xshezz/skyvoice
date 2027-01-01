@@ -248,8 +248,8 @@ function createAdapter(lib) {
       }
       // Never ask the system-wide element what is at a point. If one of our own
       // windows is there, even for a moment, it calls AppKit on this worker.
-      // With a screen reader, or another app that reads Opensky's windows, that
-      // ends Opensky. An app only answers for itself, so the caller checks what
+      // With a screen reader, or another app that reads SkyVoice's windows, that
+      // ends SkyVoice. An app only answers for itself, so the caller checks what
       // is on top.
       function focus() {
         // The user is in a different app. Resolve the visible window at the

@@ -1,5 +1,5 @@
 // In a Mac window that isn't in use, the first click only brings it forward. The
-// app never hears of it, so a person clicks once more. Opensky never clicks
+// app never hears of it, so a person clicks once more. SkyVoice never clicks
 // twice. It brings the window forward first instead, as that click would have.
 const { topAt } = require("./window-mac");
 const { frontApp } = require("./front");

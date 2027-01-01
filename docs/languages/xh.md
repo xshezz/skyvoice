@@ -1,20 +1,20 @@
 [← Iilwimi](README.md) · isiXhosa · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="SkyVoice"></a>
 </p>
 
-# Opensky — Eyona nkqubo ivulelekileyo inokuthatha indawo ye-OpenAI Skydive
+# SkyVoice — Eyona nkqubo ivulelekileyo inokuthatha indawo ye-OpenAI Skydive
 
-**IOpensky ngumncedisi we-AI wasimahla we-macOS, Windows ne-Linux.** Mcele ngelizwi okanye ngokubhala ukuba avule ii-app, acofe amaqhosha aze achwetheze kwiifestile ezahlukeneyo. Sebenzisa i[ChatGPT](#connections) ngeCodex okanye ukhethe i[Gemini Live](#connections). Ukuba awunayo i-intanethi, sebenzisa i[Ollama](#local) ne[Whisper](#local).
+**ISkyVoice ngumncedisi we-AI wasimahla we-macOS, Windows ne-Linux.** Mcele ngelizwi okanye ngokubhala ukuba avule ii-app, acofe amaqhosha aze achwetheze kwiifestile ezahlukeneyo. Sebenzisa i[ChatGPT](#connections) ngeCodex okanye ukhethe i[Gemini Live](#connections). Ukuba awunayo i-intanethi, sebenzisa i[Ollama](#local) ne[Whisper](#local).
 
-**[Khuphela](#download)** · [Thenga ngelizwi · 33 s](https://saadkamal.github.io/opensky/#demo) · [Qalisa ukusebenzisa](#quick-start) · [Umahluko phakathi kweOpensky neOpenAI Skydive](#compare)
+**[Khuphela](#download)** · [Thenga ngelizwi · 33 s](https://saadkamal.github.io/opensky/#demo) · [Qalisa ukusebenzisa](#quick-start) · [Umahluko phakathi kweSkyVoice neOpenAI Skydive](#compare)
 
 <p align="center">
   <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Thenga ngelizwi · 33 s"></a>
 </p>
 
-**“Ungandibonisa izimvo zabathengi?”** I-Opensky iphawula ukuba ekuphela koluvo olukwiphepha lekhamera epinki lumalunga nekhamera emhlophe.
+**“Ungandibonisa izimvo zabathengi?”** I-SkyVoice iphawula ukuba ekuphela koluvo olukwiphepha lekhamera epinki lumalunga nekhamera emhlophe.
 
 [Imiyalelo yasekhompyutheni](#commands) · [Khetha uqhagamshelwano](#connections) · [Iimodeli zasekhompyutheni](#local) · [Isantya sokuphendula](#latency) · [Iindleko](#costs) · [Yakha ngekhowudi yemvelaphi](#build-from-source)
 
@@ -22,29 +22,29 @@
 
 ## Khuphela
 
-[Opensky 0.9.22](https://github.com/saadkamal/opensky/releases/tag/v0.9.22) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.22/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[SkyVoice 0.9.22](https://github.com/xshezz/skyvoice/releases/tag/v0.9.22) · [SHA-256](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | Inkqubo | Khuphela | Ufakelo |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.22 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-mac-arm64.zip) | Vula i-DMG, utsalele i-Opensky kwifolda ethi **Applications**. |
-| Windows · x64 · 0.9.22 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-win-x64.zip) | Qalisa i-`Setup.exe`. Ukuba ukhethe i-ZIP, khupha yonke ifolda uze uvule i-`Opensky.exe`. |
-| Linux · x64 · 0.9.22 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-linux-x64.tar.gz) | Faka [izixhobo zedesktop](../linux.md), khupha iifayile uze usebenzise `./opensky`. Ukuqalisa i-AppImage (`chmod +x Opensky-0.9.22-linux-x64.AppImage && ./Opensky-0.9.22-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 0.9.22 | [**DMG**](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SkyVoice-0.9.22-mac-arm64.dmg) · [ZIP](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SkyVoice-0.9.22-mac-arm64.zip) | Vula i-DMG, utsalele i-SkyVoice kwifolda ethi **Applications**. |
+| Windows · x64 · 0.9.22 | [**EXE**](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SkyVoice-0.9.22-win-x64-Setup.exe) · [ZIP](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SkyVoice-0.9.22-win-x64.zip) | Qalisa i-`Setup.exe`. Ukuba ukhethe i-ZIP, khupha yonke ifolda uze uvule i-`SkyVoice.exe`. |
+| Linux · x64 · 0.9.22 | [**AppImage**](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SkyVoice-0.9.22-linux-x64.AppImage) · [**tar.gz**](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SkyVoice-0.9.22-linux-x64.tar.gz) | Faka [izixhobo zedesktop](../linux.md), khupha iifayile uze usebenzise `./opensky`. Ukuqalisa i-AppImage (`chmod +x SkyVoice-0.9.22-linux-x64.AppImage && ./SkyVoice-0.9.22-linux-x64.AppImage`). |
 
 Iipakethe zeMac neWindows zisayiniwe. I-Apple iqinisekise usetyenziso lweMac nomfanekiso wediski. I-X11 isebenzisa `xdotool`. Kwi-Omarchy landela isikhokelo seHyprland sokwenza ibha idade nokuseta iindlela ezimfutshane. IHyprland ifuna isikrini esinye esisebenzayo.
 
 [GNOME / Wayland](../linux.md#gnome-on-wayland)
 
-Khangela uhlaziyo kwi-tray okanye ku-**Settings → More → Updates**. I-Opensky ithatha iinguqulelo ezintsha kwiGitHub kanye ngosuku, izifake xa uyivala. Zihlaziyele ngokwakho i-`tar.gz`.
+Khangela uhlaziyo kwi-tray okanye ku-**Settings → More → Updates**. I-SkyVoice ithatha iinguqulelo ezintsha kwiGitHub kanye ngosuku, izifake xa uyivala. Zihlaziyele ngokwakho i-`tar.gz`.
 
 <a id="quick-start"></a>
 
 ## Qalisa ukusebenzisa
 
-1. Vula i-Opensky ulandele ukuseta. Ivavanya imakrofoni yakho, ikuncede ukhethe i-AI, ize icele imvume eyifunayo.
+1. Vula i-SkyVoice ulandele ukuseta. Ivavanya imakrofoni yakho, ikuncede ukhethe i-AI, ize icele imvume eyifunayo.
 2. Awunayo iakhawunti? Khetha **Decide later** uze ugqibe ukuseta. Emva koko chwetheza `label Molo` kwibha ucofe u-<kbd>Enter</kbd>. Ileyibhile ivela okomzuzwana. [`open downloads`](../commands.md) ivula ifolda yeDownloads.
-3. I-Opensky iyabuza phambi kokuba ithumele, ithenge, icime, ihambise okanye irekhode into. Cofa okanye uthi **Allow**.
+3. I-SkyVoice iyabuza phambi kokuba ithumele, ithenge, icime, ihambise okanye irekhode into. Cofa okanye uthi **Allow**.
 
-<kbd>Ctrl</kbd> + <kbd>Space</kbd> · **Ask Opensky**
+<kbd>Ctrl</kbd> + <kbd>Space</kbd> · **Ask SkyVoice**
 
 Ilizwi liquka kwiMac, kwiWindows nakwiLinux. Apho, intetho yakho ngokuqhelekileyo iguqulwa ibe ngumbhalo kwikhompyutha yakho. Kwincoko ephilayo, ilizwi lakho liya kuloo AI. IChatGPT nayo ikuva ngokuthe ngqo ukuba **Turn speech into text on this computer** icimile. Jonga **Settings → Voice** ngaphambi kokuthetha. Ukuba imakrofoni icimile, vula **Settings → Access**.
 
@@ -75,7 +75,7 @@ Cofa **Stop** ebharini okanye kwitreyi ukuvala umsinga ngaphambi kokuchwetheza u
 
 ## Thenga ngelizwi
 
-Kumboniso iOpensky yafumana i-Instax Mini 13 epinki kwi-JB Hi-Fi, yavula uphononongo, yafaka ikhamera kwibhaskithi xa iceliwe. Umsebenzi weLinux nge-GPT-6.3 Astra ne-**Fast** uthathe imizuzwana engama-73. Ukulinda kusikiwe, kongezwa ilizwi nomculo.
+Kumboniso iSkyVoice yafumana i-Instax Mini 13 epinki kwi-JB Hi-Fi, yavula uphononongo, yafaka ikhamera kwibhaskithi xa iceliwe. Umsebenzi weLinux nge-GPT-6.3 Astra ne-**Fast** uthathe imizuzwana engama-73. Ukulinda kusikiwe, kongezwa ilizwi nomculo.
 
 [![Thenga ngelizwi · 33 s](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
@@ -85,11 +85,11 @@ Kumboniso iOpensky yafumana i-Instax Mini 13 epinki kwi-JB Hi-Fi, yavula uphonon
 
 [**3:40 · 2048 → LibreOffice → Excalidraw → umfanekiso omtsha wedesktop**](https://saadkamal.github.io/opensky/#stargazing)
 
-### Iifestile zeOpensky
+### Iifestile zeSkyVoice
 
-| **Ask Opensky** | **Settings** |
+| **Ask SkyVoice** | **Settings** |
 | --- | --- |
-| ![Ask Opensky](../screenshots/bar-reply.png) | ![Settings](../screenshots/settings-main.png) |
+| ![Ask SkyVoice](../screenshots/bar-reply.png) | ![Settings](../screenshots/settings-main.png) |
 | **Your AI** | **Access** |
 | ![Your AI](../screenshots/setup-ai.png) | ![Access](../screenshots/setup-access.png) |
 
@@ -97,9 +97,9 @@ Kumboniso iOpensky yafumana i-Instax Mini 13 epinki kwi-JB Hi-Fi, yavula uphonon
 
 <a id="compare"></a>
 
-## Umahluko phakathi kweOpensky neOpenAI Skydive
+## Umahluko phakathi kweSkyVoice neOpenAI Skydive
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | SkyVoice | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | Khuphela | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | Khetha uqhagamshelwano | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -109,9 +109,9 @@ Kumboniso iOpensky yafumana i-Instax Mini 13 epinki kwi-JB Hi-Fi, yavula uphonon
 
 **Ndingasebenzisa ilizwi ngaphandle kweintanethi?** Ewe. **Keep it on this Mac** / **this PC** — Iyimfihlo kwaye simahla emva kokukhuphela i-1.9 GB kube kanye. [Iimodeli zasekhompyutheni](#local)
 
-**Ndingacela ntoni kwiOpensky?** “Ndibonise iqhosha lokuthulisa imayikrofoni.”
+**Ndingacela ntoni kwiSkyVoice?** “Ndibonise iqhosha lokuthulisa imayikrofoni.”
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[SkyVoice vs. OpenAI Skydive (English)](../../README.md#skyvoice-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -155,7 +155,7 @@ npm run opensky -- whisper
 
 ## Ubumfihlo
 
-IGemini Live neMiniCPM Live zabelana ngemayikhrofoni nesikrini esiphambili nasekuthuleni. IMiniCPM yenza oku kwikhompyutha yakho kwaye inokushiya iifayile zethutyana xa iye yaphazamiseka. **Start listening when Opensky opens** iqala ukwabelana xa uvula. Vala iifestile zabucala uze ujonge amanyathelo. Imodeli inokukhetha iqhosha elingelilo okanye ithathe umbhalo wephepha njengomyalelo.
+IGemini Live neMiniCPM Live zabelana ngemayikhrofoni nesikrini esiphambili nasekuthuleni. IMiniCPM yenza oku kwikhompyutha yakho kwaye inokushiya iifayile zethutyana xa iye yaphazamiseka. **Start listening when SkyVoice opens** iqala ukwabelana xa uvula. Vala iifestile zabucala uze ujonge amanyathelo. Imodeli inokukhetha iqhosha elingelilo okanye ithathe umbhalo wephepha njengomyalelo.
 
 [SECURITY.md](../../SECURITY.md) · [Linux / Omarchy](../linux.md)
 
@@ -175,13 +175,13 @@ KwiM3 Max ene-48 GB, iWhisper esele ilungile icele ukuskrola emva kwe-369 ms uku
 | Qwen3-VL 4B · Ollama | 2.33 s | 7/7 |
 | Qwen3-VL 8B · Ollama | 4.94 s | 7/7 |
 
-[Opensky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[SkyVoice](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
 ## Iindleko
 
-I-Opensky isimahla. Imiyalelo neemodeli zasekhompyutheni azinantlawulo ye-API. IChatGPT isebenzisa isabelo seCodex. Uqikelelo lwe-USD lusebenzisa imiyalelo engama-30 yemizuzwana emithandathu ngeyure, inyathelo nokulandelela ngomyalelo, neseshoni entsha emva kwemiyalelo emithathu. Imiqolo emibini yeGemini Live yahluke ngexesha lokwabelana.
+I-SkyVoice isimahla. Imiyalelo neemodeli zasekhompyutheni azinantlawulo ye-API. IChatGPT isebenzisa isabelo seCodex. Uqikelelo lwe-USD lusebenzisa imiyalelo engama-30 yemizuzwana emithandathu ngeyure, inyathelo nokulandelela ngomyalelo, neseshoni entsha emva kwemiyalelo emithathu. Imiqolo emibini yeGemini Live yahluke ngexesha lokwabelana.
 
 | Uqhagamshelwano | 1 h | 5 h | 8 h |
 | --- | --- | --- | --- |
@@ -196,7 +196,7 @@ I-Opensky isimahla. Imiyalelo neemodeli zasekhompyutheni azinantlawulo ye-API. I
 
 ## Sombulula iingxaki
 
-Ilizwi liquka kwiMac, kwiWindows nakwiLinux. Apho, intetho yakho ngokuqhelekileyo iguqulwa ibe ngumbhalo kwikhompyutha yakho. Kwincoko ephilayo, ilizwi lakho liya kuloo AI. IChatGPT nayo ikuva ngokuthe ngqo ukuba **Turn speech into text on this computer** icimile. Jonga **Settings → Voice** ngaphambi kokuthetha. Ukuba imakrofoni icimile, vula **Settings → Access**. [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+Ilizwi liquka kwiMac, kwiWindows nakwiLinux. Apho, intetho yakho ngokuqhelekileyo iguqulwa ibe ngumbhalo kwikhompyutha yakho. Kwincoko ephilayo, ilizwi lakho liya kuloo AI. IChatGPT nayo ikuva ngokuthe ngqo ukuba **Turn speech into text on this computer** icimile. Jonga **Settings → Voice** ngaphambi kokuthetha. Ukuba imakrofoni icimile, vula **Settings → Access**. [GitHub Issues](https://github.com/xshezz/skyvoice/issues)
 
 <a id="build-from-source"></a>
 
@@ -207,7 +207,7 @@ Inkqubo, iimvavanyo neepakethe zenziwe nge-[GPT-6.3 Astra](https://developers.op
 Sebenzisa iNode.js 24 ne-npm. KwiLinux faka [izixhobo zedesktop](../linux.md) kuqala.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/xshezz/skyvoice.git
 cd opensky
 npm ci
 npm start
@@ -217,6 +217,6 @@ Sebenzisa `npm run check` kwifomathi neemvavanyo zangaphandle kwe-intanethi, `np
 
 ## Igalelo nelayisenisi
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/xshezz/skyvoice/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
-I-Opensky yiprojekthi ezimeleyo enelayisenisi ye-MIT. Ungayisebenzisa, uyitshintshe, wenze ikopi yakho. Akukho akhawunti yeOpensky okanye iseva yabucala efunekayo. Iinkonzo zangaphandle zinemigaqo yazo. Ilungelo lokushicilela 2026 Saad Kamal nabaxhasi beOpensky.
+I-SkyVoice yiprojekthi ezimeleyo enelayisenisi ye-MIT. Ungayisebenzisa, uyitshintshe, wenze ikopi yakho. Akukho akhawunti yeSkyVoice okanye iseva yabucala efunekayo. Iinkonzo zangaphandle zinemigaqo yazo. Ilungelo lokushicilela 2026 Saad Kamal nabaxhasi beSkyVoice.

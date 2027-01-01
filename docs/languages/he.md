@@ -3,20 +3,20 @@
 [שפות](README.md) · עברית · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="SkyVoice"></a>
 </p>
 
-# ‏Opensky — החלופה הטובה ביותר ל־OpenAI Skydive בקוד פתוח
+# ‏SkyVoice — החלופה הטובה ביותר ל־OpenAI Skydive בקוד פתוח
 
-**Opensky הוא סוכן בינה מלאכותית חינמי לשולחן העבודה ב־macOS, ב־Windows וב־Linux.** בקשו ממנו בקול או בכתב לפתוח יישומים, ללחוץ על כפתורים ולהקליד בחלונות שונים. אפשר להשתמש ב־[ChatGPT](#connections) דרך Codex או לבחור ב־[Gemini Live](#connections). לעבודה בלי חיבור לאינטרנט השתמשו ב־[Ollama](#local) וב־[Whisper](#local).
+**SkyVoice הוא סוכן בינה מלאכותית חינמי לשולחן העבודה ב־macOS, ב־Windows וב־Linux.** בקשו ממנו בקול או בכתב לפתוח יישומים, ללחוץ על כפתורים ולהקליד בחלונות שונים. אפשר להשתמש ב־[ChatGPT](#connections) דרך Codex או לבחור ב־[Gemini Live](#connections). לעבודה בלי חיבור לאינטרנט השתמשו ב־[Ollama](#local) וב־[Whisper](#local).
 
-**[הורדה](#download)** · [קניות בקול · 33 שניות](https://saadkamal.github.io/opensky/#demo) · [הפעלה ראשונה](#quick-start) · [השוואה בין Opensky ל־OpenAI Skydive](#compare)
+**[הורדה](#download)** · [קניות בקול · 33 שניות](https://saadkamal.github.io/opensky/#demo) · [הפעלה ראשונה](#quick-start) · [השוואה בין SkyVoice ל־OpenAI Skydive](#compare)
 
 <p align="center">
   <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="קניות בקול · 33 שניות"></a>
 </p>
 
-**״אפשר להראות לי את הביקורות?״** ‏Opensky מוצא ביקורת אחת בעמוד של המצלמה הוורודה ומציין שהיא מתייחסת לדגם הלבן.
+**״אפשר להראות לי את הביקורות?״** ‏SkyVoice מוצא ביקורת אחת בעמוד של המצלמה הוורודה ומציין שהיא מתייחסת לדגם הלבן.
 
 [פקודות מקומיות](#commands) · [בחירת חיבור](#connections) · [מודלים מקומיים](#local) · [זמני תגובה](#latency) · [עלויות](#costs) · [בנייה מהמקור](#build-from-source)
 
@@ -24,29 +24,29 @@
 
 ## הורדה
 
-[Opensky 0.9.22](https://github.com/saadkamal/opensky/releases/tag/v0.9.22) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.22/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[SkyVoice 0.9.22](https://github.com/xshezz/skyvoice/releases/tag/v0.9.22) · [SHA-256](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | מערכת | הורדה | התקנה |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.22 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-mac-arm64.zip) | פתחו את קובץ ה־DMG וגררו את Opensky אל **Applications**. |
-| Windows · x64 · 0.9.22 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-win-x64.zip) | הפעילו את `Setup.exe`. בגרסת ZIP חלצו את כל התיקייה ופתחו את `Opensky.exe`. |
-| Linux · x64 · 0.9.22 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-linux-x64.tar.gz) | התקינו את [כלי שולחן העבודה](../linux.md), חלצו את הארכיון והריצו `./opensky`. כדי להפעיל את ה־AppImage הריצו <span dir="ltr">`chmod +x Opensky-0.9.22-linux-x64.AppImage && ./Opensky-0.9.22-linux-x64.AppImage`</span>. |
+| macOS · Apple Silicon · 0.9.22 | [**DMG**](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SkyVoice-0.9.22-mac-arm64.dmg) · [ZIP](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SkyVoice-0.9.22-mac-arm64.zip) | פתחו את קובץ ה־DMG וגררו את SkyVoice אל **Applications**. |
+| Windows · x64 · 0.9.22 | [**EXE**](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SkyVoice-0.9.22-win-x64-Setup.exe) · [ZIP](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SkyVoice-0.9.22-win-x64.zip) | הפעילו את `Setup.exe`. בגרסת ZIP חלצו את כל התיקייה ופתחו את `SkyVoice.exe`. |
+| Linux · x64 · 0.9.22 | [**AppImage**](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SkyVoice-0.9.22-linux-x64.AppImage) · [**tar.gz**](https://github.com/xshezz/skyvoice/releases/download/v0.9.22/SkyVoice-0.9.22-linux-x64.tar.gz) | התקינו את [כלי שולחן העבודה](../linux.md), חלצו את הארכיון והריצו `./opensky`. כדי להפעיל את ה־AppImage הריצו <span dir="ltr">`chmod +x SkyVoice-0.9.22-linux-x64.AppImage && ./SkyVoice-0.9.22-linux-x64.AppImage`</span>. |
 
 ההורדות ל־Mac ול־Windows חתומות. Apple אישרה את האפליקציה ואת תמונת הדיסק ל־Mac. ב־X11 נדרש `xdotool`. ב־Omarchy אפשר להגדיר סרגל צף וקיצורים לפי מדריך Hyprland. ב־Hyprland יש להשאיר רק צג אחד פעיל.
 
 [GNOME / Wayland](../linux.md#gnome-on-wayland)
 
-חפשו עדכונים ממגש המערכת או תחת **Settings → More → Updates**. ‏Opensky מוריד גרסאות חדשות מ־GitHub פעם ביום ומתקין אותן כשסוגרים אותו. את קובץ ה־`tar.gz` מעדכנים לבד.
+חפשו עדכונים ממגש המערכת או תחת **Settings → More → Updates**. ‏SkyVoice מוריד גרסאות חדשות מ־GitHub פעם ביום ומתקין אותן כשסוגרים אותו. את קובץ ה־`tar.gz` מעדכנים לבד.
 
 <a id="quick-start"></a>
 
 ## הפעלה ראשונה
 
-1. פתחו את Opensky ועקבו אחר ההגדרה. היא בודקת את המיקרופון, עוזרת לבחור AI ומבקשת את הגישה הדרושה.
+1. פתחו את SkyVoice ועקבו אחר ההגדרה. היא בודקת את המיקרופון, עוזרת לבחור AI ומבקשת את הגישה הדרושה.
 2. אין חשבון? בחרו **Decide later** וסיימו את ההגדרה. אחר כך הקלידו `label שלום` בסרגל ולחצו <kbd>Enter</kbd>. תווית מופיעה לרגע. [`open downloads`](../commands.md) פותח את תיקיית ההורדות.
-3. ‏Opensky שואל לפני שהוא שולח, קונה, מוחק, מעביר או מקליט משהו. לחצו **Allow** או אמרו את המילה.
+3. ‏SkyVoice שואל לפני שהוא שולח, קונה, מוחק, מעביר או מקליט משהו. לחצו **Allow** או אמרו את המילה.
 
-<p dir="ltr"><kbd>Ctrl</kbd> + <kbd>Space</kbd> · <strong>Ask Opensky</strong></p>
+<p dir="ltr"><kbd>Ctrl</kbd> + <kbd>Space</kbd> · <strong>Ask SkyVoice</strong></p>
 
 הקול כלול ב־Mac, ב־Windows וב־Linux. כברירת מחדל הדיבור הופך לטקסט במחשב שלכם. בשיחה חיה הקול שלכם מגיע ל־AI שבחרתם. גם ChatGPT שומע אתכם ישירות אם **Turn speech into text on this computer** כבוי. בדקו את **Settings → Voice** לפני שאתם מדברים. אם המיקרופון כבוי, פתחו את **Settings → Access**.
 
@@ -77,7 +77,7 @@
 
 ## קניות בקול
 
-בהדגמה Opensky מצא מצלמת Instax Mini 13 ורודה ב־JB Hi-Fi, פתח ביקורות והוסיף אותה לעגלה לפי בקשה. הניסוי ב־Linux עם GPT-6.3 Astra במצב **Fast** ארך 73 שניות. הסרטון קוצר, ונוספו לו קריינות ומוזיקה.
+בהדגמה SkyVoice מצא מצלמת Instax Mini 13 ורודה ב־JB Hi-Fi, פתח ביקורות והוסיף אותה לעגלה לפי בקשה. הניסוי ב־Linux עם GPT-6.3 Astra במצב **Fast** ארך 73 שניות. הסרטון קוצר, ונוספו לו קריינות ומוזיקה.
 
 [![קניות בקול · 33 שניות](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
@@ -87,11 +87,11 @@
 
 [**3:40 · 2048 → LibreOffice → Excalidraw → טפט חדש לשולחן העבודה**](https://saadkamal.github.io/opensky/#stargazing)
 
-### מסכים ב־Opensky
+### מסכים ב־SkyVoice
 
-| **Ask Opensky** | **Settings** |
+| **Ask SkyVoice** | **Settings** |
 | --- | --- |
-| ![Ask Opensky](../screenshots/bar-reply.png) | ![Settings](../screenshots/settings-main.png) |
+| ![Ask SkyVoice](../screenshots/bar-reply.png) | ![Settings](../screenshots/settings-main.png) |
 | **Your AI** | **Access** |
 | ![Your AI](../screenshots/setup-ai.png) | ![Access](../screenshots/setup-access.png) |
 
@@ -99,9 +99,9 @@
 
 <a id="compare"></a>
 
-## השוואה בין Opensky ל־OpenAI Skydive
+## השוואה בין SkyVoice ל־OpenAI Skydive
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | SkyVoice | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | הורדה | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | בחירת חיבור | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -111,9 +111,9 @@
 
 **אפשר לתת פקודות קוליות בלי אינטרנט?** כן. **Keep it on this Mac** / **this PC** — פרטי וחינמי אחרי הורדה אחת של 1.9 GB. [מודלים מקומיים](#local).
 
-**מה אפשר לבקש מ־Opensky?** ״תראה לי את הכפתור להשתקת המיקרופון.״
+**מה אפשר לבקש מ־SkyVoice?** ״תראה לי את הכפתור להשתקת המיקרופון.״
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[SkyVoice vs. OpenAI Skydive (English)](../../README.md#skyvoice-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -165,7 +165,7 @@ npm run opensky -- whisper
 
 ## פרטיות
 
-Gemini Live ו־MiniCPM Live משתפים מיקרופון ומסך ראשי גם בשקט. MiniCPM עובד מקומית, וקבצים זמניים עלולים להישאר אחרי קריסה. **Start listening when Opensky opens** מתחיל לשתף בפתיחה. סגרו חלונות פרטיים והשגיחו על כל פעולה. מודל עלול לטעות בזיהוי יעד או לפרש טקסט בדף כהוראות. חיבור מקומי לא עובר לענן מעצמו.
+Gemini Live ו־MiniCPM Live משתפים מיקרופון ומסך ראשי גם בשקט. MiniCPM עובד מקומית, וקבצים זמניים עלולים להישאר אחרי קריסה. **Start listening when SkyVoice opens** מתחיל לשתף בפתיחה. סגרו חלונות פרטיים והשגיחו על כל פעולה. מודל עלול לטעות בזיהוי יעד או לפרש טקסט בדף כהוראות. חיבור מקומי לא עובר לענן מעצמו.
 
 [SECURITY.md](../../SECURITY.md) · [Linux / Omarchy](../linux.md)
 
@@ -189,13 +189,13 @@ Gemini Live ו־MiniCPM Live משתפים מיקרופון ומסך ראשי ג�
 
 </div>
 
-[Opensky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[SkyVoice](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
 ## עלויות
 
-Opensky חינמי. על פקודות ומודלים מקומיים אין חיוב API. ‏ChatGPT צורך ממכסת Codex. הערכת העלות בדולרים מניחה 30 פקודות של שש שניות בשעה, פעולה ובדיקת המשך לכל פקודה, ומפגש חדש בכל שלוש פקודות. בשורות Gemini Live מספר הפקודות זהה, ומשך השיתוף שונה.
+SkyVoice חינמי. על פקודות ומודלים מקומיים אין חיוב API. ‏ChatGPT צורך ממכסת Codex. הערכת העלות בדולרים מניחה 30 פקודות של שש שניות בשעה, פעולה ובדיקת המשך לכל פקודה, ומפגש חדש בכל שלוש פקודות. בשורות Gemini Live מספר הפקודות זהה, ומשך השיתוף שונה.
 
 <div dir="ltr">
 
@@ -214,7 +214,7 @@ Opensky חינמי. על פקודות ומודלים מקומיים אין חי�
 
 ## פתרון תקלות
 
-הקול כלול ב־Mac, ב־Windows וב־Linux. כברירת מחדל הדיבור הופך לטקסט במחשב שלכם. בשיחה חיה הקול שלכם מגיע ל־AI שבחרתם. גם ChatGPT שומע אתכם ישירות אם **Turn speech into text on this computer** כבוי. בדקו את **Settings → Voice** לפני שאתם מדברים. אם המיקרופון כבוי, פתחו את **Settings → Access**. [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+הקול כלול ב־Mac, ב־Windows וב־Linux. כברירת מחדל הדיבור הופך לטקסט במחשב שלכם. בשיחה חיה הקול שלכם מגיע ל־AI שבחרתם. גם ChatGPT שומע אתכם ישירות אם **Turn speech into text on this computer** כבוי. בדקו את **Settings → Voice** לפני שאתם מדברים. אם המיקרופון כבוי, פתחו את **Settings → Access**. [GitHub Issues](https://github.com/xshezz/skyvoice/issues)
 
 <a id="build-from-source"></a>
 
@@ -227,7 +227,7 @@ Opensky חינמי. על פקודות ומודלים מקומיים אין חי�
 <div dir="ltr">
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/xshezz/skyvoice.git
 cd opensky
 npm ci
 npm start
@@ -239,8 +239,8 @@ npm start
 
 ## תרומה ורישיון
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/xshezz/skyvoice/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
-Opensky הוא פרויקט עצמאי ברישיון MIT. אפשר להשתמש בו, לשנות אותו ולהכין גרסה משלכם. אין צורך בחשבון Opensky או בשרת פרטי. לשירותים ולמודלים חיצוניים יש תנאים משלהם. זכויות יוצרים 2026 סעד כמאל והתורמים ל־Opensky.
+SkyVoice הוא פרויקט עצמאי ברישיון MIT. אפשר להשתמש בו, לשנות אותו ולהכין גרסה משלכם. אין צורך בחשבון SkyVoice או בשרת פרטי. לשירותים ולמודלים חיצוניים יש תנאים משלהם. זכויות יוצרים 2026 סעד כמאל והתורמים ל־SkyVoice.
 
 </div>

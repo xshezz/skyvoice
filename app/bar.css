@@ -34,7 +34,7 @@
   color: var(--color-text-3);
   opacity: 1;
 }
-/* While Opensky listens or is paused, the first key already goes in here. */
+/* While SkyVoice listens or is paused, the first key already goes in here. */
 .unseen #prompt {
   opacity: 0;
   position: absolute;
@@ -146,8 +146,11 @@
   margin-top: 4px;
 }
 .reply a {
-  color: var(--color-ice);
+  color: var(--color-on-light);
   cursor: pointer;
+  text-decoration-color: var(--color-sky);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 2px;
 }
 .cmds > div {
   border-top: 1px solid var(--color-line);

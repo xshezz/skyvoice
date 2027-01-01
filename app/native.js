@@ -93,7 +93,7 @@ function quartz() {
     pressing: () => [0, 1, 2].some((button) => held(1, button)),
     // How often a mouse button has gone down. Only the difference means something.
     clicks: () => [1, 3, 25].reduce((sum, type) => sum + counter(1, type), 0),
-    // The same for keys. What Opensky types isn't in here.
+    // The same for keys. What SkyVoice types isn't in here.
     strokes: () => counter(1, 10),
     // Whether only the desktop, the Dock or the menu bar is there.
     bare: (p) => require("./controls/window-mac").bareAt(p),

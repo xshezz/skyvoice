@@ -41,12 +41,12 @@ function waiting(answers = [""]) {
   return { wake, reads, push, heard: () => heard };
 }
 
-test("only “Hey Opensky” at the beginning counts", () => {
+test("only “Hey SkyVoice” at the beginning counts", () => {
   for (const [text, rest] of [
-    ["Hey Opensky", ""],
+    ["Hey SkyVoice", ""],
     ["Hey, Open Sky!", ""],
     ["hey open sky, open Chrome.", "open Chrome."],
-    ["Okay Opensky. Scroll down.", "Scroll down."],
+    ["Okay SkyVoice. Scroll down.", "Scroll down."],
     // How it reads in a noisy room or with an accent.
     ["They open sky, stop!", "stop!"],
     ["He opens sky what's the weather like?", "what's the weather like?"],
@@ -77,9 +77,13 @@ test("only “Hey Opensky” at the beginning counts", () => {
     "Hey, open the door",
   ])
     assert(!almostName(text), text);
-  assert(onlyName("Hey Opensky."));
+  assert(onlyName("Hey SkyVoice."));
   assert(onlyName("Hey, Open Sky!"));
-  for (const text of ["Hey Opensky, stop", "Take open sky", "Opensky settings"])
+  for (const text of [
+    "Hey SkyVoice, stop",
+    "Take open sky",
+    "SkyVoice settings",
+  ])
     assert(!onlyName(text), text);
 });
 
@@ -99,17 +103,17 @@ test("the beginning is read on this computer, and once more only if it's close",
     );
   };
   usePackagedWhisper(null);
-  assert.equal(await hear("Hey Opensky"), undefined);
+  assert.equal(await hear("Hey SkyVoice"), undefined);
   assert.equal(asked.length, 0, "only with the speech program of the app");
   usePackagedWhisper({ start: async () => "http://127.0.0.1:1/secret" });
   assert.equal(await hear(" Hey open sky, open Chrome.\n"), "open Chrome.");
   assert.deepEqual(asked, [
     ["http://127.0.0.1:1/secret/inference", null, "en"],
   ]);
-  assert.equal(await hear("Hey, open spy!", "Hey Opensky."), "");
+  assert.equal(await hear("Hey, open spy!", "Hey SkyVoice."), "");
   assert.deepEqual(
     asked.map(([, prompt]) => prompt),
-    [null, "Hey Opensky."],
+    [null, "Hey SkyVoice."],
   );
   assert.equal(await hear("Hey! Open Spotify!", "Hey OpenSpotify."), undefined);
   assert.equal(await hear("Did you see the game?"), undefined);
@@ -139,7 +143,7 @@ test("a request in the same breath goes on to the bar, whole and in order", asyn
   assert.deepEqual(wake.follow(next, 24000), [next]);
 });
 
-test("“Hey Opensky” alone isn't a request, and the next words are", async () => {
+test("“Hey SkyVoice” alone isn't a request, and the next words are", async () => {
   const { wake, push, heard } = waiting([""]);
   await push(100, 20);
   await push(45, 4000);
@@ -397,7 +401,7 @@ function called({ wake }, more = false) {
   wake.woken = { parts: [block(4000)], more, quiet: 0 };
 }
 
-test("“Hey Opensky” opens the bar and starts to listen, unless the computer is locked", async () => {
+test("“Hey SkyVoice” opens the bar and starts to listen, unless the computer is locked", async () => {
   const free = await app();
   called(free);
   await free.awaken();
@@ -466,8 +470,8 @@ test("what it began ends by itself, and the next request needs the words again",
 test("the icon says that the microphone is on", async () => {
   const { stop, tips } = await app();
   stop();
-  assert.equal(tips.at(-1), "Opensky · Waiting for “Hey Opensky”");
+  assert.equal(tips.at(-1), "SkyVoice · Waiting for “Hey SkyVoice”");
   const off = await app({ config: { wake: false } });
   off.stop();
-  assert.equal(off.tips.at(-1), "Opensky");
+  assert.equal(off.tips.at(-1), "SkyVoice");
 });

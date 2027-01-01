@@ -2,7 +2,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const { Pointer, Unseen } = require("../app/pointer");
 
-// One real pointer, moved by Opensky and by a hand. No desktop.
+// One real pointer, moved by SkyVoice and by a hand. No desktop.
 function desk({ hand = () => {}, pressing = () => false } = {}) {
   const state = { at: { x: 10, y: 20 }, log: [], waits: 0 };
   const driver = {
@@ -277,7 +277,7 @@ test("it fades its pointer for a picture where Windows can't leave it out", asyn
 });
 
 test("a picture doesn't wait where Windows leaves the pointer out", async () => {
-  // Windows refuses for a hidden window. That was the answer Opensky kept, so
+  // Windows refuses for a hidden window. That was the answer SkyVoice kept, so
   // each picture on Windows 11 took 120 ms longer than it had to.
   let shown = false;
   const { log, read, unseen } = overlay({

@@ -27,7 +27,7 @@ test("Windows gamepad state cannot masquerade as typing or mask real keys", () =
     assert.equal(windowsTyping(state), true);
     held.delete(key);
   }
-  // Characters that Opensky sends, and the switches of an input method, which
+  // Characters that SkyVoice sends, and the switches of an input method, which
   // can stay down.
   for (const key of [0xe5, 0xe7, 0xf0, 0xf2, 0xf3, 0xf4]) held.add(key);
   assert.equal(windowsTyping(state), false);
@@ -421,7 +421,7 @@ test("mouse presses are counted once each, however they're noticed", () => {
   assert.equal(held.clicks(), 3);
 });
 
-test("Opensky's own double click counts as one press, and the next click doesn't", () => {
+test("SkyVoice's own double click counts as one press, and the next click doesn't", () => {
   // When each half goes down and comes up again, in ms after it was sent.
   for (const [name, halves, most] of [
     [

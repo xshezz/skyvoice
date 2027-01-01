@@ -115,7 +115,7 @@ test("a line break or tab is never sent as a key of its own", () => {
     assert.deepEqual(type(text).events, events);
 });
 
-test("Opensky doesn't take its own typing for the person's", () => {
+test("SkyVoice doesn't take its own typing for the person's", () => {
   for (const part of macText("word ".repeat(40))) {
     clock += 12;
     assert.equal(driver.typing(), false);
@@ -137,7 +137,7 @@ test("a line break isn't sent on its own after a full piece", () => {
 
 test("a space never arrives on its own, or macOS can turn it into a full stop", () => {
   const pieces = (text) => [...macText(text)].flat();
-  const text = "Hello from Opensky, a b c";
+  const text = "Hello from SkyVoice, a b c";
   assert.equal(pieces(text).join(""), text);
   assert(pieces(text).every((piece) => piece.trim()));
   assert.deepEqual(pieces("a  b"), ["a  ", "b"]);

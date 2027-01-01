@@ -68,7 +68,7 @@ jobs:
         if: >-
           runner.os == 'Windows' && runner.arch == 'X64' &&
           runner.environment == 'github-hosted' &&
-          github.repository == 'saadkamal/opensky' &&
+          github.repository == 'xshezz/skyvoice' &&
           ((github.event_name == 'push' && github.ref == 'refs/heads/main') ||
            (github.event_name == 'pull_request' && github.base_ref == 'main' &&
             github.event.pull_request.head.repo.full_name == github.repository &&
@@ -82,7 +82,7 @@ jobs:
       - name: Speak, click and type in the real app on a hosted desktop
         if: >-
           runner.environment == 'github-hosted' &&
-          github.repository == 'saadkamal/opensky' &&
+          github.repository == 'xshezz/skyvoice' &&
           ((github.event_name == 'push' && github.ref == 'refs/heads/main') ||
            (github.event_name == 'pull_request' && github.base_ref == 'main' &&
             github.event.pull_request.head.repo.full_name == github.repository &&
@@ -127,7 +127,7 @@ jobs:
       - name: Launch the built AppImage and archive on X11 and check GNOME relaunch
         if: >-
           runner.os == 'Linux' && runner.environment == 'github-hosted' &&
-          github.repository == 'saadkamal/opensky' &&
+          github.repository == 'xshezz/skyvoice' &&
           ((github.event_name == 'push' && github.ref == 'refs/heads/main') ||
            (github.event_name == 'pull_request' && github.base_ref == 'main' &&
             github.event.pull_request.head.repo.full_name == github.repository &&
@@ -148,17 +148,17 @@ jobs:
       - name: Compare the macOS source launch and development bundle identities
         if: >-
           runner.os == 'macOS' && runner.environment == 'github-hosted' &&
-          github.repository == 'saadkamal/opensky' &&
+          github.repository == 'xshezz/skyvoice' &&
           ((github.event_name == 'push' && github.ref == 'refs/heads/main') ||
            (github.event_name == 'pull_request' && github.base_ref == 'main' &&
             github.event.pull_request.head.repo.full_name == github.repository &&
             contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.pull_request.author_association)))
-        run: node scripts/check-mac-launch.js dist/mac*/Opensky.app
+        run: node scripts/check-mac-launch.js dist/mac*/SkyVoice.app
       - name: Test speech recognition and a spoken multi-step desktop task
         shell: bash
         run: |
           case "$RUNNER_OS" in
-            macOS) folder=(dist/mac*/Opensky.app/Contents/Resources/whisper) ;;
+            macOS) folder=(dist/mac*/SkyVoice.app/Contents/Resources/whisper) ;;
             Windows) folder=(dist/win-unpacked/resources/whisper) ;;
             Linux) folder=(dist/linux-unpacked/resources/whisper) ;;
           esac
@@ -173,7 +173,7 @@ jobs:
   two-screens:
     name: Two screens · ubuntu-24.04
     if: >-
-      github.repository == 'saadkamal/opensky' &&
+      github.repository == 'xshezz/skyvoice' &&
       ((github.event_name == 'push' && github.ref == 'refs/heads/main') ||
        (github.event_name == 'pull_request' && github.base_ref == 'main' &&
         github.event.pull_request.head.repo.full_name == github.repository &&

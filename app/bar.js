@@ -115,7 +115,8 @@ function refresh() {
       : tr("Learning · {count}/8", { count: lesson.count })
     : hasReply
       ? tr("Ask a follow-up…")
-      : hint || (prefs?.oneWindow ? tr("One window only") : tr("Ask Opensky…"));
+      : hint ||
+        (prefs?.oneWindow ? tr("One window only") : tr("Ask SkyVoice…"));
   closeReply.hidden = !!lesson || !hasReply || !idle || running;
   closeReply.title = tr("Close");
   closeReply.setAttribute("aria-label", closeReply.title);
@@ -460,7 +461,7 @@ async function readBlocks(context, source, { receive, failed, wanted }) {
     .connect(context.destination);
   await context.resume();
 }
-// The microphone that waits for “Hey Opensky”, if somebody turned that on. It's
+// The microphone that waits for “Hey SkyVoice”, if somebody turned that on. It's
 // open only while the bar neither listens nor works. Without a microphone it
 // tries again when one is connected.
 let ear = null,
@@ -498,7 +499,7 @@ async function openEar() {
   }
 }
 // Listening takes the waiting microphone over as it is, or the first words
-// after “Hey Opensky” would be lost while another one opens. Until the first
+// after “Hey SkyVoice” would be lost while another one opens. Until the first
 // sound arrives the new way, it goes on the old one.
 function takeOver() {
   if (!ear?.context) return closeEar();
@@ -741,7 +742,7 @@ document.onkeydown = (e) => {
 };
 const screenCancelled = Error("Cancelled");
 const refused =
-  "Opensky couldn’t see the screen. Check screen capture in Windows Settings.";
+  "SkyVoice couldn’t see the screen. Check screen capture in Windows Settings.";
 function capture() {
   if (opening) return opening;
   if (display) return Promise.resolve();
@@ -756,7 +757,7 @@ function capture() {
         throw Error(
           prefs?.platform === "win32" && cause?.name === "NotReadableError"
             ? refused
-            : "Opensky couldn’t see the screen.",
+            : "SkyVoice couldn’t see the screen.",
           { cause },
         );
       });

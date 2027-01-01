@@ -23,7 +23,7 @@ test("computer checks return only fixed labels and display measurements", async 
 });
 test("the check says which packages are missing where buttons could be numbered", async () => {
   for (const [names, ok, detail] of [
-    [async () => true, true, "Opensky can number buttons."],
+    [async () => true, true, "SkyVoice can number buttons."],
     [
       async () => false,
       false,
@@ -68,7 +68,7 @@ test("Linux capture failures do not report a missing permission when the check r
     assert.deepEqual(screen, {
       name: "Screen capture",
       ok: false,
-      detail: "Opensky couldn’t see the screen.",
+      detail: "SkyVoice couldn’t see the screen.",
     });
     assert.equal(display.ok, true);
   }
@@ -80,7 +80,7 @@ test("macOS capture failures still point to screen access", async () => {
     capture: () => false,
   });
   assert.equal(screen.ok, false);
-  assert.equal(screen.detail, "Turn on screen access and reopen Opensky.");
+  assert.equal(screen.detail, "Turn on screen access and reopen SkyVoice.");
 });
 test("Windows capture failures point to the Windows screen capture settings", async () => {
   const [screen] = await computerCheck({

@@ -204,7 +204,7 @@ class View {
     if (typeof this.#run !== "function")
       throw Error("Paused · The target changed. Ask again.");
     if (!box && client.zoom) this.#source = frame;
-    // It never hears about a part that Opensky chose itself.
+    // It never hears about a part that SkyVoice chose itself.
     const own = this.#own;
     this.#own = own && !!box;
     const whole = [
@@ -223,7 +223,7 @@ class View {
     return { image, prompt, hint: box ? "" : hint };
   }
 
-  // Enlarges a part that Opensky chose itself. It doesn't use up the close-ups
+  // Enlarges a part that SkyVoice chose itself. It doesn't use up the close-ups
   // that the AI can ask for.
   aim(box) {
     this.#own = !this.region && !!this.#source && !!box && validRegion(box);

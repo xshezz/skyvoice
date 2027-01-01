@@ -91,7 +91,7 @@ function loadMenu(electron, platform) {
   )(
     (name) => (name === "electron" ? electron : load(name)),
     module,
-    { platform, execPath: "Opensky.exe" },
+    { platform, execPath: "SkyVoice.exe" },
     path.dirname(file),
   );
   return module.exports;
@@ -287,7 +287,7 @@ test("the menu of a hidden Windows icon opens where it was clicked", () => {
   assert.equal(open().x, 587);
 });
 
-test("a click on the icon does what “Ask Opensky” does", async () => {
+test("a click on the icon does what “Ask SkyVoice” does", async () => {
   for (const platform of ["win32", "linux"]) {
     const trays = [];
     const windows = [];
@@ -489,7 +489,7 @@ test("a click on the Windows taskbar button gives the keyboard to the bar", asyn
   assert.equal(presence.holds(7n), false);
 });
 
-test("the hidden window behind the Windows taskbar button lets Opensky quit", () => {
+test("the hidden window behind the Windows taskbar button lets SkyVoice quit", () => {
   const app = new EventEmitter();
   const windows = [];
   const electron = {

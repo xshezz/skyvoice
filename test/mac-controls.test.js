@@ -124,8 +124,8 @@ function fixture(t, { numbers = true } = {}) {
       return put(out, el[key]?.slice(start, start + limit));
     },
     AXUIElementCopyElementAtPosition(from, x, y, out) {
-      // Asked for the whole desktop, macOS can land on Opensky's own windows and
-      // run AppKit on this worker, which can end Opensky.
+      // Asked for the whole desktop, macOS can land on SkyVoice's own windows and
+      // run AppKit on this worker, which can end SkyVoice.
       assert.equal(from.pid, pid);
       state.hits.push([x, y]);
       if (x === -400 && y === 300) return put(out, state.middle);
@@ -739,7 +739,7 @@ test("an app that macOS doesn't name is asked itself, if it's the one in front",
   );
   const request = { window, control: controls[0], front };
   assert.equal(ax.matches(request), true);
-  // Neither Opensky's own windows nor another app.
+  // Neither SkyVoice's own windows nor another app.
   for (const other of [process.pid, front + 1])
     assert.equal(focus({ front: other }), null);
   assert.deepEqual(focus({ front }), known);
@@ -812,7 +812,7 @@ function screenOf(t, options) {
 }
 const names = (snapshot) => snapshot.controls.map((c) => c.name);
 
-test("Opensky tells its Mac worker which app is in front", async (t) => {
+test("SkyVoice tells its Mac worker which app is in front", async (t) => {
   let app;
   const { ax, access } = screenOf(t, { front: () => app });
   ax.silent = true;
@@ -838,7 +838,7 @@ test("a window that appears over a Mac button during a scan leaves only that but
   const target = { window: all.window, control: all.controls[0] };
   assert.equal(await access.run("matches", target), true);
   for (const pid of [process.pid, ax.app.pid + 1]) {
-    // Such as Opensky's own bar, or a message from another app.
+    // Such as SkyVoice's own bar, or a message from another app.
     const cover = { pid, x: -760, y: 60, width: 60, height: 60 };
     ax.after = () => windows.unshift(cover);
     assert.deepEqual(names(await access.run("snapshot")), ["Open"]);

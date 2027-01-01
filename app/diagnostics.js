@@ -44,10 +44,10 @@ async function computerCheck({
     restricted
       ? "One window only is on. Screen test skipped."
       : platform === "win32"
-        ? "Opensky couldn’t see the screen. Check screen capture in Windows Settings."
+        ? "SkyVoice couldn’t see the screen. Check screen capture in Windows Settings."
         : platform === "linux" && available(permissions.screen)
-          ? "Opensky couldn’t see the screen."
-          : "Turn on screen access and reopen Opensky.",
+          ? "SkyVoice couldn’t see the screen."
+          : "Turn on screen access and reopen SkyVoice.",
   );
   if (restricted) rows[0].skipped = true;
   const monitor = await probe(display);
@@ -92,7 +92,7 @@ async function computerCheck({
     add(
       "Button names",
       await probe(names),
-      "Opensky can number buttons.",
+      "SkyVoice can number buttons.",
       "Install at-spi2-core, python3-dbus and python3-xlib.",
     );
   if (voice === "off") add("Voice", true, "Voice is off.");

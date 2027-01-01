@@ -50,7 +50,7 @@ function certificates(folder) {
     execFileSync("openssl", args, { cwd: folder, stdio: "ignore" });
   fs.writeFileSync(
     file("ca.cnf"),
-    "[req]\ndistinguished_name=dn\nx509_extensions=ca\nprompt=no\n[dn]\nCN=Opensky test\n[ca]\nbasicConstraints=critical,CA:TRUE\nkeyUsage=critical,keyCertSign\nsubjectKeyIdentifier=hash\n",
+    "[req]\ndistinguished_name=dn\nx509_extensions=ca\nprompt=no\n[dn]\nCN=SkyVoice test\n[ca]\nbasicConstraints=critical,CA:TRUE\nkeyUsage=critical,keyCertSign\nsubjectKeyIdentifier=hash\n",
   );
   fs.writeFileSync(
     file("request.cnf"),

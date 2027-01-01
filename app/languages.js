@@ -74,32 +74,36 @@ function withoutTrailingPunctuation(text) {
   return text.replace(/[。.!！?？؟۔।።]+$/u, "");
 }
 // Workflows also accept these prefixes but their values are case-sensitive.
-// Whisper can write the greeting as a sentence, such as “Hey Opensky. Scroll down.”
+// Whisper can write the greeting as a sentence, such as “Hey SkyVoice. Scroll down.”
 function withoutCommandPrefix(input) {
   return input
-    .replace(/^(?:hey,?\s+)?open\s*sky[,.!]?\s+/i, "")
+    .replace(/^(?:hey,?\s+)?(?:open\s*sky|sky\s*voice)[,.!]?\s+/i, "")
     .replace(/^(?:please,?\s+)?(?:can|could)\s+you\s+/i, "")
     .replace(/^please,?\s+/i, "");
 }
-// What followed “Hey Opensky”, or undefined if it didn't start with that. In a
-// noisy room, or with an accent, it reads as “They open sky” or “He opens sky”.
+// What followed “Hey SkyVoice”, or undefined if it didn't start with that. In a
+// noisy room, or with an accent, it reads as “They sky voice” or “He opens sky”.
+// The earlier name, “open sky”, still works for people who are used to it.
 const nameHeard =
-  /^\W*(?:t?hey|hay|hi|he|here|k|key|ok(?:ay)?|pay|say|stay|take)\W+open(?:s|ed)?[ -]?sk(?:y|ies)(?![\p{L}\p{N}])/iu;
+  /^\W*(?:t?hey|hay|hi|he|here|k|key|ok(?:ay)?|pay|say|stay|take)\W+(?:open(?:s|ed)?[ -]?sk(?:y|ies)|sky[ -]?voic(?:e|es)|skyvoice)(?![\p{L}\p{N}])/iu;
 function afterName(text) {
   const name = text.match(nameHeard)?.[0];
   if (name) return text.slice(name.length).replace(/^[\s\p{P}]+/u, "");
 }
-// Close enough for a second look: “Hey, open style”, “Hail the sky” or, from
-// somebody who says it their own way, “Hey, Openski”. A label for a sound, such
-// as “(water splashing)”, isn't.
+// Close enough for a second look: “Hey, open style”, “Hail the sky”, “Hey, sky
+// boys” or, from somebody who says it their own way, “Hey, Openski” or “Hey,
+// SkyVoice”. A label for a sound, such as “(water splashing)”, isn't.
 const almostName = (text) =>
   /^[^\p{L}([]*(?:\p{L}{1,5}\W+)?opens?\W*[sckg5]/iu.test(text) ||
+  /^[^\p{L}([]*(?:\p{L}{1,5}\W+)?sky\W*voi?[cs]?/iu.test(text) ||
   /^[^\p{L}([]*\p{L}[^([]{0,15}?(?:(?:\b|open)(?:s[ckpt]|5)|n\W?s[ak])/iu.test(
     text,
   );
 // It only says who is meant.
 const onlyName = (text) =>
-  /^\W*(?:hey|hi|ok(?:ay)?)\W+open[ -]?sky\W*$/i.test(text);
+  /^\W*(?:hey|hi|ok(?:ay)?)\W+(?:open[ -]?sky|sky[ -]?voic(?:e|es)|skyvoice)\W*$/iu.test(
+    text,
+  );
 function spoken(input) {
   const text = withoutTrailingPunctuation(input.trim().toLowerCase())
     .trim()
@@ -135,10 +139,10 @@ const spokenStop = (text) => stops.has(once(stopText(spoken(text))));
 // “Stop” ends the work first. “Stop listening” always ends listening too.
 const stopsListening = (text) =>
   spokenStop(text) && /listening|듣기|聆[听聽]/iu.test(text);
-// Opens Opensky's own settings, not the computer's. Whisper has no single way to
+// Opens SkyVoice's own settings, not the computer's. Whisper has no single way to
 // write the name, and “your settings” is what it always hears.
 const settingsCommand = (text) =>
-  /^(?:hey )?(?:open |show )?open[ -]?s[kp]e?ys? settings?$|^(?:open|show(?: me)?|change) your settings$|^(?:open ?sky|오픈 ?스카이) ?설정(?: ?열어(?: ?줘)?)?$|^(?:打开|打開|開啟)? ?open ?sky ?的? ?(?:设置|設定)$/u.test(
+  /^(?:hey )?(?:(?:open|show(?: me)?|change) )?(?:open[ -]?s[kp]e?ys?|open[ -]?sky|sky[ -]?voices?) settings?$|^(?:open|show(?: me)?|change) your settings$|^(?:open ?sky|sky ?voic(?:e|es)|오픈 ?스카이|스카이보이스) ?설정(?: ?열어(?: ?줘)?)?$|^(?:打开|打開|開啟)? ?(?:open ?sky|sky ?voic(?:e|es)|skyvoice) ?的? ?(?:设置|設定)$/u.test(
     withoutTrailingPunctuation(
       text.normalize("NFKC").toLowerCase().replace(/[’',]/g, ""),
     ).trim(),

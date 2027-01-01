@@ -362,7 +362,7 @@ test("a screen that doesn’t answer isn’t blamed on the AI or the internet", 
   for (const connection of ["chatgpt", "google", "ollama", "custom"]) {
     const page = trouble(errors[0], { connection, platform: "darwin", tr });
     assert.equal(page.id, "other", connection);
-    assert.equal(page.text, "Opensky couldn’t see the screen.");
+    assert.equal(page.text, "SkyVoice couldn’t see the screen.");
     assert.equal(page.right.act, "retry");
   }
   command.stop();
@@ -389,7 +389,7 @@ test("AIs that button names don’t help never get them, whatever was saved", as
       await command({}, "Describe this picture");
       const on = shared && shareControls;
       assert.equal(client.controlRefs, on, provider);
-      // Opensky still reads them on this computer for its own checks.
+      // SkyVoice still reads them on this computer for its own checks.
       assert.equal(await client.observe({}), on ? "names" : "", provider);
       assert.equal(await client.observe({}, false), "", provider);
       // Settings only offers a switch that does something.
@@ -1863,7 +1863,7 @@ test("Windows starts its helper again to choose and check one window", async (t)
 // Windows 11 26H2 refuses live video of the screen to an app like this one.
 function refusal(t, { off = false, empty = false } = {}) {
   const refused =
-    "Opensky couldn’t see the screen. Check screen capture in Windows Settings.";
+    "SkyVoice couldn’t see the screen. Check screen capture in Windows Settings.";
   const seen = { live: 0, sizes: [], screens: 1 };
   const image = (name, width, height) => ({
     isEmpty: () => empty,
@@ -1911,7 +1911,7 @@ function refusal(t, { off = false, empty = false } = {}) {
   };
   return { seen, read, refused, command };
 }
-test("if Windows refuses live video of the screen, Opensky takes single pictures", async (t) => {
+test("if Windows refuses live video of the screen, SkyVoice takes single pictures", async (t) => {
   const { seen, read, command, refused } = refusal(t);
   // The bar says this only for that.
   const bar = fs.readFileSync(require.resolve("../app/bar.js"), "utf8");

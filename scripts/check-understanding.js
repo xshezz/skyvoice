@@ -1,4 +1,4 @@
-// Opt-in. Does Opensky do what somebody asked for? It gives the AI connected
+// Opt-in. Does SkyVoice do what somebody asked for? It gives the AI connected
 // through Codex a task in a small stand-in app and checks what happened there.
 // The app lives in a hidden window. Nothing reads or controls the real desktop,
 // and only pictures of the stand-in and the requests in this folder are sent.

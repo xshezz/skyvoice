@@ -30,7 +30,9 @@
 }
 #win::after {
   border-radius: inherit;
-  box-shadow: inset 0 0 0 1px var(--color-line);
+  box-shadow:
+    inset 0 0 0 1px var(--color-line),
+    inset 0 1px 0 var(--color-edge);
   content: "";
   inset: 0;
   pointer-events: none;
@@ -84,15 +86,15 @@
   width: 20px;
 }
 #rail i {
-  background: var(--color-primary);
+  background: var(--color-text);
   height: 1.5px;
   left: 0;
-  opacity: 0.3;
+  opacity: 0.24;
   position: absolute;
   width: 7px;
 }
 #rail .tall {
-  opacity: 0.6;
+  opacity: 0.46;
   width: 13px;
 }
 #rail .done {
@@ -284,12 +286,20 @@ h1 {
   transform: rotate(45deg);
   width: 62px;
 }
+.micbig,
+.rnd.mic {
+  color: var(--color-on-light);
+}
 
 /* Things to say */
 .paper {
-  background: var(--color-primary);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  backdrop-filter: blur(22px) saturate(160%);
+  background: color-mix(in srgb, var(--color-primary) 86%, transparent);
   border-radius: var(--radius-tile);
-  box-shadow: 0 30px 60px -20px var(--color-shadow);
+  box-shadow:
+    inset 0 0 0 1px var(--color-edge),
+    0 30px 60px -20px var(--color-shadow);
   color: var(--color-on-light);
   display: block;
   overflow: hidden;
@@ -343,10 +353,14 @@ h1 {
   top: 172px;
 }
 .way {
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
   align-items: center;
-  background: color-mix(in srgb, var(--color-surface-solid) 76%, transparent);
+  backdrop-filter: blur(20px) saturate(160%);
+  background: color-mix(in srgb, var(--color-surface-solid) 72%, transparent);
   border-radius: var(--radius-card);
-  box-shadow: inset 0 0 0 1px var(--color-line);
+  box-shadow:
+    inset 0 0 0 1px var(--color-line),
+    inset 0 1px 0 var(--color-edge);
   display: flex;
   gap: 16px;
   padding: 12px 18px;
@@ -384,9 +398,9 @@ h1 {
   align-items: flex-start;
   background: linear-gradient(
     165deg,
-    var(--color-sky),
+    color-mix(in srgb, var(--color-sky) 62%, var(--color-primary)),
     var(--color-accent) 55%,
-    var(--color-indigo)
+    color-mix(in srgb, var(--color-indigo) 68%, var(--color-primary))
   );
   flex-direction: column;
   grid-row: 1 / 4;
@@ -423,9 +437,14 @@ h1 {
 
 /* Cards */
 .card {
-  background: color-mix(in srgb, var(--color-surface-solid) 80%, transparent);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  backdrop-filter: blur(22px) saturate(160%);
+  background: color-mix(in srgb, var(--color-surface-solid) 76%, transparent);
   border-radius: var(--radius-sheet);
-  box-shadow: inset 0 0 0 1px var(--color-line);
+  box-shadow:
+    inset 0 0 0 1px var(--color-line),
+    inset 0 1px 0 var(--color-edge),
+    0 22px 44px -26px var(--color-shadow);
   left: 72px;
   max-height: 336px;
   overflow: auto;
@@ -593,7 +612,7 @@ h1 {
   width: 7px;
 }
 .pips .now {
-  background: var(--color-primary);
+  background: var(--color-ice);
 }
 
 /* The tile to drag into System Settings */

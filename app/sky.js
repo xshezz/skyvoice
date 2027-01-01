@@ -1,5 +1,6 @@
-// The view in setup. One number, the height, decides everything: at 0 it is
-// night at the foot of the mountains, at 1 it is daylight above the clouds.
+// The view in setup. One number, the height, decides the mood: at 0 it is a
+// cool glass morning low over soft hills, at 1 it is bright daylight above
+// white clouds. Everything stays light so navy text reads on top of it.
 const hex = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
 const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
 const css = (c, a = 1) => `rgba(${c.map(Math.round)},${a})`;
@@ -9,16 +10,16 @@ const smooth = (from, to, x) => {
 };
 // Sky at the top, middle and horizon, and the color of the nearest peaks.
 const light = [
-  ["#050a1c", "#0e2554", "#3a72b4", "#040819"],
-  ["#08205a", "#1d5dc0", "#8fcbf6", "#051233"],
-  ["#0f5bd6", "#49a5f8", "#d9f2ff", "#123c86"],
+  ["#e1f1ff", "#cfe6ff", "#f4faff", "#bed6f4"],
+  ["#e8f6ff", "#d6ecff", "#fafdff", "#c8def8"],
+  ["#eef8ff", "#e0f1ff", "#ffffff", "#d2e4fa"],
 ].map((row) => row.map(hex));
 const rows = [
-  [292, 150, 0.011, 3],
-  [342, 140, 0.0125, 41],
-  [396, 128, 0.0105, 87],
-  [462, 112, 0.0095, 133],
-  [540, 96, 0.008, 211],
+  [330, 130, 0.011, 3],
+  [378, 120, 0.0125, 41],
+  [428, 108, 0.0105, 87],
+  [486, 96, 0.0095, 133],
+  [554, 82, 0.008, 211],
 ].map(([y, tall, rate, seed]) => ({
   y,
   tall,
@@ -30,7 +31,7 @@ function puff(seed, flat) {
   canvas.height = 200;
   const c = canvas.getContext("2d");
   for (const [color, drop] of [
-    ["130,178,232", 14],
+    ["176,206,240", 16],
     ["255,255,255", 0],
   ])
     for (let i = 0; i < 64; i++) {
@@ -40,7 +41,7 @@ function puff(seed, flat) {
       const y =
         142 - hash(seed + i * 7) * (flat ? 20 : 74) * (1 - Math.abs(u)) + drop;
       const g = c.createRadialGradient(x, y - r * 0.25, 0, x, y, r);
-      g.addColorStop(0, `rgba(${color},.5)`);
+      g.addColorStop(0, `rgba(${color},.52)`);
       g.addColorStop(1, `rgba(${color},0)`);
       c.fillStyle = g;
       c.fillRect(x - r, y - r, 2 * r, 2 * r);
@@ -67,7 +68,7 @@ class Sky {
     const step = (time) => {
       this.frame = null;
       if (document.hidden) return;
-      // 30 frames a second is enough for mist and stars.
+      // 30 frames a second is enough for mist and drifting light.
       if (time - this.last > 30) {
         this.last = time;
         const t = this.still.matches
@@ -98,34 +99,51 @@ class Sky {
       mix(color, light[half + 1][i], t),
     );
     c.setTransform(ratio, 0, 0, ratio, 0, 0);
-    let g = c.createLinearGradient(0, 0, 0, 470);
+    let g = c.createLinearGradient(0, 0, 0, 520);
     g.addColorStop(0, css(top));
     g.addColorStop(0.55, css(middle));
     g.addColorStop(1, css(horizon));
     c.fillStyle = g;
     c.fillRect(0, 0, 720, 600);
-    const stars = 1 - smooth(0.1, 0.5, up);
-    if (stars > 0)
-      for (let i = 0; i < 120; i++) {
-        const y = hash(i + 9) * 340;
-        const twinkle = 0.75 + 0.25 * Math.sin(time / 900 + i);
-        const size = hash(i + 200) > 0.93 ? 1.9 : 1.05;
-        c.fillStyle = `rgba(225,240,255,${stars * (0.2 + 0.7 * hash(i + 50)) * (1 - y / 400) * twinkle})`;
-        c.fillRect(hash(i) * 720, y + up * 90, size, size);
-      }
-    const glow = 330 - up * 60;
-    g = c.createRadialGradient(540, glow, 0, 540, glow, 380);
-    g.addColorStop(0, css(mix(horizon, [255, 255, 255], 0.5), 0.5));
+
+    // Soft frosted orbs floating like light through glass.
+    for (let i = 0; i < 5; i++) {
+      const drift = Math.sin(time / (5200 + i * 700) + i * 1.7) * 42;
+      const x = 110 + i * 128 + drift;
+      const y = 92 + ((i * 74 + up * 36) % 250);
+      const r = 88 + (i % 3) * 26;
+      const tint = [
+        [255, 255, 255],
+        [188, 228, 255],
+        [206, 214, 255],
+        [170, 224, 255],
+        [255, 255, 255],
+      ][i];
+      const orb = c.createRadialGradient(x, y, 0, x, y, r);
+      orb.addColorStop(0, css(tint, 0.5));
+      orb.addColorStop(0.55, css(tint, 0.2));
+      orb.addColorStop(1, css(tint, 0));
+      c.fillStyle = orb;
+      c.fillRect(x - r, y - r, r * 2, r * 2);
+    }
+
+    // A low sun glow behind the glass, brighter in daylight.
+    const glow = 300 - up * 70;
+    g = c.createRadialGradient(560, glow, 0, 560, glow, 360);
+    g.addColorStop(0, css(mix(horizon, [255, 255, 255], 0.7), 0.75));
+    g.addColorStop(0.45, css(mix(middle, [255, 255, 255], 0.45), 0.35));
     g.addColorStop(1, css(horizon, 0));
     c.fillStyle = g;
     c.fillRect(0, 0, 720, 600);
+
+    // Translucent glass ridges, stacked from pale far hills to nearer ones.
     const fall = smooth(0.68, 1, up);
     for (const [depth, row] of rows.entries()) {
-      const y = row.y + up * 26 * depth + fall * (120 + depth * 95);
+      const y = row.y + up * 26 * depth + fall * (110 + depth * 92);
       const color = mix(
-        mix(horizon, middle, 0.35),
+        mix(horizon, middle, 0.4),
         ink,
-        [0.2, 0.42, 0.63, 0.83, 0.97][depth],
+        [0.22, 0.44, 0.64, 0.82, 0.96][depth],
       );
       c.beginPath();
       c.moveTo(0, 600);
@@ -133,28 +151,27 @@ class Sky {
         c.lineTo(i * 3, y - (row.heights[i] - 0.42) * row.tall * 1.5);
       c.lineTo(720, 600);
       c.closePath();
-      g = c.createLinearGradient(0, y - 80, 0, y + 130);
-      g.addColorStop(0, css(color));
+      g = c.createLinearGradient(0, y - 80, 0, y + 150);
+      g.addColorStop(0, css(color, 0.72));
       g.addColorStop(
         1,
-        css(mix(color, horizon, depth < 4 ? 0.42 - depth * 0.08 : 0)),
+        css(mix(color, horizon, depth < 4 ? 0.52 - depth * 0.08 : 0.2), 0.86),
       );
       c.fillStyle = g;
       c.fill();
-      c.strokeStyle = css(
-        mix(color, [255, 255, 255], 0.5),
-        0.34 - depth * 0.06,
-      );
-      c.lineWidth = 1;
+      c.strokeStyle = css([255, 255, 255], 0.72 - depth * 0.06);
+      c.lineWidth = 1.2;
       c.stroke();
-      if (depth < 4 && up < 0.9) {
-        const drift = ((time / 1000) * (0.4 + depth * 0.35)) % 360;
-        c.globalAlpha = 0.13 * (1 - fall);
-        c.drawImage(this.clouds[3], drift - 240, y - 70, 560, 150);
-        c.drawImage(this.clouds[3], drift + 150, y - 60, 560, 150);
+      if (depth < 4 && up < 0.92) {
+        const drift = ((time / 1000) * (0.4 + depth * 0.35)) % 380;
+        c.globalAlpha = 0.24 * (1 - fall);
+        c.drawImage(this.clouds[3], drift - 250, y - 78, 560, 150);
+        c.drawImage(this.clouds[3], drift + 160, y - 68, 560, 150);
         c.globalAlpha = 1;
       }
     }
+
+    // A bright bank of white cloud rises at the last step.
     const cover = smooth(0.66, 0.98, up);
     if (cover <= 0) return;
     c.globalAlpha = cover;
@@ -163,14 +180,14 @@ class Sky {
         const scale = (0.9 + r * 0.32) * 0.8;
         const x =
           ((i * 190 + r * 83 + (time / 1000) * (2 + r * 2.2)) % 1140) - 330;
-        const y = 292 + r * 62 + (1 - cover) * 260;
+        const y = 306 + r * 62 + (1 - cover) * 250;
         c.drawImage(this.clouds[(i + r) % 3], x, y, 420 * scale, 200 * scale);
       }
     c.globalAlpha = 1;
-    g = c.createLinearGradient(0, 400, 0, 560);
-    g.addColorStop(0, "rgba(236,247,255,0)");
-    g.addColorStop(1, `rgba(236,247,255,${0.96 * cover})`);
+    g = c.createLinearGradient(0, 410, 0, 560);
+    g.addColorStop(0, "rgba(255,255,255,0)");
+    g.addColorStop(1, `rgba(255,255,255,${0.9 * cover})`);
     c.fillStyle = g;
-    c.fillRect(0, 400, 720, 200);
+    c.fillRect(0, 410, 720, 190);
   }
 }

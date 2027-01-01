@@ -2,7 +2,7 @@ const { x11 } = require("./x11");
 
 // Asks the X server how many milliseconds ago anyone last used the mouse or
 // keyboard. Electron only tells whole seconds. The server says nothing about
-// which key or where, and Opensky asks for nothing else on this connection.
+// which key or where, and SkyVoice asks for nothing else on this connection.
 async function saver(server) {
   const extension = Buffer.from("MIT-SCREEN-SAVER"),
     find = Buffer.alloc(8);

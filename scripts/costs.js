@@ -39,7 +39,7 @@ function geminiHourly(
     image = 0;
   for (let n = 0; n < session; n++) {
     audio += liveSeconds * 25;
-    // Measured directly from Google with the sharp pictures Opensky asks for.
+    // Measured directly from Google with the sharp pictures SkyVoice asks for.
     image += Math.ceil(liveSeconds * fps) * 527;
     for (let i = 0; i < rounds; i++) {
       text += i ? 80 : 20;
